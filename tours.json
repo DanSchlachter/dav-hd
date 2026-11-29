@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-11-28T14:40:35.446097+00:00",
+  "timestamp": "2026-11-29T14:41:00.095293+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
-  "tour_count": 82,
+  "tour_count": 84,
   "tours": [
     {
       "id": "69a854c02d4becde2f9ba537",
@@ -1170,13 +1170,13 @@
         "Heidelberg Bismarckplatz Bus Linie 34"
       ],
       "description": "Heiligkreuzsteinach, Hoher Darsberg, Neckarsteinach (Schlusseinkehr)\n19 Km; 380 Hm;  Gehzeit ca. 5,5  Std.\n Abfahrt Heidelberg Bismarckplatz 09:16 Uhr Bus Linie 34 nach Heiligkreuzsteinach\n-Anmeldung nicht erforderlich-",
-      "bookable_id": "6a91931c3c8ac3a04abfb339",
-      "bookable_start": "2026-11-28",
-      "bookable_end": "2026-11-28",
+      "bookable_id": null,
+      "bookable_start": "",
+      "bookable_end": "",
       "free_places": null,
       "max_places": null,
       "bookable_places": null,
-      "waitlist_active": true,
+      "waitlist_active": null,
       "bookable_canceled": false
     },
     {
@@ -2067,6 +2067,56 @@
       "free_places": 0,
       "max_places": 0,
       "bookable_places": 0,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0b2a94fe00510b31ab53c2",
+      "number": "20270821_B_001",
+      "title": "Hüttentour in den Pyrenäen (21.08.-28.08.2027)",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Bergsteigen"
+      ],
+      "date_from": "2027-08-21",
+      "date_to": "2027-08-28",
+      "locations": [
+        "Gavarnie Gèdre"
+      ],
+      "description": "Samstag 21. bis Samstag 28. August\nWir reisen nach Gavarnie und setzen von dort die Streckentour von 2026 fort.\nSechs Wandertage geht es durch die Zentralpyrenäen bis wir mit Canfranc Bahnhof einen Ort erreichen, von dem mit Bus und Bahn zurück gereist werden kann.\nDie Etappen können bis zu 21 km lang oder mit 1600 HM Anstieg verbunden sein.\nDas Gelände ist teilweise recht anspruchsvoll bzw. weglos.\nDie Pyrenäen sind weniger überlaufen, als die Alpen. Die Hütten sind kleiner. Die Vegetation unterscheidet sich vor allem auf der spanischen Seite.\nDie Anreise gestalten wir individuell, da es sich bei dieser Entfernung anbietet, die Tour mit zusätzlichen Urlaubstagen z.B. am Meer zu verbinden.\nEs besteht aber die Möglichkeit, an einem Tag mit TGVs von Mannheim od. Karlsruhe über\nParis bis Lourdes anzureisen und den Rest mit einem Gemeinschaftstaxi zu bewältigen.\nRückreise ab Canfranc Bahnhof möglich, oder Fortsetzung der Tour bis Hendaye nach einem Pausentag.\nAnforderungen: \nKondition für 21 km und bis zu 1400 HM Aufstieg oder auch mal 1700 HM Abstieg.\nSchwindelfreiheit und angstloses Gehen in unmarkiertem Gelände. \nEine leichte Kletterei muss möglich sein.\nAb 18 Jahre\nMitgliedschaft im Alpenverein\n\nUnterkünfte: Bewirtete Berghütten in den französischen und spanischen Pyrenäen\nVerpflegung: Halbpension in den Hütten; Marschverpflegung kann meist in den Hütten erworben werden.\nVortreffen: Termin muss noch ausgemacht werden\nTeilnehmerzahl: max 7 Teilnehmer\nLeitung: Michael Bühler\nTelefon:  0151-50505958",
+      "bookable_id": "6b0b2a94fe00510b31ab53c4",
+      "bookable_start": "2027-08-21",
+      "bookable_end": "2027-08-28",
+      "free_places": 6,
+      "max_places": 7,
+      "bookable_places": 6,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0b2e7dcc3cf574005850ee",
+      "number": "20270829_B_001",
+      "title": "Hüttentour in den Pyrenäen (29.08.-06.09.2027)",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Bergsteigen"
+      ],
+      "date_from": "2027-08-29",
+      "date_to": "2027-09-06",
+      "locations": [
+        "Bahnhof Canfranc"
+      ],
+      "description": "Sonntag 29. August bis Montag 6. September 2027\nAnreise nach Canfranc Bahnhof erfolgt individuell. Es bietet sich an, mit dem TGV über Paris bis Pau zu fahren und dann mit dem lokalen Zug und Bus bis Canfranc zu reisen.\nDie Pyrenäen zeigen sich im westlichen Teil moderater. Die ersten Wandertage enthalten noch wenige anspruchsvolle Stellen, danach verlaufen die Wege zunehmend in niedrigeren Regionen. Durch die längeren Etappen ist aber eine gute Kondition gefragt.\nDie längste Etappe ist ca. 30 km lang und mit je 1000 HM Auf- und Abstieg verbunden. Auch ein Tagesabstieg von insgesamt 1800 HM sollte kein Problem darstellen.\nWir übernachten zuerst in typischen Berghütten und in der zweiten Hälfte in Hotels mit Doppelzimmern.\nVon Hendaye besteht die Möglichkeit, innerhalb eines Tages mit TGVs über Paris nach Mannheim od. Karlsruhe zurück zu fahren.\n\nAnforderungen: \nKondition für 30 km und bis zu 1200 HM Aufstieg oder auch mal 1800 HM Abstieg. \nSchwindelfreiheit und angstloses Gehen in unmarkiertem Gelände. Eine leichte Kletterei muss möglich sein.\nAb 18 Jahren\nMitgliedschaft im Alpenverein\n\nUnterkünfte: Bewirtete Berghütten und Hotels\nVerpflegung: Halbpension in den Hütten; Übernachtung und Frühstück in den Hotels und Abendessen in Restaurants; Marschverpflegung kann meist in den Hütten erworben werden.\nVortreffen: Termin muss noch ausgemacht werden\nTeilnehmerzahl: max 7 Teilnehmer\nLeitung: Michael Bühler\nTelefon: 0151-50505958",
+      "bookable_id": "6b0b2e7ecc3cf574005850f0",
+      "bookable_start": "2027-08-29",
+      "bookable_end": "2027-09-06",
+      "free_places": 6,
+      "max_places": 7,
+      "bookable_places": 6,
       "waitlist_active": true,
       "bookable_canceled": false
     }
