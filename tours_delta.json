@@ -1,119 +1,560 @@
 {
-  "timestamp": "2026-11-29T14:41:00.102988+00:00",
-  "previous_timestamp": "2026-11-28T14:40:35.446097+00:00",
+  "timestamp": "2026-11-30T17:39:11.830445+00:00",
+  "previous_timestamp": "2026-11-29T14:41:00.095293+00:00",
   "summary": {
-    "added": 2,
-    "removed": 0,
-    "modified": 1
+    "added": 17,
+    "removed": 1,
+    "modified": 6
   },
   "changes": {
     "added": [
       {
-        "id": "6b0b2a94fe00510b31ab53c2",
-        "number": "20270821_B_001",
-        "title": "Hüttentour in den Pyrenäen (21.08.-28.08.2027)",
+        "id": "6b0d27e76d092f618f2d184c",
+        "number": null,
+        "title": "Mittwochswanderung, \"Heilige Drei Könige\"",
         "type": "TOUR",
         "canceled": false,
         "cancel_reason": null,
         "categories": [
-          "Bergsteigen"
+          "Wandern"
         ],
-        "date_from": "2027-08-21",
-        "date_to": "2027-08-28",
+        "date_from": "2027-01-06",
+        "date_to": "2027-01-06",
         "locations": [
-          "Gavarnie Gèdre"
+          "N.N"
         ],
-        "description": "Samstag 21. bis Samstag 28. August\nWir reisen nach Gavarnie und setzen von dort die Streckentour von 2026 fort.\nSechs Wandertage geht es durch die Zentralpyrenäen bis wir mit Canfranc Bahnhof einen Ort erreichen, von dem mit Bus und Bahn zurück gereist werden kann.\nDie Etappen können bis zu 21 km lang oder mit 1600 HM Anstieg verbunden sein.\nDas Gelände ist teilweise recht anspruchsvoll bzw. weglos.\nDie Pyrenäen sind weniger überlaufen, als die Alpen. Die Hütten sind kleiner. Die Vegetation unterscheidet sich vor allem auf der spanischen Seite.\nDie Anreise gestalten wir individuell, da es sich bei dieser Entfernung anbietet, die Tour mit zusätzlichen Urlaubstagen z.B. am Meer zu verbinden.\nEs besteht aber die Möglichkeit, an einem Tag mit TGVs von Mannheim od. Karlsruhe über\nParis bis Lourdes anzureisen und den Rest mit einem Gemeinschaftstaxi zu bewältigen.\nRückreise ab Canfranc Bahnhof möglich, oder Fortsetzung der Tour bis Hendaye nach einem Pausentag.\nAnforderungen: \nKondition für 21 km und bis zu 1400 HM Aufstieg oder auch mal 1700 HM Abstieg.\nSchwindelfreiheit und angstloses Gehen in unmarkiertem Gelände. \nEine leichte Kletterei muss möglich sein.\nAb 18 Jahre\nMitgliedschaft im Alpenverein\n\nUnterkünfte: Bewirtete Berghütten in den französischen und spanischen Pyrenäen\nVerpflegung: Halbpension in den Hütten; Marschverpflegung kann meist in den Hütten erworben werden.\nVortreffen: Termin muss noch ausgemacht werden\nTeilnehmerzahl: max 7 Teilnehmer\nLeitung: Michael Bühler\nTelefon:  0151-50505958",
-        "bookable_id": "6b0b2a94fe00510b31ab53c4",
-        "bookable_start": "2027-08-21",
-        "bookable_end": "2027-08-28",
-        "free_places": 6,
-        "max_places": 7,
-        "bookable_places": 6,
+        "description": "-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0d27e76d092f618f2d184e",
+        "bookable_start": "2027-01-06",
+        "bookable_end": "2027-01-06",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
         "waitlist_active": true,
         "bookable_canceled": false
       },
       {
-        "id": "6b0b2e7dcc3cf574005850ee",
-        "number": "20270829_B_001",
-        "title": "Hüttentour in den Pyrenäen (29.08.-06.09.2027)",
+        "id": "6b0d29e0fe00510b31b41c4f",
+        "number": null,
+        "title": "Freitagswanderung",
         "type": "TOUR",
         "canceled": false,
         "cancel_reason": null,
         "categories": [
-          "Bergsteigen"
+          "Wandern"
         ],
-        "date_from": "2027-08-29",
-        "date_to": "2027-09-06",
+        "date_from": "2027-01-08",
+        "date_to": "2027-01-08",
         "locations": [
-          "Bahnhof Canfranc"
+          "N.N"
         ],
-        "description": "Sonntag 29. August bis Montag 6. September 2027\nAnreise nach Canfranc Bahnhof erfolgt individuell. Es bietet sich an, mit dem TGV über Paris bis Pau zu fahren und dann mit dem lokalen Zug und Bus bis Canfranc zu reisen.\nDie Pyrenäen zeigen sich im westlichen Teil moderater. Die ersten Wandertage enthalten noch wenige anspruchsvolle Stellen, danach verlaufen die Wege zunehmend in niedrigeren Regionen. Durch die längeren Etappen ist aber eine gute Kondition gefragt.\nDie längste Etappe ist ca. 30 km lang und mit je 1000 HM Auf- und Abstieg verbunden. Auch ein Tagesabstieg von insgesamt 1800 HM sollte kein Problem darstellen.\nWir übernachten zuerst in typischen Berghütten und in der zweiten Hälfte in Hotels mit Doppelzimmern.\nVon Hendaye besteht die Möglichkeit, innerhalb eines Tages mit TGVs über Paris nach Mannheim od. Karlsruhe zurück zu fahren.\n\nAnforderungen: \nKondition für 30 km und bis zu 1200 HM Aufstieg oder auch mal 1800 HM Abstieg. \nSchwindelfreiheit und angstloses Gehen in unmarkiertem Gelände. Eine leichte Kletterei muss möglich sein.\nAb 18 Jahren\nMitgliedschaft im Alpenverein\n\nUnterkünfte: Bewirtete Berghütten und Hotels\nVerpflegung: Halbpension in den Hütten; Übernachtung und Frühstück in den Hotels und Abendessen in Restaurants; Marschverpflegung kann meist in den Hütten erworben werden.\nVortreffen: Termin muss noch ausgemacht werden\nTeilnehmerzahl: max 7 Teilnehmer\nLeitung: Michael Bühler\nTelefon: 0151-50505958",
-        "bookable_id": "6b0b2e7ecc3cf574005850f0",
-        "bookable_start": "2027-08-29",
-        "bookable_end": "2027-09-06",
-        "free_places": 6,
-        "max_places": 7,
-        "bookable_places": 6,
+        "description": "N.N.\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0d29e0fe00510b31b41c51",
+        "bookable_start": "2027-01-08",
+        "bookable_end": "2027-01-08",
+        "free_places": 0,
+        "max_places": 0,
+        "bookable_places": 0,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b0d2a38fe00510b31b41dcc",
+        "number": null,
+        "title": "Mittwochswanderung, Senioren",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-01-13",
+        "date_to": "2027-01-13",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N.\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0d2a38fe00510b31b41dce",
+        "bookable_start": "2027-01-13",
+        "bookable_end": "2027-01-13",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b0d2b0afe00510b31b42384",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-01-15",
+        "date_to": "2027-01-15",
+        "locations": [
+          "N.N."
+        ],
+        "description": "N.N.\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0d2b0bfe00510b31b42386",
+        "bookable_start": "2027-01-15",
+        "bookable_end": "2027-01-15",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b0d2b9fcc3cf57400678c75",
+        "number": null,
+        "title": "Samstagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-01-16",
+        "date_to": "2027-01-16",
+        "locations": [
+          "N.N."
+        ],
+        "description": "N.D.\n\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0d2b9fcc3cf57400678c77",
+        "bookable_start": "2027-01-16",
+        "bookable_end": "2027-01-16",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b0d2c48cc3cf57400679452",
+        "number": null,
+        "title": "Mittwochswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-01-20",
+        "date_to": "2027-01-20",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N.\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0d2c48cc3cf57400679454",
+        "bookable_start": "2027-01-20",
+        "bookable_end": "2027-01-20",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b0d2c7dcc3cf574006795e6",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-01-22",
+        "date_to": "2027-01-22",
+        "locations": [
+          "N.N."
+        ],
+        "description": "N.N.\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0d2c7dcc3cf574006795e8",
+        "bookable_start": "2027-01-22",
+        "bookable_end": "2027-01-22",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b0d2da6fe00510b31b4521e",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-01-29",
+        "date_to": "2027-01-29",
+        "locations": [
+          "N.N."
+        ],
+        "description": "-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0d2da7fe00510b31b45220",
+        "bookable_start": "2027-01-29",
+        "bookable_end": "2027-01-29",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b0d2edccc3cf5740067d23e",
+        "number": null,
+        "title": "In-Between-Gruppe Sonntagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-01-24",
+        "date_to": "2027-01-24",
+        "locations": [
+          "N.N."
+        ],
+        "description": "ND\n\n-Anmeldung erorderlich-",
+        "bookable_id": "6b0d2edccc3cf5740067d240",
+        "bookable_start": "2027-01-24",
+        "bookable_end": "2027-01-24",
+        "free_places": 10,
+        "max_places": 10,
+        "bookable_places": 10,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b0da3529c30a834b090ec6a",
+        "number": null,
+        "title": "Mittwochswanderung, Senioren",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-02-03",
+        "date_to": "2027-02-03",
+        "locations": [
+          "N.N."
+        ],
+        "description": "N.N.\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0da3529c30a834b090ec6c",
+        "bookable_start": "2027-02-03",
+        "bookable_end": "2027-02-03",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b0da3c99c30a834b090f287",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-02-12",
+        "date_to": "2027-02-12",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N.\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0da3c99c30a834b090f289",
+        "bookable_start": "2027-02-12",
+        "bookable_end": "2027-02-12",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b0da453d09892fcdcebf781",
+        "number": null,
+        "title": "Mittwochswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-02-17",
+        "date_to": "2027-02-17",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N.\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0da453d09892fcdcebf783",
+        "bookable_start": "2027-02-17",
+        "bookable_end": "2027-02-17",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b0da4e9a32794edc848b3e5",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-02-19",
+        "date_to": "2027-02-19",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N.\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0da4e9a32794edc848b3e7",
+        "bookable_start": "2027-02-19",
+        "bookable_end": "2027-02-19",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b0da6059c30a834b0913111",
+        "number": null,
+        "title": "Samstagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-02-27",
+        "date_to": "2027-02-27",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.D.\n\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0da6059c30a834b0913114",
+        "bookable_start": "2027-02-27",
+        "bookable_end": "2027-02-27",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b0da7979c30a834b0913d9c",
+        "number": null,
+        "title": "Mittwochswanderung, Senioren",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-03-03",
+        "date_to": "2027-03-03",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N.\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0da7989c30a834b0913d9e",
+        "bookable_start": "2027-03-03",
+        "bookable_end": "2027-03-03",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b0da86aa32794edc848ded9",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-02-05",
+        "date_to": "2027-02-05",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N.\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0da86aa32794edc848dedd",
+        "bookable_start": "2027-02-05",
+        "bookable_end": "2027-02-05",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b0da92ea32794edc848e37d",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-02-26",
+        "date_to": "2027-02-26",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N.\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b0da92ea32794edc848e37f",
+        "bookable_start": "2027-02-26",
+        "bookable_end": "2027-02-26",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
         "waitlist_active": true,
         "bookable_canceled": false
       }
     ],
-    "removed": [],
+    "removed": [
+      {
+        "id": "6a919143c28f2b6de7defaf2",
+        "number": null,
+        "title": "Mittwochswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2026-11-18",
+        "date_to": "2026-11-18",
+        "locations": [
+          "Heidelberg Hauptbahnhof S 7"
+        ],
+        "description": "Mauer, Salzberghütte, Schlangenweg, Waldwimmersbach (Einkehr)\n14 Km; 280Hm; Gehzeit ca. 4 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:04 Uhr S 7 nach Eppingen\nWanderführerin erwartet die Gruppe am Bahnhof Mauer mit Hund Arya\n-Anmeldung nicht erforderlich-",
+        "bookable_id": null,
+        "bookable_start": "",
+        "bookable_end": "",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": null,
+        "bookable_canceled": false
+      }
+    ],
     "modified": [
       {
-        "id": "6a91931c3c8ac3a04abfb337",
+        "id": "6a91922dc28f2b6de7deff49",
         "changed_fields": [
-          "bookable_end",
-          "bookable_id",
-          "bookable_start",
-          "waitlist_active"
+          "locations",
+          "description"
         ],
         "changes": {
-          "bookable_end": {
-            "from": "2026-11-28",
-            "to": ""
+          "locations": {
+            "from": [
+              "NN"
+            ],
+            "to": [
+              "Heidelberg Hbf. Bus Linie 34"
+            ]
           },
-          "bookable_id": {
-            "from": "6a91931c3c8ac3a04abfb339",
-            "to": null
-          },
-          "bookable_start": {
-            "from": "2026-11-28",
-            "to": ""
-          },
-          "waitlist_active": {
-            "from": true,
-            "to": null
+          "description": {
+            "from": "N.D.",
+            "to": "Heiligkreuzsteinach, Stiefelhöhe, Oberabsteinach, Reisen (Schlusseinkehr)\n18,5 Km; 520 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Bus Linie 34 Hbf. 08:46 Uhr; Bismarkpl. 08:54 Uhr\n-Anmeldung nicht erforderlich-"
           }
         },
         "current": {
-          "id": "6a91931c3c8ac3a04abfb337",
+          "id": "6a91922dc28f2b6de7deff49",
           "number": null,
-          "title": "Samstagswanderung",
+          "title": "Mittwochswanderung",
           "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
             "Wandern"
           ],
-          "date_from": "2026-11-28",
-          "date_to": "2026-11-28",
+          "date_from": "2026-12-30",
+          "date_to": "2026-12-30",
           "locations": [
-            "Heidelberg Bismarckplatz Bus Linie 34"
+            "Heidelberg Hbf. Bus Linie 34"
           ],
-          "description": "Heiligkreuzsteinach, Hoher Darsberg, Neckarsteinach (Schlusseinkehr)\n19 Km; 380 Hm;  Gehzeit ca. 5,5  Std.\n Abfahrt Heidelberg Bismarckplatz 09:16 Uhr Bus Linie 34 nach Heiligkreuzsteinach\n-Anmeldung nicht erforderlich-",
-          "bookable_id": null,
-          "bookable_start": "",
-          "bookable_end": "",
+          "description": "Heiligkreuzsteinach, Stiefelhöhe, Oberabsteinach, Reisen (Schlusseinkehr)\n18,5 Km; 520 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Bus Linie 34 Hbf. 08:46 Uhr; Bismarkpl. 08:54 Uhr\n-Anmeldung nicht erforderlich-",
+          "bookable_id": "6a91922dc28f2b6de7deff4b",
+          "bookable_start": "2026-12-30",
+          "bookable_end": "2026-12-30",
           "free_places": null,
           "max_places": null,
           "bookable_places": null,
-          "waitlist_active": null,
+          "waitlist_active": true,
           "bookable_canceled": false
         },
         "previous": {
-          "id": "6a91931c3c8ac3a04abfb337",
+          "id": "6a91922dc28f2b6de7deff49",
+          "number": null,
+          "title": "Mittwochswanderung",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Wandern"
+          ],
+          "date_from": "2026-12-30",
+          "date_to": "2026-12-30",
+          "locations": [
+            "NN"
+          ],
+          "description": "N.D.",
+          "bookable_id": "6a91922dc28f2b6de7deff4b",
+          "bookable_start": "2026-12-30",
+          "bookable_end": "2026-12-30",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6a9193623c8ac3a04abfb5f1",
+        "changed_fields": [
+          "locations",
+          "description"
+        ],
+        "changes": {
+          "locations": {
+            "from": [
+              "NN"
+            ],
+            "to": [
+              "Heidelberg Hbf S 1"
+            ]
+          },
+          "description": {
+            "from": "N.D.",
+            "to": "Schopp, Hüttenkopf, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 380 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08:04 Uhr S1 Richtung Homburg\n-Anmeldung nicht erforderlich-"
+          }
+        },
+        "current": {
+          "id": "6a9193623c8ac3a04abfb5f1",
           "number": null,
           "title": "Samstagswanderung",
           "type": "TOUR",
@@ -122,18 +563,311 @@
           "categories": [
             "Wandern"
           ],
-          "date_from": "2026-11-28",
-          "date_to": "2026-11-28",
+          "date_from": "2026-12-19",
+          "date_to": "2026-12-19",
           "locations": [
-            "Heidelberg Bismarckplatz Bus Linie 34"
+            "Heidelberg Hbf S 1"
           ],
-          "description": "Heiligkreuzsteinach, Hoher Darsberg, Neckarsteinach (Schlusseinkehr)\n19 Km; 380 Hm;  Gehzeit ca. 5,5  Std.\n Abfahrt Heidelberg Bismarckplatz 09:16 Uhr Bus Linie 34 nach Heiligkreuzsteinach\n-Anmeldung nicht erforderlich-",
-          "bookable_id": "6a91931c3c8ac3a04abfb339",
-          "bookable_start": "2026-11-28",
-          "bookable_end": "2026-11-28",
+          "description": "Schopp, Hüttenkopf, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 380 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08:04 Uhr S1 Richtung Homburg\n-Anmeldung nicht erforderlich-",
+          "bookable_id": "6a9193633c8ac3a04abfb5f3",
+          "bookable_start": "2026-12-19",
+          "bookable_end": "2026-12-19",
           "free_places": null,
           "max_places": null,
           "bookable_places": null,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6a9193623c8ac3a04abfb5f1",
+          "number": null,
+          "title": "Samstagswanderung",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Wandern"
+          ],
+          "date_from": "2026-12-19",
+          "date_to": "2026-12-19",
+          "locations": [
+            "NN"
+          ],
+          "description": "N.D.",
+          "bookable_id": "6a9193633c8ac3a04abfb5f3",
+          "bookable_start": "2026-12-19",
+          "bookable_end": "2026-12-19",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6a9193ffc28f2b6de7df0635",
+        "changed_fields": [
+          "bookable_places",
+          "free_places"
+        ],
+        "changes": {
+          "bookable_places": {
+            "from": 7,
+            "to": 5
+          },
+          "free_places": {
+            "from": 7,
+            "to": 5
+          }
+        },
+        "current": {
+          "id": "6a9193ffc28f2b6de7df0635",
+          "number": null,
+          "title": "In-Between-Gruppe Sonntagswanderung",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Wandern"
+          ],
+          "date_from": "2026-12-20",
+          "date_to": "2026-12-20",
+          "locations": [
+            "NN"
+          ],
+          "description": "ND",
+          "bookable_id": "6a9193ffc28f2b6de7df0637",
+          "bookable_start": "2026-12-20",
+          "bookable_end": "2026-12-20",
+          "free_places": 5,
+          "max_places": 10,
+          "bookable_places": 5,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6a9193ffc28f2b6de7df0635",
+          "number": null,
+          "title": "In-Between-Gruppe Sonntagswanderung",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Wandern"
+          ],
+          "date_from": "2026-12-20",
+          "date_to": "2026-12-20",
+          "locations": [
+            "NN"
+          ],
+          "description": "ND",
+          "bookable_id": "6a9193ffc28f2b6de7df0637",
+          "bookable_start": "2026-12-20",
+          "bookable_end": "2026-12-20",
+          "free_places": 7,
+          "max_places": 10,
+          "bookable_places": 7,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6aa907f60364f6427737aae7",
+        "changed_fields": [
+          "bookable_places",
+          "free_places"
+        ],
+        "changes": {
+          "bookable_places": {
+            "from": 2,
+            "to": 1
+          },
+          "free_places": {
+            "from": 2,
+            "to": 1
+          }
+        },
+        "current": {
+          "id": "6aa907f60364f6427737aae7",
+          "number": "261213-2B_005",
+          "title": "ECO: 13.12.2026-2 Sportwanderung im Odenwald für Frühaussteiger",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Sportwandern"
+          ],
+          "date_from": "2026-12-13",
+          "date_to": "2026-12-13",
+          "locations": [
+            "Odenwald"
+          ],
+          "description": "Diese Tour eignet sich als Einstiegstour. Sie endet nach ca. 20 - 23 km. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden). Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine mindestens 20 - 23km lange Wanderung mit ca. 500 - 900 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+          "bookable_id": "6aa907f60364f6427737aae9",
+          "bookable_start": "2026-12-13",
+          "bookable_end": "2026-12-13",
+          "free_places": 1,
+          "max_places": 5,
+          "bookable_places": 1,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6aa907f60364f6427737aae7",
+          "number": "261213-2B_005",
+          "title": "ECO: 13.12.2026-2 Sportwanderung im Odenwald für Frühaussteiger",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Sportwandern"
+          ],
+          "date_from": "2026-12-13",
+          "date_to": "2026-12-13",
+          "locations": [
+            "Odenwald"
+          ],
+          "description": "Diese Tour eignet sich als Einstiegstour. Sie endet nach ca. 20 - 23 km. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden). Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine mindestens 20 - 23km lange Wanderung mit ca. 500 - 900 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+          "bookable_id": "6aa907f60364f6427737aae9",
+          "bookable_start": "2026-12-13",
+          "bookable_end": "2026-12-13",
+          "free_places": 2,
+          "max_places": 5,
+          "bookable_places": 2,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6b0b2a94fe00510b31ab53c2",
+        "changed_fields": [
+          "bookable_places",
+          "free_places"
+        ],
+        "changes": {
+          "bookable_places": {
+            "from": 6,
+            "to": 5
+          },
+          "free_places": {
+            "from": 6,
+            "to": 5
+          }
+        },
+        "current": {
+          "id": "6b0b2a94fe00510b31ab53c2",
+          "number": "20270821_B_001",
+          "title": "Hüttentour in den Pyrenäen (21.08.-28.08.2027)",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Bergsteigen"
+          ],
+          "date_from": "2027-08-21",
+          "date_to": "2027-08-28",
+          "locations": [
+            "Gavarnie Gèdre"
+          ],
+          "description": "Samstag 21. bis Samstag 28. August\nWir reisen nach Gavarnie und setzen von dort die Streckentour von 2026 fort.\nSechs Wandertage geht es durch die Zentralpyrenäen bis wir mit Canfranc Bahnhof einen Ort erreichen, von dem mit Bus und Bahn zurück gereist werden kann.\nDie Etappen können bis zu 21 km lang oder mit 1600 HM Anstieg verbunden sein.\nDas Gelände ist teilweise recht anspruchsvoll bzw. weglos.\nDie Pyrenäen sind weniger überlaufen, als die Alpen. Die Hütten sind kleiner. Die Vegetation unterscheidet sich vor allem auf der spanischen Seite.\nDie Anreise gestalten wir individuell, da es sich bei dieser Entfernung anbietet, die Tour mit zusätzlichen Urlaubstagen z.B. am Meer zu verbinden.\nEs besteht aber die Möglichkeit, an einem Tag mit TGVs von Mannheim od. Karlsruhe über\nParis bis Lourdes anzureisen und den Rest mit einem Gemeinschaftstaxi zu bewältigen.\nRückreise ab Canfranc Bahnhof möglich, oder Fortsetzung der Tour bis Hendaye nach einem Pausentag.\nAnforderungen: \nKondition für 21 km und bis zu 1400 HM Aufstieg oder auch mal 1700 HM Abstieg.\nSchwindelfreiheit und angstloses Gehen in unmarkiertem Gelände. \nEine leichte Kletterei muss möglich sein.\nAb 18 Jahre\nMitgliedschaft im Alpenverein\n\nUnterkünfte: Bewirtete Berghütten in den französischen und spanischen Pyrenäen\nVerpflegung: Halbpension in den Hütten; Marschverpflegung kann meist in den Hütten erworben werden.\nVortreffen: Termin muss noch ausgemacht werden\nTeilnehmerzahl: max 7 Teilnehmer\nLeitung: Michael Bühler\nTelefon:  0151-50505958",
+          "bookable_id": "6b0b2a94fe00510b31ab53c4",
+          "bookable_start": "2027-08-21",
+          "bookable_end": "2027-08-28",
+          "free_places": 5,
+          "max_places": 7,
+          "bookable_places": 5,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6b0b2a94fe00510b31ab53c2",
+          "number": "20270821_B_001",
+          "title": "Hüttentour in den Pyrenäen (21.08.-28.08.2027)",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Bergsteigen"
+          ],
+          "date_from": "2027-08-21",
+          "date_to": "2027-08-28",
+          "locations": [
+            "Gavarnie Gèdre"
+          ],
+          "description": "Samstag 21. bis Samstag 28. August\nWir reisen nach Gavarnie und setzen von dort die Streckentour von 2026 fort.\nSechs Wandertage geht es durch die Zentralpyrenäen bis wir mit Canfranc Bahnhof einen Ort erreichen, von dem mit Bus und Bahn zurück gereist werden kann.\nDie Etappen können bis zu 21 km lang oder mit 1600 HM Anstieg verbunden sein.\nDas Gelände ist teilweise recht anspruchsvoll bzw. weglos.\nDie Pyrenäen sind weniger überlaufen, als die Alpen. Die Hütten sind kleiner. Die Vegetation unterscheidet sich vor allem auf der spanischen Seite.\nDie Anreise gestalten wir individuell, da es sich bei dieser Entfernung anbietet, die Tour mit zusätzlichen Urlaubstagen z.B. am Meer zu verbinden.\nEs besteht aber die Möglichkeit, an einem Tag mit TGVs von Mannheim od. Karlsruhe über\nParis bis Lourdes anzureisen und den Rest mit einem Gemeinschaftstaxi zu bewältigen.\nRückreise ab Canfranc Bahnhof möglich, oder Fortsetzung der Tour bis Hendaye nach einem Pausentag.\nAnforderungen: \nKondition für 21 km und bis zu 1400 HM Aufstieg oder auch mal 1700 HM Abstieg.\nSchwindelfreiheit und angstloses Gehen in unmarkiertem Gelände. \nEine leichte Kletterei muss möglich sein.\nAb 18 Jahre\nMitgliedschaft im Alpenverein\n\nUnterkünfte: Bewirtete Berghütten in den französischen und spanischen Pyrenäen\nVerpflegung: Halbpension in den Hütten; Marschverpflegung kann meist in den Hütten erworben werden.\nVortreffen: Termin muss noch ausgemacht werden\nTeilnehmerzahl: max 7 Teilnehmer\nLeitung: Michael Bühler\nTelefon:  0151-50505958",
+          "bookable_id": "6b0b2a94fe00510b31ab53c4",
+          "bookable_start": "2027-08-21",
+          "bookable_end": "2027-08-28",
+          "free_places": 6,
+          "max_places": 7,
+          "bookable_places": 6,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6b0b2e7dcc3cf574005850ee",
+        "changed_fields": [
+          "bookable_places",
+          "free_places"
+        ],
+        "changes": {
+          "bookable_places": {
+            "from": 6,
+            "to": 5
+          },
+          "free_places": {
+            "from": 6,
+            "to": 5
+          }
+        },
+        "current": {
+          "id": "6b0b2e7dcc3cf574005850ee",
+          "number": "20270829_B_001",
+          "title": "Hüttentour in den Pyrenäen (29.08.-06.09.2027)",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Bergsteigen"
+          ],
+          "date_from": "2027-08-29",
+          "date_to": "2027-09-06",
+          "locations": [
+            "Bahnhof Canfranc"
+          ],
+          "description": "Sonntag 29. August bis Montag 6. September 2027\nAnreise nach Canfranc Bahnhof erfolgt individuell. Es bietet sich an, mit dem TGV über Paris bis Pau zu fahren und dann mit dem lokalen Zug und Bus bis Canfranc zu reisen.\nDie Pyrenäen zeigen sich im westlichen Teil moderater. Die ersten Wandertage enthalten noch wenige anspruchsvolle Stellen, danach verlaufen die Wege zunehmend in niedrigeren Regionen. Durch die längeren Etappen ist aber eine gute Kondition gefragt.\nDie längste Etappe ist ca. 30 km lang und mit je 1000 HM Auf- und Abstieg verbunden. Auch ein Tagesabstieg von insgesamt 1800 HM sollte kein Problem darstellen.\nWir übernachten zuerst in typischen Berghütten und in der zweiten Hälfte in Hotels mit Doppelzimmern.\nVon Hendaye besteht die Möglichkeit, innerhalb eines Tages mit TGVs über Paris nach Mannheim od. Karlsruhe zurück zu fahren.\n\nAnforderungen: \nKondition für 30 km und bis zu 1200 HM Aufstieg oder auch mal 1800 HM Abstieg. \nSchwindelfreiheit und angstloses Gehen in unmarkiertem Gelände. Eine leichte Kletterei muss möglich sein.\nAb 18 Jahren\nMitgliedschaft im Alpenverein\n\nUnterkünfte: Bewirtete Berghütten und Hotels\nVerpflegung: Halbpension in den Hütten; Übernachtung und Frühstück in den Hotels und Abendessen in Restaurants; Marschverpflegung kann meist in den Hütten erworben werden.\nVortreffen: Termin muss noch ausgemacht werden\nTeilnehmerzahl: max 7 Teilnehmer\nLeitung: Michael Bühler\nTelefon: 0151-50505958",
+          "bookable_id": "6b0b2e7ecc3cf574005850f0",
+          "bookable_start": "2027-08-29",
+          "bookable_end": "2027-09-06",
+          "free_places": 5,
+          "max_places": 7,
+          "bookable_places": 5,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6b0b2e7dcc3cf574005850ee",
+          "number": "20270829_B_001",
+          "title": "Hüttentour in den Pyrenäen (29.08.-06.09.2027)",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Bergsteigen"
+          ],
+          "date_from": "2027-08-29",
+          "date_to": "2027-09-06",
+          "locations": [
+            "Bahnhof Canfranc"
+          ],
+          "description": "Sonntag 29. August bis Montag 6. September 2027\nAnreise nach Canfranc Bahnhof erfolgt individuell. Es bietet sich an, mit dem TGV über Paris bis Pau zu fahren und dann mit dem lokalen Zug und Bus bis Canfranc zu reisen.\nDie Pyrenäen zeigen sich im westlichen Teil moderater. Die ersten Wandertage enthalten noch wenige anspruchsvolle Stellen, danach verlaufen die Wege zunehmend in niedrigeren Regionen. Durch die längeren Etappen ist aber eine gute Kondition gefragt.\nDie längste Etappe ist ca. 30 km lang und mit je 1000 HM Auf- und Abstieg verbunden. Auch ein Tagesabstieg von insgesamt 1800 HM sollte kein Problem darstellen.\nWir übernachten zuerst in typischen Berghütten und in der zweiten Hälfte in Hotels mit Doppelzimmern.\nVon Hendaye besteht die Möglichkeit, innerhalb eines Tages mit TGVs über Paris nach Mannheim od. Karlsruhe zurück zu fahren.\n\nAnforderungen: \nKondition für 30 km und bis zu 1200 HM Aufstieg oder auch mal 1800 HM Abstieg. \nSchwindelfreiheit und angstloses Gehen in unmarkiertem Gelände. Eine leichte Kletterei muss möglich sein.\nAb 18 Jahren\nMitgliedschaft im Alpenverein\n\nUnterkünfte: Bewirtete Berghütten und Hotels\nVerpflegung: Halbpension in den Hütten; Übernachtung und Frühstück in den Hotels und Abendessen in Restaurants; Marschverpflegung kann meist in den Hütten erworben werden.\nVortreffen: Termin muss noch ausgemacht werden\nTeilnehmerzahl: max 7 Teilnehmer\nLeitung: Michael Bühler\nTelefon: 0151-50505958",
+          "bookable_id": "6b0b2e7ecc3cf574005850f0",
+          "bookable_start": "2027-08-29",
+          "bookable_end": "2027-09-06",
+          "free_places": 6,
+          "max_places": 7,
+          "bookable_places": 6,
           "waitlist_active": true,
           "bookable_canceled": false
         }

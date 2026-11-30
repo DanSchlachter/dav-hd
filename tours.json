@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-11-29T14:41:00.095293+00:00",
+  "timestamp": "2026-11-30T17:39:11.807568+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
-  "tour_count": 84,
+  "tour_count": 100,
   "tours": [
     {
       "id": "69a854c02d4becde2f9ba537",
@@ -1080,31 +1080,6 @@
       "bookable_canceled": false
     },
     {
-      "id": "6a919143c28f2b6de7defaf2",
-      "number": null,
-      "title": "Mittwochswanderung",
-      "type": "TOUR",
-      "canceled": false,
-      "cancel_reason": null,
-      "categories": [
-        "Wandern"
-      ],
-      "date_from": "2026-11-18",
-      "date_to": "2026-11-18",
-      "locations": [
-        "Heidelberg Hauptbahnhof S 7"
-      ],
-      "description": "Mauer, Salzberghütte, Schlangenweg, Waldwimmersbach (Einkehr)\n14 Km; 280Hm; Gehzeit ca. 4 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:04 Uhr S 7 nach Eppingen\nWanderführerin erwartet die Gruppe am Bahnhof Mauer mit Hund Arya\n-Anmeldung nicht erforderlich-",
-      "bookable_id": null,
-      "bookable_start": "",
-      "bookable_end": "",
-      "free_places": null,
-      "max_places": null,
-      "bookable_places": null,
-      "waitlist_active": null,
-      "bookable_canceled": false
-    },
-    {
       "id": "6a91919b3c8ac3a04abf9ffa",
       "number": null,
       "title": "Mittwochswanderung",
@@ -1142,9 +1117,9 @@
       "date_from": "2026-12-30",
       "date_to": "2026-12-30",
       "locations": [
-        "NN"
+        "Heidelberg Hbf. Bus Linie 34"
       ],
-      "description": "N.D.",
+      "description": "Heiligkreuzsteinach, Stiefelhöhe, Oberabsteinach, Reisen (Schlusseinkehr)\n18,5 Km; 520 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Bus Linie 34 Hbf. 08:46 Uhr; Bismarkpl. 08:54 Uhr\n-Anmeldung nicht erforderlich-",
       "bookable_id": "6a91922dc28f2b6de7deff4b",
       "bookable_start": "2026-12-30",
       "bookable_end": "2026-12-30",
@@ -1192,9 +1167,9 @@
       "date_from": "2026-12-19",
       "date_to": "2026-12-19",
       "locations": [
-        "NN"
+        "Heidelberg Hbf S 1"
       ],
-      "description": "N.D.",
+      "description": "Schopp, Hüttenkopf, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 380 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08:04 Uhr S1 Richtung Homburg\n-Anmeldung nicht erforderlich-",
       "bookable_id": "6a9193633c8ac3a04abfb5f3",
       "bookable_start": "2026-12-19",
       "bookable_end": "2026-12-19",
@@ -1223,9 +1198,9 @@
       "bookable_id": "6a9193ffc28f2b6de7df0637",
       "bookable_start": "2026-12-20",
       "bookable_end": "2026-12-20",
-      "free_places": 7,
+      "free_places": 5,
       "max_places": 10,
-      "bookable_places": 7,
+      "bookable_places": 5,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1348,9 +1323,9 @@
       "bookable_id": "6aa907f60364f6427737aae9",
       "bookable_start": "2026-12-13",
       "bookable_end": "2026-12-13",
-      "free_places": 2,
+      "free_places": 1,
       "max_places": 5,
-      "bookable_places": 2,
+      "bookable_places": 1,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1995,6 +1970,31 @@
       "bookable_canceled": false
     },
     {
+      "id": "6afc57092b2f912ac1cfb168",
+      "number": "202700506_B_001",
+      "title": "Trekking auf dem Skye Trail – Schottland (Zeitraum 06.-30.05.2027)",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Bergsteigen"
+      ],
+      "date_from": "2027-05-06",
+      "date_to": "2027-05-06",
+      "locations": [
+        "Isle of Skye"
+      ],
+      "description": "Führungstour: 8–9 Tage im Zeitraum 06.–30.05.2027 \nTrekking auf dem Skye Trail – Schottland \nDie Isle of Skye gehört zu den landschaftlich spektakulärsten Regionen Schottlands. Der rund 130 km lange Skye Trail führt vom nördlichsten Zipfel der Insel bis nach Broadford im Süden. Unterwegs erwarten uns schroffe Bergketten, bizarre Felsformationen, einsame Küstenlandschaften, weite Moorgebiete und beeindruckende Ausblicke auf den Atlantik. \nZu den landschaftlichen Höhepunkten gehören der spektakuläre Trotternish Ridge mit dem Old Man of Storr und dem Quiraing, die wilde Küstenlandschaft der Insel sowie die beeindruckende Bergkulisse der Cuillin Mountains. \nAnders als der bekannte West Highland Way ist der Skye Trail kein ausgebauter Fernwanderweg. Die Route ist nicht markiert und führt über längere Abschnitte durch wegloses, unwegsames Gelände. Wir wandern über steile Grashänge, felsige Bergpfade, ausgesetzte Küstenwege und durch teilweise sumpfige Moorlandschaften. Besonders die lange Überschreitung des Trotternish Ridge mit ihren steilen Auf- und Abstiegen und wenigen Ausweichmöglichkeiten ist anspruchsvoll. \nWir sind bewusst früh in der Wandersaison unterwegs. Der Mai gehört zu den vergleichsweise trockenen Monaten auf Skye, und das Risiko, von den berüchtigten schottischen Stechmücken (Midges) geplagt zu werden, ist noch gering. Dafür müssen wir in höheren Lagen mit einzelnen Altschneefeldern und möglicherweise winterlichen Bedingungen rechnen. \nWir sind mit dem Zelt unterwegs, was uns eine große Flexibilität bei der Reiseroute und der wetterabhängigen Planung unserer Tagesetappen gibt. Je nach Etappenziel übernachten wir auf Campingplätzen oder an geeigneten Plätzen in der Natur. Zwischendurch werden wir auch einige Nächte in einfachen Herbergen oder Hostels verbringen. \nAnforderungen: \nDie Tour richtet sich an erfahrene, konditionsstarke Bergwanderer und ist deutlich anspruchsvoller als klassische Fernwanderwege wie der West Highland Way. \nWir sind durchschnittlich 7–9 Stunden täglich unterwegs, auf einzelnen Etappen auch länger. Du solltest Kondition für Tagesetappen von 15–25 km mit voller Trekkingausrüstung (Zelt, Schlafsack und Verpflegung) mitbringen. Auf der Überschreitung des Trotternish Ridge sind zudem zahlreiche Auf- und Abstiege mit insgesamt erheblichen Höhenmetern zu bewältigen. \nVorausgesetzt werden sehr gute Trittsicherheit auch in weglosem, steilem und rutschigem Gelände, Schwindelfreiheit auf ausgesetzten Passagen sowie Erfahrung mit anspruchsvollen Bergwanderungen. Du solltest außerdem mit rauem Wetter, starkem Wind, Regen und schlechter Sicht zurechtkommen. Einzelne Bachquerungen können bei starkem Regen schwierig oder unpassierbar werden. Verbleibende Altschneefelder können gegebenenfalls Anpassungen der Route erforderlich machen. \nAblauf & Kosten: \nUm die Flugkosten möglichst gering zu halten (Ziel unter 300 Euro), buchen wir nach der Vorbesprechung gemeinsam innerhalb des angegebenen Zeitfensters. Geplant sind insgesamt 9–10 Reisetage einschließlich An- und Abreise. \nIch rechne mit 2–3 Übernachtungen in einfachen Herbergen oder Hostels (ca. 50–70 Euro pro Nacht). Ansonsten fallen Transferkosten sowie Kosten für Verpflegung und Campingplätze an. Die genaue Tourenplanung erfolgt in Abhängigkeit von den Flugverbindungen, den verfügbaren Unterkünften und den Wetterverhältnissen. \nFür die Einreise nach Großbritannien sind ein gültiger Reisepass und eine elektronische Einreisegenehmigung (ETA) erforderlich. \nAnmeldeschluss: 04.01.2027 \nVorbesprechung (virtuell): 13.01.2027, 19:30 Uhr \nTeilnehmer: 6 \n \nMitglieder von Fremdsektionen zahlen EUR 10,- je Tourentag",
+      "bookable_id": "6afc57092b2f912ac1cfb16b",
+      "bookable_start": "2027-05-06",
+      "bookable_end": "2027-05-06",
+      "free_places": 7,
+      "max_places": 7,
+      "bookable_places": 7,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
       "id": "6afda213d4feedc675efa79f",
       "number": "20270225_B_001",
       "title": "Schneeschuhtour: Erholsamer Winteraufenthalt in der Gauenhütte (25.02.-28.02.2027)",
@@ -2017,31 +2017,6 @@
       "free_places": 3,
       "max_places": 7,
       "bookable_places": 3,
-      "waitlist_active": true,
-      "bookable_canceled": false
-    },
-    {
-      "id": "6afc57092b2f912ac1cfb168",
-      "number": "202700506_B_001",
-      "title": "Trekking auf dem Skye Trail – Schottland (Zeitraum 06.-30.05.2027)",
-      "type": "TOUR",
-      "canceled": false,
-      "cancel_reason": null,
-      "categories": [
-        "Bergsteigen"
-      ],
-      "date_from": "2027-05-06",
-      "date_to": "2027-05-06",
-      "locations": [
-        "Isle of Skye"
-      ],
-      "description": "Führungstour: 8–9 Tage im Zeitraum 06.–30.05.2027 \nTrekking auf dem Skye Trail – Schottland \nDie Isle of Skye gehört zu den landschaftlich spektakulärsten Regionen Schottlands. Der rund 130 km lange Skye Trail führt vom nördlichsten Zipfel der Insel bis nach Broadford im Süden. Unterwegs erwarten uns schroffe Bergketten, bizarre Felsformationen, einsame Küstenlandschaften, weite Moorgebiete und beeindruckende Ausblicke auf den Atlantik. \nZu den landschaftlichen Höhepunkten gehören der spektakuläre Trotternish Ridge mit dem Old Man of Storr und dem Quiraing, die wilde Küstenlandschaft der Insel sowie die beeindruckende Bergkulisse der Cuillin Mountains. \nAnders als der bekannte West Highland Way ist der Skye Trail kein ausgebauter Fernwanderweg. Die Route ist nicht markiert und führt über längere Abschnitte durch wegloses, unwegsames Gelände. Wir wandern über steile Grashänge, felsige Bergpfade, ausgesetzte Küstenwege und durch teilweise sumpfige Moorlandschaften. Besonders die lange Überschreitung des Trotternish Ridge mit ihren steilen Auf- und Abstiegen und wenigen Ausweichmöglichkeiten ist anspruchsvoll. \nWir sind bewusst früh in der Wandersaison unterwegs. Der Mai gehört zu den vergleichsweise trockenen Monaten auf Skye, und das Risiko, von den berüchtigten schottischen Stechmücken (Midges) geplagt zu werden, ist noch gering. Dafür müssen wir in höheren Lagen mit einzelnen Altschneefeldern und möglicherweise winterlichen Bedingungen rechnen. \nWir sind mit dem Zelt unterwegs, was uns eine große Flexibilität bei der Reiseroute und der wetterabhängigen Planung unserer Tagesetappen gibt. Je nach Etappenziel übernachten wir auf Campingplätzen oder an geeigneten Plätzen in der Natur. Zwischendurch werden wir auch einige Nächte in einfachen Herbergen oder Hostels verbringen. \nAnforderungen: \nDie Tour richtet sich an erfahrene, konditionsstarke Bergwanderer und ist deutlich anspruchsvoller als klassische Fernwanderwege wie der West Highland Way. \nWir sind durchschnittlich 7–9 Stunden täglich unterwegs, auf einzelnen Etappen auch länger. Du solltest Kondition für Tagesetappen von 15–25 km mit voller Trekkingausrüstung (Zelt, Schlafsack und Verpflegung) mitbringen. Auf der Überschreitung des Trotternish Ridge sind zudem zahlreiche Auf- und Abstiege mit insgesamt erheblichen Höhenmetern zu bewältigen. \nVorausgesetzt werden sehr gute Trittsicherheit auch in weglosem, steilem und rutschigem Gelände, Schwindelfreiheit auf ausgesetzten Passagen sowie Erfahrung mit anspruchsvollen Bergwanderungen. Du solltest außerdem mit rauem Wetter, starkem Wind, Regen und schlechter Sicht zurechtkommen. Einzelne Bachquerungen können bei starkem Regen schwierig oder unpassierbar werden. Verbleibende Altschneefelder können gegebenenfalls Anpassungen der Route erforderlich machen. \nAblauf & Kosten: \nUm die Flugkosten möglichst gering zu halten (Ziel unter 300 Euro), buchen wir nach der Vorbesprechung gemeinsam innerhalb des angegebenen Zeitfensters. Geplant sind insgesamt 9–10 Reisetage einschließlich An- und Abreise. \nIch rechne mit 2–3 Übernachtungen in einfachen Herbergen oder Hostels (ca. 50–70 Euro pro Nacht). Ansonsten fallen Transferkosten sowie Kosten für Verpflegung und Campingplätze an. Die genaue Tourenplanung erfolgt in Abhängigkeit von den Flugverbindungen, den verfügbaren Unterkünften und den Wetterverhältnissen. \nFür die Einreise nach Großbritannien sind ein gültiger Reisepass und eine elektronische Einreisegenehmigung (ETA) erforderlich. \nAnmeldeschluss: 04.01.2027 \nVorbesprechung (virtuell): 13.01.2027, 19:30 Uhr \nTeilnehmer: 6 \n \nMitglieder von Fremdsektionen zahlen EUR 10,- je Tourentag",
-      "bookable_id": "6afc57092b2f912ac1cfb16b",
-      "bookable_start": "2027-05-06",
-      "bookable_end": "2027-05-06",
-      "free_places": 7,
-      "max_places": 7,
-      "bookable_places": 7,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -2089,9 +2064,9 @@
       "bookable_id": "6b0b2a94fe00510b31ab53c4",
       "bookable_start": "2027-08-21",
       "bookable_end": "2027-08-28",
-      "free_places": 6,
+      "free_places": 5,
       "max_places": 7,
-      "bookable_places": 6,
+      "bookable_places": 5,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -2114,9 +2089,434 @@
       "bookable_id": "6b0b2e7ecc3cf574005850f0",
       "bookable_start": "2027-08-29",
       "bookable_end": "2027-09-06",
-      "free_places": 6,
+      "free_places": 5,
       "max_places": 7,
-      "bookable_places": 6,
+      "bookable_places": 5,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0d27e76d092f618f2d184c",
+      "number": null,
+      "title": "Mittwochswanderung, \"Heilige Drei Könige\"",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-01-06",
+      "date_to": "2027-01-06",
+      "locations": [
+        "N.N"
+      ],
+      "description": "-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0d27e76d092f618f2d184e",
+      "bookable_start": "2027-01-06",
+      "bookable_end": "2027-01-06",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0d29e0fe00510b31b41c4f",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-01-08",
+      "date_to": "2027-01-08",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0d29e0fe00510b31b41c51",
+      "bookable_start": "2027-01-08",
+      "bookable_end": "2027-01-08",
+      "free_places": 0,
+      "max_places": 0,
+      "bookable_places": 0,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0d2a38fe00510b31b41dcc",
+      "number": null,
+      "title": "Mittwochswanderung, Senioren",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-01-13",
+      "date_to": "2027-01-13",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0d2a38fe00510b31b41dce",
+      "bookable_start": "2027-01-13",
+      "bookable_end": "2027-01-13",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0d2b0afe00510b31b42384",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-01-15",
+      "date_to": "2027-01-15",
+      "locations": [
+        "N.N."
+      ],
+      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0d2b0bfe00510b31b42386",
+      "bookable_start": "2027-01-15",
+      "bookable_end": "2027-01-15",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0d2b9fcc3cf57400678c75",
+      "number": null,
+      "title": "Samstagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-01-16",
+      "date_to": "2027-01-16",
+      "locations": [
+        "N.N."
+      ],
+      "description": "N.D.\n\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0d2b9fcc3cf57400678c77",
+      "bookable_start": "2027-01-16",
+      "bookable_end": "2027-01-16",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0d2c48cc3cf57400679452",
+      "number": null,
+      "title": "Mittwochswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-01-20",
+      "date_to": "2027-01-20",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0d2c48cc3cf57400679454",
+      "bookable_start": "2027-01-20",
+      "bookable_end": "2027-01-20",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0d2c7dcc3cf574006795e6",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-01-22",
+      "date_to": "2027-01-22",
+      "locations": [
+        "N.N."
+      ],
+      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0d2c7dcc3cf574006795e8",
+      "bookable_start": "2027-01-22",
+      "bookable_end": "2027-01-22",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0d2da6fe00510b31b4521e",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-01-29",
+      "date_to": "2027-01-29",
+      "locations": [
+        "N.N."
+      ],
+      "description": "-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0d2da7fe00510b31b45220",
+      "bookable_start": "2027-01-29",
+      "bookable_end": "2027-01-29",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0d2edccc3cf5740067d23e",
+      "number": null,
+      "title": "In-Between-Gruppe Sonntagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-01-24",
+      "date_to": "2027-01-24",
+      "locations": [
+        "N.N."
+      ],
+      "description": "ND\n\n-Anmeldung erorderlich-",
+      "bookable_id": "6b0d2edccc3cf5740067d240",
+      "bookable_start": "2027-01-24",
+      "bookable_end": "2027-01-24",
+      "free_places": 10,
+      "max_places": 10,
+      "bookable_places": 10,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0da3529c30a834b090ec6a",
+      "number": null,
+      "title": "Mittwochswanderung, Senioren",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-02-03",
+      "date_to": "2027-02-03",
+      "locations": [
+        "N.N."
+      ],
+      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0da3529c30a834b090ec6c",
+      "bookable_start": "2027-02-03",
+      "bookable_end": "2027-02-03",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0da3c99c30a834b090f287",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-02-12",
+      "date_to": "2027-02-12",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0da3c99c30a834b090f289",
+      "bookable_start": "2027-02-12",
+      "bookable_end": "2027-02-12",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0da453d09892fcdcebf781",
+      "number": null,
+      "title": "Mittwochswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-02-17",
+      "date_to": "2027-02-17",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0da453d09892fcdcebf783",
+      "bookable_start": "2027-02-17",
+      "bookable_end": "2027-02-17",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0da4e9a32794edc848b3e5",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-02-19",
+      "date_to": "2027-02-19",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0da4e9a32794edc848b3e7",
+      "bookable_start": "2027-02-19",
+      "bookable_end": "2027-02-19",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0da6059c30a834b0913111",
+      "number": null,
+      "title": "Samstagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-02-27",
+      "date_to": "2027-02-27",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.D.\n\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0da6059c30a834b0913114",
+      "bookable_start": "2027-02-27",
+      "bookable_end": "2027-02-27",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0da7979c30a834b0913d9c",
+      "number": null,
+      "title": "Mittwochswanderung, Senioren",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-03-03",
+      "date_to": "2027-03-03",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0da7989c30a834b0913d9e",
+      "bookable_start": "2027-03-03",
+      "bookable_end": "2027-03-03",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0da86aa32794edc848ded9",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-02-05",
+      "date_to": "2027-02-05",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0da86aa32794edc848dedd",
+      "bookable_start": "2027-02-05",
+      "bookable_end": "2027-02-05",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0da92ea32794edc848e37d",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-02-26",
+      "date_to": "2027-02-26",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0da92ea32794edc848e37f",
+      "bookable_start": "2027-02-26",
+      "bookable_end": "2027-02-26",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
       "waitlist_active": true,
       "bookable_canceled": false
     }
