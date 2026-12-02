@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T17:39:11.807568+00:00",
+  "timestamp": "2026-12-02T00:36:41.366990+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
   "tour_count": 100,
   "tours": [
@@ -1044,7 +1044,7 @@
       "locations": [
         "Heidelberg Hbf. S 1"
       ],
-      "description": "Haltestelle Neckargemünd-Altstadt, Bockfelsenhütte, Rainbach, Neckarsteinach,\n Abschlusseinkehr im Gasthaus \"Zum Schwanen\" in Neckarsteinach  um13:00 Uhr\n7 Km; 94 Hm; Gehzeit ca. 2,5 Std.\nWanderführer: Bodo\n -Anmeldung für Schlusseinkehr unbedingt erforderlich- bis 04.12.2026!",
+      "description": "Haltestelle Neckargemünd-Altstadt, Bockfelsenhütte, Rainbach, Neckarsteinach,\n Abschlusseinkehr im Gasthaus \"Zum Schwanen\" in Neckarsteinach  um13:00 Uhr\n7 Km; 94 Hm; Gehzeit ca. 2,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 09:55 Uhr S 1 Richtung Osterburken\nWanderführer: Bodo\n -Anmeldung für Schlusseinkehr unbedingt erforderlich- bis 04.12.2026!",
       "bookable_id": "6a918f403c8ac3a04abf8262",
       "bookable_start": "2026-12-11",
       "bookable_end": "2026-12-11",
@@ -1169,7 +1169,7 @@
       "locations": [
         "Heidelberg Hbf S 1"
       ],
-      "description": "Schopp, Hüttenkopf, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 380 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08:04 Uhr S1 Richtung Homburg\n-Anmeldung nicht erforderlich-",
+      "description": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08:04 Uhr S1 Richtung Homburg\n-Anmeldung nicht erforderlich-",
       "bookable_id": "6a9193633c8ac3a04abfb5f3",
       "bookable_start": "2026-12-19",
       "bookable_end": "2026-12-19",
@@ -1372,13 +1372,13 @@
         "Deutscher Alpenverein Sektion Heidelberg"
       ],
       "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:00 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
-      "bookable_id": "6acb629467344b53bb129609",
-      "bookable_start": "2026-12-02",
-      "bookable_end": "2026-12-16",
-      "free_places": 2,
-      "max_places": 15,
-      "bookable_places": 3,
-      "waitlist_active": true,
+      "bookable_id": null,
+      "bookable_start": "",
+      "bookable_end": "",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": null,
       "bookable_canceled": false
     },
     {
