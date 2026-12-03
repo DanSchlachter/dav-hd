@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T00:36:41.366990+00:00",
+  "timestamp": "2026-12-03T05:47:55.204430+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
   "tour_count": 100,
   "tours": [
@@ -945,13 +945,13 @@
         "Heidelberg Hbf S 3"
       ],
       "description": "Speyer, Altstadt, Dom, Rheinufer\n(Mittagseinkehr), Weihnachtsmarkt\n7 Km; 15 Hm; Gehzeit  ca. 3 Std.\nAbfahrt Heidelberg Hauptbahnhof 09:13 Uhr S 3 nach Speyer\n-Anmeldung nicht erforderlich-",
-      "bookable_id": "6a918ace3c8ac3a04abf438c",
-      "bookable_start": "2026-12-02",
-      "bookable_end": "2026-12-02",
+      "bookable_id": null,
+      "bookable_start": "",
+      "bookable_end": "",
       "free_places": null,
       "max_places": null,
       "bookable_places": null,
-      "waitlist_active": true,
+      "waitlist_active": null,
       "bookable_canceled": false
     },
     {
@@ -1912,9 +1912,9 @@
       "bookable_id": "6af575babe461bb584627122",
       "bookable_start": "2027-08-28",
       "bookable_end": "2027-09-05",
-      "free_places": 8,
+      "free_places": 3,
       "max_places": 9,
-      "bookable_places": 8,
+      "bookable_places": 3,
       "waitlist_active": true,
       "bookable_canceled": false
     },
