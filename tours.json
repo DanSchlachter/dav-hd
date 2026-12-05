@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T06:29:44.450703+00:00",
+  "timestamp": "2026-12-05T14:49:53.204650+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
   "tour_count": 100,
   "tours": [
@@ -1020,13 +1020,13 @@
         "Heidelberg Hbf S 1"
       ],
       "description": "Neidenfels, Mollenkopf, Hochspeyer (Schlusseinkehr)\n18 Km; 500 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:04 Uhr S 1 Richtung  Homburg\n-Anmeldung nicht erforderlich-",
-      "bookable_id": "6a918ee7c28f2b6de7deed03",
-      "bookable_start": "2026-12-04",
-      "bookable_end": "2026-12-04",
+      "bookable_id": null,
+      "bookable_start": "",
+      "bookable_end": "",
       "free_places": null,
       "max_places": null,
       "bookable_places": null,
-      "waitlist_active": true,
+      "waitlist_active": null,
       "bookable_canceled": false
     },
     {
@@ -1198,9 +1198,9 @@
       "bookable_id": "6a9193ffc28f2b6de7df0637",
       "bookable_start": "2026-12-20",
       "bookable_end": "2026-12-20",
-      "free_places": 5,
+      "free_places": 4,
       "max_places": 10,
-      "bookable_places": 5,
+      "bookable_places": 4,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1401,9 +1401,9 @@
       "bookable_id": "6acbeba267344b53bb15ba40",
       "bookable_start": "2027-01-15",
       "bookable_end": "2027-01-18",
-      "free_places": 4,
+      "free_places": 3,
       "max_places": 6,
-      "bookable_places": 4,
+      "bookable_places": 3,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1427,9 +1427,9 @@
       "bookable_id": "6acbed1459257517ccaed3fc",
       "bookable_start": "2027-02-19",
       "bookable_end": "2027-02-22",
-      "free_places": 4,
+      "free_places": 2,
       "max_places": 6,
-      "bookable_places": 4,
+      "bookable_places": 2,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1505,9 +1505,9 @@
       "bookable_id": "6acc683b59257517ccaf669f",
       "bookable_start": "2027-02-10",
       "bookable_end": "2027-02-17",
-      "free_places": 11,
+      "free_places": 9,
       "max_places": 12,
-      "bookable_places": 11,
+      "bookable_places": 9,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1661,9 +1661,9 @@
       "bookable_id": "6ad1d2da108f1685efc3b8e0",
       "bookable_start": "2027-01-12",
       "bookable_end": "2027-01-19",
-      "free_places": 7,
+      "free_places": 6,
       "max_places": 10,
-      "bookable_places": 7,
+      "bookable_places": 6,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1912,9 +1912,9 @@
       "bookable_id": "6af575babe461bb584627122",
       "bookable_start": "2027-08-28",
       "bookable_end": "2027-09-05",
-      "free_places": 3,
+      "free_places": 0,
       "max_places": 9,
-      "bookable_places": 3,
+      "bookable_places": 0,
       "waitlist_active": true,
       "bookable_canceled": false
     },
