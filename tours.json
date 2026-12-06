@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T14:49:53.204650+00:00",
+  "timestamp": "2026-12-06T14:48:51.129376+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
   "tour_count": 100,
   "tours": [
@@ -2014,9 +2014,9 @@
       "bookable_id": "6afda213d4feedc675efa7a4",
       "bookable_start": "2027-02-25",
       "bookable_end": "2027-02-28",
-      "free_places": 3,
+      "free_places": 0,
       "max_places": 7,
-      "bookable_places": 3,
+      "bookable_places": 0,
       "waitlist_active": true,
       "bookable_canceled": false
     },

@@ -1,497 +1,79 @@
 {
-  "timestamp": "2026-12-05T14:49:53.215453+00:00",
-  "previous_timestamp": "2026-12-04T06:29:44.450703+00:00",
+  "timestamp": "2026-12-06T14:48:51.135650+00:00",
+  "previous_timestamp": "2026-12-05T14:49:53.204650+00:00",
   "summary": {
     "added": 0,
     "removed": 0,
-    "modified": 7
+    "modified": 1
   },
   "changes": {
     "added": [],
     "removed": [],
     "modified": [
       {
-        "id": "6a918ee7c28f2b6de7deed01",
+        "id": "6afda213d4feedc675efa79f",
         "changed_fields": [
-          "bookable_end",
-          "bookable_start",
-          "bookable_id",
-          "waitlist_active"
+          "bookable_places",
+          "free_places"
         ],
         "changes": {
-          "bookable_end": {
-            "from": "2026-12-04",
-            "to": ""
-          },
-          "bookable_start": {
-            "from": "2026-12-04",
-            "to": ""
-          },
-          "bookable_id": {
-            "from": "6a918ee7c28f2b6de7deed03",
-            "to": null
-          },
-          "waitlist_active": {
-            "from": true,
-            "to": null
-          }
-        },
-        "current": {
-          "id": "6a918ee7c28f2b6de7deed01",
-          "number": null,
-          "title": "Freitagswanderung",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Wandern"
-          ],
-          "date_from": "2026-12-04",
-          "date_to": "2026-12-04",
-          "locations": [
-            "Heidelberg Hbf S 1"
-          ],
-          "description": "Neidenfels, Mollenkopf, Hochspeyer (Schlusseinkehr)\n18 Km; 500 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:04 Uhr S 1 Richtung  Homburg\n-Anmeldung nicht erforderlich-",
-          "bookable_id": null,
-          "bookable_start": "",
-          "bookable_end": "",
-          "free_places": null,
-          "max_places": null,
-          "bookable_places": null,
-          "waitlist_active": null,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6a918ee7c28f2b6de7deed01",
-          "number": null,
-          "title": "Freitagswanderung",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Wandern"
-          ],
-          "date_from": "2026-12-04",
-          "date_to": "2026-12-04",
-          "locations": [
-            "Heidelberg Hbf S 1"
-          ],
-          "description": "Neidenfels, Mollenkopf, Hochspeyer (Schlusseinkehr)\n18 Km; 500 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:04 Uhr S 1 Richtung  Homburg\n-Anmeldung nicht erforderlich-",
-          "bookable_id": "6a918ee7c28f2b6de7deed03",
-          "bookable_start": "2026-12-04",
-          "bookable_end": "2026-12-04",
-          "free_places": null,
-          "max_places": null,
-          "bookable_places": null,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6a9193ffc28f2b6de7df0635",
-        "changed_fields": [
-          "free_places",
-          "bookable_places"
-        ],
-        "changes": {
-          "free_places": {
-            "from": 5,
-            "to": 4
-          },
           "bookable_places": {
-            "from": 5,
-            "to": 4
-          }
-        },
-        "current": {
-          "id": "6a9193ffc28f2b6de7df0635",
-          "number": null,
-          "title": "In-Between-Gruppe Sonntagswanderung",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Wandern"
-          ],
-          "date_from": "2026-12-20",
-          "date_to": "2026-12-20",
-          "locations": [
-            "NN"
-          ],
-          "description": "ND",
-          "bookable_id": "6a9193ffc28f2b6de7df0637",
-          "bookable_start": "2026-12-20",
-          "bookable_end": "2026-12-20",
-          "free_places": 4,
-          "max_places": 10,
-          "bookable_places": 4,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6a9193ffc28f2b6de7df0635",
-          "number": null,
-          "title": "In-Between-Gruppe Sonntagswanderung",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Wandern"
-          ],
-          "date_from": "2026-12-20",
-          "date_to": "2026-12-20",
-          "locations": [
-            "NN"
-          ],
-          "description": "ND",
-          "bookable_id": "6a9193ffc28f2b6de7df0637",
-          "bookable_start": "2026-12-20",
-          "bookable_end": "2026-12-20",
-          "free_places": 5,
-          "max_places": 10,
-          "bookable_places": 5,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6acbeba267344b53bb15ba3e",
-        "changed_fields": [
-          "free_places",
-          "bookable_places"
-        ],
-        "changes": {
-          "free_places": {
-            "from": 4,
-            "to": 3
-          },
-          "bookable_places": {
-            "from": 4,
-            "to": 3
-          }
-        },
-        "current": {
-          "id": "6acbeba267344b53bb15ba3e",
-          "number": "2027AUS_002",
-          "title": "LVS-Ausbildung - Einführung in die Handhabung des LVS-Gerätes, der Lawinensonde und -schaufel",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Skibergsteigen"
-          ],
-          "date_from": "2027-01-15",
-          "date_to": "2027-01-18",
-          "locations": [
-            "Sattelbergalm, 6156 Neder, Gries am Brenner, Österreich"
-          ],
-          "description": "Auch im heutigen High-Tech-Zeitalter kommt bei etwa 50 % von Lawinenverschütteten jegliche Hilfe zu spät: \nDas Lawinenopfer kann nicht rechtzeitig, das heißt binnen der ersten 15 Minuten der Verschüttung, lokalisiert und geborgen werden. Die Ursachen hierfür liegen zu oft in einer mangelnden Kenntnis der Suchtechniken und einer unzureichenden Vertrautheit mit dem LVS-Gerät. \nLernt mit aktuellen Lawinenverschüttetensuchgeräten umzugehen, übt erfolgreiche Suchstrategien ein und erlebt einen ‘Ernstfall‘ unter realistischen Bedingungen. \nFür Teilnehmer an Touren, die bisher an keinem Lawinen- oder Skitourenkurs teilgenommen haben, sehen wir das LVS-Training als verbindliche Voraussetzung an. \nVermittlung von Grundkenntnissen und -fähigkeiten in Suche und Bergung von Lawinenverschütteten mit LVS-Gerät, Lawinensonde und -schaufel. \nKursinhalte:\nInhalte: Funktionsweise des LVS-Gerätes, LVS-Geräte-Check (Empfangs- und Sendekontrolle)\nHandhabung der Lawinensonde, Signalsuche, Grobsuche, Feinsuche, Punktortung\nFreischaufeln des Verschütteten \nAusrüstungs- und Materialkunde\nGrundwissen in Schnee- und Lawinenkunde. \nAnforderungen: Mitglied im DAV, Teilnahme an der Theorie- und Seminarreihe Lawinenkunde, allgemeine Sportlichkeit. Ausrüstung \nAusrüstung: LVS-Gerät incl. Batterien (min. digitales 3-Antennen-Gerät), Lawinenschaufel und -sonde, Ski-/Teleskopstöcke, weiteres bei der Vorbesprechung. Skitourenski/Splitboard mit passenden Fellen und Harscheisen. Schneeschuhgänger sind ebenfalls willkommen. Tourenmaterial (Ski, Felle, Schuhe, Harscheisen oder Schneeschuhe) kann geliehen werden. \nMindestalter: ab 18 Jahre \nZiele: Finden und Ausgraben von Verschütteten durch sicheren Umgang mit dem LVS-Gerät, Einsatz von Sonde und Schaufel, Beurteilung von Gefahren im Vorfeld einer Skitour\nDauer: 4 Tage \nOrt: Obernberg (Wipptal) am Brenner \nVorbesprechung: wird noch mitgeteilt\nGebühr (ermässigt): EUR 160,- (EUR 120,-) \nTeilnehmerzahl: 4-6 \n \nUnterkunft und Verpflegung:\nWir wohnen in der Sattelbergalm in Gries am Brenner, Österreich\nDie Kosten für die Halbpension sind nicht in der Kursgebühr enthalten und müssen vor Ort selbst bezahlt werden (EUR  85,-/Nacht ) \n\nAnreise:\nDamit alle ihre Reise optimal planen können, hier die wichtigsten Eckdaten zu den gemeinsamen Fahrtzeiten sowie den flexiblen Alternativen:\nSektionsbus Hinfahrt: Wir starten am Freitagmorgen gegen 06:00 Uhr.\nSektionsbus Rückfahrt: Die Rückkehr ist für Montagabend gegen 20:00 Uhr geplant.\nFlexible Optionen für deine Planung:\nFalls du nicht die gesamte Zeit dabei sein kannst oder eine andere Verbindung bevorzugst, ist das kein Problem! Folgende Möglichkeiten stehen dir offen:\nSpätere Hinfahrt: Du kannst auch erst am Freitagnachmittag oder -abend individuell anreisen.\nFrühzeitige Abreise: Wenn du früher zurück musst, kannst du die Heimreise am Sonntagnachmittag gegen 16 Uhr antreten – hier bietet sich beispielsweise für eine Verbindung mit der Bahn an.\n\nFür ALLE Fragen steht dir die Kursleitung gerne zur Verfügung\n\nBitte nehmt vor der Anmeldung Kontakt mit dem Kursleiter auf\nmichael.pfisterer@alpenverein-heidelberg.de",
-          "bookable_id": "6acbeba267344b53bb15ba40",
-          "bookable_start": "2027-01-15",
-          "bookable_end": "2027-01-18",
-          "free_places": 3,
-          "max_places": 6,
-          "bookable_places": 3,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6acbeba267344b53bb15ba3e",
-          "number": "2027AUS_002",
-          "title": "LVS-Ausbildung - Einführung in die Handhabung des LVS-Gerätes, der Lawinensonde und -schaufel",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Skibergsteigen"
-          ],
-          "date_from": "2027-01-15",
-          "date_to": "2027-01-18",
-          "locations": [
-            "Sattelbergalm, 6156 Neder, Gries am Brenner, Österreich"
-          ],
-          "description": "Auch im heutigen High-Tech-Zeitalter kommt bei etwa 50 % von Lawinenverschütteten jegliche Hilfe zu spät: \nDas Lawinenopfer kann nicht rechtzeitig, das heißt binnen der ersten 15 Minuten der Verschüttung, lokalisiert und geborgen werden. Die Ursachen hierfür liegen zu oft in einer mangelnden Kenntnis der Suchtechniken und einer unzureichenden Vertrautheit mit dem LVS-Gerät. \nLernt mit aktuellen Lawinenverschüttetensuchgeräten umzugehen, übt erfolgreiche Suchstrategien ein und erlebt einen ‘Ernstfall‘ unter realistischen Bedingungen. \nFür Teilnehmer an Touren, die bisher an keinem Lawinen- oder Skitourenkurs teilgenommen haben, sehen wir das LVS-Training als verbindliche Voraussetzung an. \nVermittlung von Grundkenntnissen und -fähigkeiten in Suche und Bergung von Lawinenverschütteten mit LVS-Gerät, Lawinensonde und -schaufel. \nKursinhalte:\nInhalte: Funktionsweise des LVS-Gerätes, LVS-Geräte-Check (Empfangs- und Sendekontrolle)\nHandhabung der Lawinensonde, Signalsuche, Grobsuche, Feinsuche, Punktortung\nFreischaufeln des Verschütteten \nAusrüstungs- und Materialkunde\nGrundwissen in Schnee- und Lawinenkunde. \nAnforderungen: Mitglied im DAV, Teilnahme an der Theorie- und Seminarreihe Lawinenkunde, allgemeine Sportlichkeit. Ausrüstung \nAusrüstung: LVS-Gerät incl. Batterien (min. digitales 3-Antennen-Gerät), Lawinenschaufel und -sonde, Ski-/Teleskopstöcke, weiteres bei der Vorbesprechung. Skitourenski/Splitboard mit passenden Fellen und Harscheisen. Schneeschuhgänger sind ebenfalls willkommen. Tourenmaterial (Ski, Felle, Schuhe, Harscheisen oder Schneeschuhe) kann geliehen werden. \nMindestalter: ab 18 Jahre \nZiele: Finden und Ausgraben von Verschütteten durch sicheren Umgang mit dem LVS-Gerät, Einsatz von Sonde und Schaufel, Beurteilung von Gefahren im Vorfeld einer Skitour\nDauer: 4 Tage \nOrt: Obernberg (Wipptal) am Brenner \nVorbesprechung: wird noch mitgeteilt\nGebühr (ermässigt): EUR 160,- (EUR 120,-) \nTeilnehmerzahl: 4-6 \n \nUnterkunft und Verpflegung:\nWir wohnen in der Sattelbergalm in Gries am Brenner, Österreich\nDie Kosten für die Halbpension sind nicht in der Kursgebühr enthalten und müssen vor Ort selbst bezahlt werden (EUR  85,-/Nacht ) \n\nAnreise:\nDamit alle ihre Reise optimal planen können, hier die wichtigsten Eckdaten zu den gemeinsamen Fahrtzeiten sowie den flexiblen Alternativen:\nSektionsbus Hinfahrt: Wir starten am Freitagmorgen gegen 06:00 Uhr.\nSektionsbus Rückfahrt: Die Rückkehr ist für Montagabend gegen 20:00 Uhr geplant.\nFlexible Optionen für deine Planung:\nFalls du nicht die gesamte Zeit dabei sein kannst oder eine andere Verbindung bevorzugst, ist das kein Problem! Folgende Möglichkeiten stehen dir offen:\nSpätere Hinfahrt: Du kannst auch erst am Freitagnachmittag oder -abend individuell anreisen.\nFrühzeitige Abreise: Wenn du früher zurück musst, kannst du die Heimreise am Sonntagnachmittag gegen 16 Uhr antreten – hier bietet sich beispielsweise für eine Verbindung mit der Bahn an.\n\nFür ALLE Fragen steht dir die Kursleitung gerne zur Verfügung\n\nBitte nehmt vor der Anmeldung Kontakt mit dem Kursleiter auf\nmichael.pfisterer@alpenverein-heidelberg.de",
-          "bookable_id": "6acbeba267344b53bb15ba40",
-          "bookable_start": "2027-01-15",
-          "bookable_end": "2027-01-18",
-          "free_places": 4,
-          "max_places": 6,
-          "bookable_places": 4,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6acbed1459257517ccaed3fa",
-        "changed_fields": [
-          "free_places",
-          "bookable_places"
-        ],
-        "changes": {
-          "free_places": {
-            "from": 4,
-            "to": 2
-          },
-          "bookable_places": {
-            "from": 4,
-            "to": 2
-          }
-        },
-        "current": {
-          "id": "6acbed1459257517ccaed3fa",
-          "number": "2027AUS_003",
-          "title": "LVS-Ausbildung - Einführung in die Handhabung des LVS-Gerätes, der Lawinensonde und -schaufel",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Skibergsteigen"
-          ],
-          "date_from": "2027-02-19",
-          "date_to": "2027-02-22",
-          "locations": [
-            "Sattelbergalm, 6156 Neder, Gries am Brenner, Österreich"
-          ],
-          "description": "Auch im heutigen High-Tech-Zeitalter kommt bei etwa 50 % von Lawinenverschütteten jegliche Hilfe zu spät: \nDas Lawinenopfer kann nicht rechtzeitig, das heißt binnen der ersten 15 Minuten der Verschüttung, lokalisiert und geborgen werden. Die Ursachen hierfür liegen zu oft in einer mangelnden Kenntnis der Suchtechniken und einer unzureichenden Vertrautheit mit dem LVS-Gerät. \nLernt mit aktuellen Lawinenverschüttetensuchgeräten umzugehen, übt erfolgreiche Suchstrategien ein und erlebt einen ‘Ernstfall‘ unter realistischen Bedingungen. \nFür Teilnehmer an Touren, die bisher an keinem Lawinen- oder Skitourenkurs teilgenommen haben, sehen wir das LVS-Training als verbindliche Voraussetzung an. \nVermittlung von Grundkenntnissen und -Fähigkeiten in Suche und Bergung von Lawinenverschütteten mit LVS-Gerät, Lawinensonde und -schaufel. \nKursinhalte:\nInhalte: Funktionsweise des LVS-Gerätes, LVS-Geräte-Check (Empfangs- und Sendekontrolle)\nHandhabung der Lawinensonde, Signalsuche, Grobsuche, Feinsuche, Punktortung\nFreischaufeln des Verschütteten \nAusrüstungs- und Materialkunde\nGrundwissen in Schnee- und Lawinenkunde. \nAnforderungen: Mitglied im DAV, Teilnahme an der Theorie- und Seminarreihe Lawinenkunde, allgemeine Sportlichkeit. Ausrüstung \nAusrüstung: LVS-Gerät incl. Batterien (min. digitales 3-Antennen-Gerät), Lawinenschaufel und -sonde, Ski-/Teleskopstöcke, weiteres bei der Vorbesprechung. Skitourenski/Splitboard mit passenden Fellen und Harscheisen. Schneeschuhgänger sind ebenfalls willkommen. Tourenmaterial (Ski, Felle, Schuhe, Harscheisen oder Schneeschuhe) kann geliehen werden. \nMindestalter: ab 18 Jahre \nZiele: Finden und Ausgraben von Verschütteten durch sicheren Umgang mit dem LVS-Gerät, Einsatz von Sonde und Schaufel, Beurteilung von Gefahren im Vorfeld einer Skitour\nDauer: 4 Tage \nOrt: Obernberg (Wipptal) am Brenner \nVorbesprechung: wird noch mitgeteilt\nGebühr (ermässigt): EUR 160,- (EUR 120,-) \nTeilnehmerzahl: 4-6 \n \nUnterkunft und Verpflegung:\nWir wohnen in der Sattelbergalm in Gries am Brenner, Österreich\nDie Kosten für die Halbpension sind nicht in der Kursgebühr enthalten und müssen vor Ort selbst bezahlt werden (EUR  85,-/Nacht ) \n\nAnreise:\nDamit alle ihre Reise optimal planen können, hier die wichtigsten Eckdaten zu den gemeinsamen Fahrtzeiten sowie den flexiblen Alternativen:\nSektionsbus Hinfahrt: Wir starten am Freitagmorgen gegen 06:00 Uhr.\nSektionsbus Rückfahrt: Die Rückkehr ist für Montagabend gegen 20:00 Uhr geplant.\nFlexible Optionen für deine Planung:\nFalls du nicht die gesamte Zeit dabei sein kannst oder eine andere Verbindung bevorzugst, ist das kein Problem! Folgende Möglichkeiten stehen dir offen:\nSpätere Hinfahrt: Du kannst auch erst am Freitagnachmittag oder -abend individuell anreisen.\nFrühzeitige Abreise: Wenn du früher zurück musst, kannst du die Heimreise am Sonntagnachmittag gegen 16 Uhr antreten – hier bietet sich beispielsweise für eine Verbindung mit der Bahn an.\n\nFür ALLE Fragen steht dir die Kursleitung gerne zur Verfügung\n\nBitte nehmt vor der Anmeldung Kontakt mit dem Kursleiter auf\nmichael.pfisterer@alpenverein-heidelberg.de",
-          "bookable_id": "6acbed1459257517ccaed3fc",
-          "bookable_start": "2027-02-19",
-          "bookable_end": "2027-02-22",
-          "free_places": 2,
-          "max_places": 6,
-          "bookable_places": 2,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6acbed1459257517ccaed3fa",
-          "number": "2027AUS_003",
-          "title": "LVS-Ausbildung - Einführung in die Handhabung des LVS-Gerätes, der Lawinensonde und -schaufel",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Skibergsteigen"
-          ],
-          "date_from": "2027-02-19",
-          "date_to": "2027-02-22",
-          "locations": [
-            "Sattelbergalm, 6156 Neder, Gries am Brenner, Österreich"
-          ],
-          "description": "Auch im heutigen High-Tech-Zeitalter kommt bei etwa 50 % von Lawinenverschütteten jegliche Hilfe zu spät: \nDas Lawinenopfer kann nicht rechtzeitig, das heißt binnen der ersten 15 Minuten der Verschüttung, lokalisiert und geborgen werden. Die Ursachen hierfür liegen zu oft in einer mangelnden Kenntnis der Suchtechniken und einer unzureichenden Vertrautheit mit dem LVS-Gerät. \nLernt mit aktuellen Lawinenverschüttetensuchgeräten umzugehen, übt erfolgreiche Suchstrategien ein und erlebt einen ‘Ernstfall‘ unter realistischen Bedingungen. \nFür Teilnehmer an Touren, die bisher an keinem Lawinen- oder Skitourenkurs teilgenommen haben, sehen wir das LVS-Training als verbindliche Voraussetzung an. \nVermittlung von Grundkenntnissen und -Fähigkeiten in Suche und Bergung von Lawinenverschütteten mit LVS-Gerät, Lawinensonde und -schaufel. \nKursinhalte:\nInhalte: Funktionsweise des LVS-Gerätes, LVS-Geräte-Check (Empfangs- und Sendekontrolle)\nHandhabung der Lawinensonde, Signalsuche, Grobsuche, Feinsuche, Punktortung\nFreischaufeln des Verschütteten \nAusrüstungs- und Materialkunde\nGrundwissen in Schnee- und Lawinenkunde. \nAnforderungen: Mitglied im DAV, Teilnahme an der Theorie- und Seminarreihe Lawinenkunde, allgemeine Sportlichkeit. Ausrüstung \nAusrüstung: LVS-Gerät incl. Batterien (min. digitales 3-Antennen-Gerät), Lawinenschaufel und -sonde, Ski-/Teleskopstöcke, weiteres bei der Vorbesprechung. Skitourenski/Splitboard mit passenden Fellen und Harscheisen. Schneeschuhgänger sind ebenfalls willkommen. Tourenmaterial (Ski, Felle, Schuhe, Harscheisen oder Schneeschuhe) kann geliehen werden. \nMindestalter: ab 18 Jahre \nZiele: Finden und Ausgraben von Verschütteten durch sicheren Umgang mit dem LVS-Gerät, Einsatz von Sonde und Schaufel, Beurteilung von Gefahren im Vorfeld einer Skitour\nDauer: 4 Tage \nOrt: Obernberg (Wipptal) am Brenner \nVorbesprechung: wird noch mitgeteilt\nGebühr (ermässigt): EUR 160,- (EUR 120,-) \nTeilnehmerzahl: 4-6 \n \nUnterkunft und Verpflegung:\nWir wohnen in der Sattelbergalm in Gries am Brenner, Österreich\nDie Kosten für die Halbpension sind nicht in der Kursgebühr enthalten und müssen vor Ort selbst bezahlt werden (EUR  85,-/Nacht ) \n\nAnreise:\nDamit alle ihre Reise optimal planen können, hier die wichtigsten Eckdaten zu den gemeinsamen Fahrtzeiten sowie den flexiblen Alternativen:\nSektionsbus Hinfahrt: Wir starten am Freitagmorgen gegen 06:00 Uhr.\nSektionsbus Rückfahrt: Die Rückkehr ist für Montagabend gegen 20:00 Uhr geplant.\nFlexible Optionen für deine Planung:\nFalls du nicht die gesamte Zeit dabei sein kannst oder eine andere Verbindung bevorzugst, ist das kein Problem! Folgende Möglichkeiten stehen dir offen:\nSpätere Hinfahrt: Du kannst auch erst am Freitagnachmittag oder -abend individuell anreisen.\nFrühzeitige Abreise: Wenn du früher zurück musst, kannst du die Heimreise am Sonntagnachmittag gegen 16 Uhr antreten – hier bietet sich beispielsweise für eine Verbindung mit der Bahn an.\n\nFür ALLE Fragen steht dir die Kursleitung gerne zur Verfügung\n\nBitte nehmt vor der Anmeldung Kontakt mit dem Kursleiter auf\nmichael.pfisterer@alpenverein-heidelberg.de",
-          "bookable_id": "6acbed1459257517ccaed3fc",
-          "bookable_start": "2027-02-19",
-          "bookable_end": "2027-02-22",
-          "free_places": 4,
-          "max_places": 6,
-          "bookable_places": 4,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6acc683b59257517ccaf6699",
-        "changed_fields": [
-          "free_places",
-          "bookable_places"
-        ],
-        "changes": {
-          "free_places": {
-            "from": 11,
-            "to": 9
-          },
-          "bookable_places": {
-            "from": 11,
-            "to": 9
-          }
-        },
-        "current": {
-          "id": "6acc683b59257517ccaf6699",
-          "number": "2027AUS_006",
-          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Skibergsteigen"
-          ],
-          "date_from": "2027-02-10",
-          "date_to": "2027-02-17",
-          "locations": [
-            "Deutscher Alpenverein Sektion Heidelberg"
-          ],
-          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
-          "bookable_id": "6acc683b59257517ccaf669f",
-          "bookable_start": "2027-02-10",
-          "bookable_end": "2027-02-17",
-          "free_places": 9,
-          "max_places": 12,
-          "bookable_places": 9,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6acc683b59257517ccaf6699",
-          "number": "2027AUS_006",
-          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Skibergsteigen"
-          ],
-          "date_from": "2027-02-10",
-          "date_to": "2027-02-17",
-          "locations": [
-            "Deutscher Alpenverein Sektion Heidelberg"
-          ],
-          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
-          "bookable_id": "6acc683b59257517ccaf669f",
-          "bookable_start": "2027-02-10",
-          "bookable_end": "2027-02-17",
-          "free_places": 11,
-          "max_places": 12,
-          "bookable_places": 11,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6ad1d2da108f1685efc3b8de",
-        "changed_fields": [
-          "free_places",
-          "bookable_places"
-        ],
-        "changes": {
-          "free_places": {
-            "from": 7,
-            "to": 6
-          },
-          "bookable_places": {
-            "from": 7,
-            "to": 6
-          }
-        },
-        "current": {
-          "id": "6ad1d2da108f1685efc3b8de",
-          "number": "2027AUS_011",
-          "title": "Theorie Kurs Skitouren Planung (2 Abende)",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Skibergsteigen"
-          ],
-          "date_from": "2027-01-12",
-          "date_to": "2027-01-19",
-          "locations": [
-            "Deutscher Alpenverein Sektion Heidelberg"
-          ],
-          "description": "Touren-Planung: Sicher und strukturiert in den Winter\nWer im Winter abseits der präparierten Pisten unterwegs sein möchte, trägt ein hohes Maß an Eigenverantwortung. Die Tourenplanung ist kein starres Konzept, sondern ein dynamischer Prozess, der zu Hause am Schreibtisch beginnt und erst mit der sicheren Rückkehr im Tal endet.\nDas Ziel dieses Theorie-Kurses ist es, euch die 10 Basics der klassischen Tourenplanung näherzubringen und euch praxisnah zu zeigen, wie ihr Gefahrenzonen bereits im Vorfeld strukturiert entschärft.\nVoraussetzungen für die Teilnahme:\nInterpretation des Lawinenlageberichts (LLB)\nErste Erfahrung im Umgang mit analogem und/oder digitalem Kartenmaterial\nVerwandle Risiken in planbare Herausforderungen – melde dich an und werde fit für den Winter abseits der Piste!\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Tourenplanung\nDauer: 2 Abende ab 18:00 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, kleiner Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 10\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
-          "bookable_id": "6ad1d2da108f1685efc3b8e0",
-          "bookable_start": "2027-01-12",
-          "bookable_end": "2027-01-19",
-          "free_places": 6,
-          "max_places": 10,
-          "bookable_places": 6,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6ad1d2da108f1685efc3b8de",
-          "number": "2027AUS_011",
-          "title": "Theorie Kurs Skitouren Planung (2 Abende)",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Skibergsteigen"
-          ],
-          "date_from": "2027-01-12",
-          "date_to": "2027-01-19",
-          "locations": [
-            "Deutscher Alpenverein Sektion Heidelberg"
-          ],
-          "description": "Touren-Planung: Sicher und strukturiert in den Winter\nWer im Winter abseits der präparierten Pisten unterwegs sein möchte, trägt ein hohes Maß an Eigenverantwortung. Die Tourenplanung ist kein starres Konzept, sondern ein dynamischer Prozess, der zu Hause am Schreibtisch beginnt und erst mit der sicheren Rückkehr im Tal endet.\nDas Ziel dieses Theorie-Kurses ist es, euch die 10 Basics der klassischen Tourenplanung näherzubringen und euch praxisnah zu zeigen, wie ihr Gefahrenzonen bereits im Vorfeld strukturiert entschärft.\nVoraussetzungen für die Teilnahme:\nInterpretation des Lawinenlageberichts (LLB)\nErste Erfahrung im Umgang mit analogem und/oder digitalem Kartenmaterial\nVerwandle Risiken in planbare Herausforderungen – melde dich an und werde fit für den Winter abseits der Piste!\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Tourenplanung\nDauer: 2 Abende ab 18:00 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, kleiner Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 10\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
-          "bookable_id": "6ad1d2da108f1685efc3b8e0",
-          "bookable_start": "2027-01-12",
-          "bookable_end": "2027-01-19",
-          "free_places": 7,
-          "max_places": 10,
-          "bookable_places": 7,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6af575babe461bb584627120",
-        "changed_fields": [
-          "free_places",
-          "bookable_places"
-        ],
-        "changes": {
-          "free_places": {
             "from": 3,
             "to": 0
           },
-          "bookable_places": {
+          "free_places": {
             "from": 3,
             "to": 0
           }
         },
         "current": {
-          "id": "6af575babe461bb584627120",
-          "number": "20270828_B_001",
-          "title": "Bergsteigen in der Hohen Tatra – Anspruchsvolle Bergtouren rund um Zakopane (28.08.-05.09.2027)",
+          "id": "6afda213d4feedc675efa79f",
+          "number": "20270225_B_001",
+          "title": "Schneeschuhtour: Erholsamer Winteraufenthalt in der Gauenhütte (25.02.-28.02.2027)",
           "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
-            "Bergsteigen"
+            "Bergsteigen",
+            "Skibergsteigen"
           ],
-          "date_from": "2027-08-28",
-          "date_to": "2027-09-05",
+          "date_from": "2027-02-25",
+          "date_to": "2027-02-28",
           "locations": [
-            "Zakopane, Polen"
+            "Gauenhütte"
           ],
-          "description": "Die Hohe Tatra begeistert mit einer beeindruckenden alpinen Landschaft, schroffen Gipfeln, ausgesetzten Graten und anspruchsvollen Bergwegen. Von unserem festen Standort in Zakopane aus erkunden wir die polnische Seite der Hohen Tatra.\nUns erwarten abwechslungsreiche, anspruchsvolle und teilweise lange Bergtouren mit Gehzeiten von 8-9 Stunden sowie 1.300 bis 1.500 Höhenmetern jeweils im Auf- und Abstieg. Die Routen verlaufen überwiegend auf Bergwegen im Schwierigkeitsbereich T3-T4.\n\nGeplanter Tourenverlauf\nBei stabilen Wetterverhältnissen und passenden Bedingungen ist folgende Tourenwoche vorgesehen. Je nach Wetter, Verhältnissen und Gruppenzusammensetzung können Anpassungen erforderlich sein.\nTag 1 - Kościelec (2155 m)\nZum Auftakt erwartet uns gleich ein Highlight der Hohen Tatra: der markante Kościelec, oft auch als „polnisches Matterhorn“ bezeichnet. Die aussichtsreiche Rundtour führt durch das Gąsienicowa-Tal auf einen der schönsten Gipfel der polnischen Tatra.\nCa. 17 km, 1.200 Hm, 7 Std., Schwierigkeit bis T4\nTag 2 - Szpiglasowy Wierch (2172 m)\nLange, abwechslungsreiche Rundtour durch die beeindruckende Seenlandschaft der Tatra. Vom Tal der Fünf Seen führt die Route auf den aussichtsreichen Gipfel des Szpiglasowy Wierch und weiter zum berühmten Bergsee Morskie Oko.\nCa. 24 km, 1.300 Hm, 9 Std., Schwierigkeit bis T3\nTag 3 - Gratwanderung über die Czerwone Wierchy\nNach der langen Tour des Vortages gönnen wir uns etwas Unterstützung durch die Seilbahn auf den Kasprowy Wierch. Von dort folgt eine landschaftlich großartige Gratwanderung über die Czerwone Wierchy mit herrlichen Ausblicken in die Westtatra bis nach Kiry.\nCa. 13 km, 500 Hm Aufstieg, 1.500 Hm Abstieg, 5-6 Std., T2\nTag 4 - Anspruchsvolle Gipfel- oder Passüberschreitung\nJe nach Bedingungen, Wetter und Gruppenzusammensetzung stehen mehrere attraktive Varianten zur Auswahl:\nVariante 1: Świnica (2301 m)\nÜberschreitung der Świnica mit Abstieg zum Kasprowy Wierch und Talfahrt per Seilbahn. Die Tour beinhaltet ausgesetzte Passagen und drahtseilgesicherte Abschnitte.\nCa. 13 km, 1.550 Hm Aufstieg, 600 Hm Abstieg, 6-7 Std., bis T4+\nVariante 2: Zawrat-Pass (2159 m)\nAnspruchsvolle Bergtour zum berühmten Zawrat-Sattel mit anschließendem Abstieg durch das landschaftlich reizvolle Tal der Fünf Seen.\nCa. 19,5 km, 1.250 Hm Aufstieg und 1.250 Hm Abstieg, ca. 8 Std., bis T4\nVariante 3: Kozi Wierch (2291 m)\nAufstieg über den Żleb Kulczyńskiego auf den Kozi Wierch, den höchsten vollständig auf polnischem Staatsgebiet liegenden Gipfel der Tatra. Der Abstieg erfolgt durch das Tal der Fünf Seen. Diese Tour verbindet alpinen Charakter mit spektakulären Ausblicken.\nCa. 20 km, 1.450 Hm Aufstieg und 1.450 Hm Abstieg, ca. 8,5-9 Std., bis T4\nTag 5 - Giewont (1895 m)\nDer markante Giewont, Wahrzeichen und Hausberg von Zakopane, darf bei einer Tatra-Woche nicht fehlen. Die aussichtsreiche Rundtour führt auf einen der bekanntesten Gipfel Polens.\nCa. 15 km, 900 Hm Aufstieg, 1.000 Hm Abstieg, 6 Std., bis T3\nTag 6 - Przełęcz pod Chłopkiem (2307 m)\nEine lange, beeindruckende Tour in die wilde Hochgebirgswelt der Tatra. Der Großteil der Strecke verläuft zunächst auf breiten Wegen, bevor ab Morskie Oko ein schmaler und spektakulärer Bergpfad mit grandiosen Ausblicken beginnt.\nCa. 24 km, 1.350 Hm Auf- und Abstieg, 9 Std., bis T4\nTag 7 - Krzyżne-Pass (2112 m)\nZum Abschluss durchqueren wir zwei der schönsten Täler der Hohen Tatra. Die Überschreitung des Krzyżne verbindet das Gąsienicowa-Tal mit dem Tal der Fünf Seen und bietet nochmals eindrucksvolle Panoramablicke.\nCa. 20 km, 1.350 Hm Aufstieg, 1.380 Hm Abstieg, 8,5 Std., T2\nAlternativprogramm\nFür Schlechtwettertage oder zur Anpassung an die Gruppenverfassung stehen mehrere kürzere und einfachere Touren zur Verfügung 😊\n\nUnterkunft\nUnterkunft in einem familiären Gästehaus in Zakopane:\nPokoje Gościnne Stoch\n🔗 www.pokojestoch.pl\nKosten bei aktuellem Wechselkurs: ca. 25 € pro Person und Nacht im Doppelzimmer.\n\nWeitere Kosten\n\nAn- und Abreise\nVerpflegung\nSeilbahnen (voraussichtlich 2 Fahrten): ca. 30-35 € je Fahrt\nWochenkarte Tatra-Nationalpark: ca. 15-20 €\nTransfers zu den Ausgangspunkten: ca. 3-8 € pro Strecke und Person\nHinweis: Die angegebenen Touren stellen eine optimistische Planung dar. Wetter, Wegverhältnisse und Sicherheitsaspekte haben stets Vorrang. Änderungen des Programms bleiben daher ausdrücklich vorbehalten.\n \nTourencharakter und Anforderungen: \nAnspruchsvolle alpine Bergwanderungen bis T3/T4. \nAbsolute Trittsicherheit und Schwindelfreiheit sowie Erfahrung im anspruchsvollen alpinen Gelände sind Voraussetzung.\n Sicherheit im Umgang mit ausgesetzten und teilweise sehr steilen Passagen ist zwingend erforderlich. \nSehr gute Kondition für lange Tourentage mit bis 9 Stunden Gehzeit und 1.300 bis zu 1.500 Höhenmetern im Auf- und Abstieg wird vorausgesetzt.\nMitgliedschaft im Alpenverein, ab 18 Jahren.\n\nUnterkunft: Wir wohnen in einer zentral gelegenen Unterkunft in Zakopane in Doppelzimmern mit eigenem Bad und WC. Eine Gemeinschaftsküche sowie ein Aufenthaltsraum stehen uns ebenfalls zur Verfügung.\nDie Unterkunft ist ohne Verpflegung. Wir können morgens gemeinsam in der Küche frühstücken. Abends besteht die Möglichkeit, gemeinsam in Zakopane essen zu gehen oder sich nach Lust und Laune selbst etwas in der Küche zuzubereiten.\nAnzahlung/Storno: Bei der Anmeldung ist eine Anzahlung von 75 € pro Person zu leisten. Diese Anzahlung entspricht gleichzeitig den Stornokosten und wird bei einer Absage nicht erstattet (es sei denn der TN der storniert findet selbst eine(n) Nachfolger(in).\n\nMitglieder von Fremdsektionen zahlen EUR 10,- je Tourentag\n\nVortreffen: Wird noch bekannt gegeben\nAnreise: Individuell.",
-          "bookable_id": "6af575babe461bb584627122",
-          "bookable_start": "2027-08-28",
-          "bookable_end": "2027-09-05",
+          "description": "Gemeinschaftstour Do. 25.02.-28.02.2027\nLeitung: Ute Pfüller (0176-20186674 / ute.pfueller@alpenverein-heidelberg.de ) und Torsten Wendler (DAV Konstanz)\nWas euch erwartet: Nachdem uns letztes Jahr die angespannte Lawinenlage einen Strich durch die Rechnung gemacht hat, nehmen wir dieses Jahr einen erneuten Anlauf! Eingebettet in die tief verschneite Winterlandschaft des Montafons liegt die idyllische Selbstversorgerhütte Gauenhütte auf rund 1200 Meter Höhe. Ein idealer Ausgangspunkt für gemütliche und zugleich eindrucksvolle Schneeschuhtouren durch das Gauertal. Im Vordergrund soll an diesem Wochenende das Thema Entspannung, Erholung und Erleben stehen. Ein Aufenthalt in der Gauenhütte soll die Rückkehr zu den einfachen Dingen sein: Natur, Ruhe, Wärme & Kälte, Gemeinschaft.\nDies ist ein Angebot, das ich mit Torsten Wendler in Kooperation mit der DAV Sektion Konstanz durchführe. Die Gruppe besteht aus max. 12 Teilnehmenden.\nTermin: Donnerstag 25.02.2026 – Sonntag 28.02.2026\nOrt: Selbstversorgerhütte und gemeinsames Kochen: Wir sind in der Gauenhüte des DAV Konstanz untergebracht, wo wir gemeinsam kochen und den Tag bei leckeren Mahlzeiten ausklingen lassen. Dabei ist die Mithilfe von allen TN (Planung, Einkaufen, Vorbereitung, tragen (!), kochen, aufräumen ...) ist bei dieser Gemeinschaftstour selbstverständlich! Gauenhütte, www.dav-konstanz.de/huetten/gauenhuette\nVoraussetzungen: Die Touren sind für alle „Draußen-Menschen“ mit guter Grundkondition geeignet, die auch offen sind für das Thema „Naturerleben in der Gesundheitsprävention“ . Es sind keine besonderen technischen Kenntnisse erforderlich. Die Touren im Gauertal sind technisch nicht schwierig und eignen sich bestens für Einsteiger und Genießer, erfordern dennoch gute Grundkondition, da die verschneiten Wege stellweise fordernd sein können und die Kälte auch Kraft zehrend sein kann.\nGrundkenntnisse in Lawinenkunde, wie sie z.B. an den beiden Abenden im Kurs: \"LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung\" erworbenen können sind erwünscht, jedoch keine Voraussetzung. Die Gegend liegt in einem grundsätzlich ziemlich Lawinen-sicheren Gebiet, wie wir letztes Jahr gemerkt haben jedoch nicht absolut lawinensicher. Die Tour wird nur bei sehr sicheren Verhältnissen durchgeführt! Auch werden wir zu Beginn eine Einführung in die Lawinenverschütteten-Suche (LVS) durchführen (ersetzt keinen LVs-Kurs!)\nSchwierigkeit: SS I -Höhenmeter: bis 500 hm Entfernung: bis 10 km Dauer: bis 6h\nAusrüstungsliste lt. Sektion Konstanz SS1 Schneeschuhbergsteigen www.dav-konstanz.de/ausruestung\nObligatorisch: LVS-Gerät, Sonde und Schaufel Schneeschuhe, Winterstöcke und Bergschuhe (für TN unserer Tour sind in der Geschäftsstelle Leihgeräte (LVS-Gerät, Sonde und Schaufel Schneeschuhe) reserviert!)\n· Bitte bei Anmeldung angeben was benötigt wird.\nTeilnahmegebühr: \nMitglied DAV-Heidelberg: Keine\nMitglied anderer Sektion: 30,- EUR pro Person\nEine Teilnahme für Nichtmitglieder im Alpenverein ist nicht möglich. \nFahrt, Unterbringung, Verpflegung sind nicht Bestandteil der Tour/Fahrt. Diese Kosten sind selbst zu tragen.\nUnterkunftsgebühren richten sich nach der Teilnehmerzahl (ca. 17-20 €/Nacht). Die Hütte ist exklusiv für unsere Gruppe reserviert\nAnreise: Anreise mit dem Sektionsbus – Abfahrt Donnerstag, ca. 7 Uhr HD (DAV Harbigweg): Sonntag- Abend\n· Bitte bei Anmeldung angeben wer bereit ist streckenweise den Bus zu fahren.\nMaximale Teilnehmer*innenzahl: 6\nAnmeldung möglich ab sofort\nAnmeldeschluss: Sonntag 10.Januar 2027\nOnline- Vorbesprechung: Dienstag, 19. Januar 2027 Uhrzeit: 19 Uhr\nEs gelten die Teilnahmebedingungen der DAV-Sektion Heidelberg\nTeilnehmer: 6 (einschließlich Organisator)\nVortreffen: wird noch bekannt gegeben",
+          "bookable_id": "6afda213d4feedc675efa7a4",
+          "bookable_start": "2027-02-25",
+          "bookable_end": "2027-02-28",
           "free_places": 0,
-          "max_places": 9,
+          "max_places": 7,
           "bookable_places": 0,
           "waitlist_active": true,
           "bookable_canceled": false
         },
         "previous": {
-          "id": "6af575babe461bb584627120",
-          "number": "20270828_B_001",
-          "title": "Bergsteigen in der Hohen Tatra – Anspruchsvolle Bergtouren rund um Zakopane (28.08.-05.09.2027)",
+          "id": "6afda213d4feedc675efa79f",
+          "number": "20270225_B_001",
+          "title": "Schneeschuhtour: Erholsamer Winteraufenthalt in der Gauenhütte (25.02.-28.02.2027)",
           "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
-            "Bergsteigen"
+            "Bergsteigen",
+            "Skibergsteigen"
           ],
-          "date_from": "2027-08-28",
-          "date_to": "2027-09-05",
+          "date_from": "2027-02-25",
+          "date_to": "2027-02-28",
           "locations": [
-            "Zakopane, Polen"
+            "Gauenhütte"
           ],
-          "description": "Die Hohe Tatra begeistert mit einer beeindruckenden alpinen Landschaft, schroffen Gipfeln, ausgesetzten Graten und anspruchsvollen Bergwegen. Von unserem festen Standort in Zakopane aus erkunden wir die polnische Seite der Hohen Tatra.\nUns erwarten abwechslungsreiche, anspruchsvolle und teilweise lange Bergtouren mit Gehzeiten von 8-9 Stunden sowie 1.300 bis 1.500 Höhenmetern jeweils im Auf- und Abstieg. Die Routen verlaufen überwiegend auf Bergwegen im Schwierigkeitsbereich T3-T4.\n\nGeplanter Tourenverlauf\nBei stabilen Wetterverhältnissen und passenden Bedingungen ist folgende Tourenwoche vorgesehen. Je nach Wetter, Verhältnissen und Gruppenzusammensetzung können Anpassungen erforderlich sein.\nTag 1 - Kościelec (2155 m)\nZum Auftakt erwartet uns gleich ein Highlight der Hohen Tatra: der markante Kościelec, oft auch als „polnisches Matterhorn“ bezeichnet. Die aussichtsreiche Rundtour führt durch das Gąsienicowa-Tal auf einen der schönsten Gipfel der polnischen Tatra.\nCa. 17 km, 1.200 Hm, 7 Std., Schwierigkeit bis T4\nTag 2 - Szpiglasowy Wierch (2172 m)\nLange, abwechslungsreiche Rundtour durch die beeindruckende Seenlandschaft der Tatra. Vom Tal der Fünf Seen führt die Route auf den aussichtsreichen Gipfel des Szpiglasowy Wierch und weiter zum berühmten Bergsee Morskie Oko.\nCa. 24 km, 1.300 Hm, 9 Std., Schwierigkeit bis T3\nTag 3 - Gratwanderung über die Czerwone Wierchy\nNach der langen Tour des Vortages gönnen wir uns etwas Unterstützung durch die Seilbahn auf den Kasprowy Wierch. Von dort folgt eine landschaftlich großartige Gratwanderung über die Czerwone Wierchy mit herrlichen Ausblicken in die Westtatra bis nach Kiry.\nCa. 13 km, 500 Hm Aufstieg, 1.500 Hm Abstieg, 5-6 Std., T2\nTag 4 - Anspruchsvolle Gipfel- oder Passüberschreitung\nJe nach Bedingungen, Wetter und Gruppenzusammensetzung stehen mehrere attraktive Varianten zur Auswahl:\nVariante 1: Świnica (2301 m)\nÜberschreitung der Świnica mit Abstieg zum Kasprowy Wierch und Talfahrt per Seilbahn. Die Tour beinhaltet ausgesetzte Passagen und drahtseilgesicherte Abschnitte.\nCa. 13 km, 1.550 Hm Aufstieg, 600 Hm Abstieg, 6-7 Std., bis T4+\nVariante 2: Zawrat-Pass (2159 m)\nAnspruchsvolle Bergtour zum berühmten Zawrat-Sattel mit anschließendem Abstieg durch das landschaftlich reizvolle Tal der Fünf Seen.\nCa. 19,5 km, 1.250 Hm Aufstieg und 1.250 Hm Abstieg, ca. 8 Std., bis T4\nVariante 3: Kozi Wierch (2291 m)\nAufstieg über den Żleb Kulczyńskiego auf den Kozi Wierch, den höchsten vollständig auf polnischem Staatsgebiet liegenden Gipfel der Tatra. Der Abstieg erfolgt durch das Tal der Fünf Seen. Diese Tour verbindet alpinen Charakter mit spektakulären Ausblicken.\nCa. 20 km, 1.450 Hm Aufstieg und 1.450 Hm Abstieg, ca. 8,5-9 Std., bis T4\nTag 5 - Giewont (1895 m)\nDer markante Giewont, Wahrzeichen und Hausberg von Zakopane, darf bei einer Tatra-Woche nicht fehlen. Die aussichtsreiche Rundtour führt auf einen der bekanntesten Gipfel Polens.\nCa. 15 km, 900 Hm Aufstieg, 1.000 Hm Abstieg, 6 Std., bis T3\nTag 6 - Przełęcz pod Chłopkiem (2307 m)\nEine lange, beeindruckende Tour in die wilde Hochgebirgswelt der Tatra. Der Großteil der Strecke verläuft zunächst auf breiten Wegen, bevor ab Morskie Oko ein schmaler und spektakulärer Bergpfad mit grandiosen Ausblicken beginnt.\nCa. 24 km, 1.350 Hm Auf- und Abstieg, 9 Std., bis T4\nTag 7 - Krzyżne-Pass (2112 m)\nZum Abschluss durchqueren wir zwei der schönsten Täler der Hohen Tatra. Die Überschreitung des Krzyżne verbindet das Gąsienicowa-Tal mit dem Tal der Fünf Seen und bietet nochmals eindrucksvolle Panoramablicke.\nCa. 20 km, 1.350 Hm Aufstieg, 1.380 Hm Abstieg, 8,5 Std., T2\nAlternativprogramm\nFür Schlechtwettertage oder zur Anpassung an die Gruppenverfassung stehen mehrere kürzere und einfachere Touren zur Verfügung 😊\n\nUnterkunft\nUnterkunft in einem familiären Gästehaus in Zakopane:\nPokoje Gościnne Stoch\n🔗 www.pokojestoch.pl\nKosten bei aktuellem Wechselkurs: ca. 25 € pro Person und Nacht im Doppelzimmer.\n\nWeitere Kosten\n\nAn- und Abreise\nVerpflegung\nSeilbahnen (voraussichtlich 2 Fahrten): ca. 30-35 € je Fahrt\nWochenkarte Tatra-Nationalpark: ca. 15-20 €\nTransfers zu den Ausgangspunkten: ca. 3-8 € pro Strecke und Person\nHinweis: Die angegebenen Touren stellen eine optimistische Planung dar. Wetter, Wegverhältnisse und Sicherheitsaspekte haben stets Vorrang. Änderungen des Programms bleiben daher ausdrücklich vorbehalten.\n \nTourencharakter und Anforderungen: \nAnspruchsvolle alpine Bergwanderungen bis T3/T4. \nAbsolute Trittsicherheit und Schwindelfreiheit sowie Erfahrung im anspruchsvollen alpinen Gelände sind Voraussetzung.\n Sicherheit im Umgang mit ausgesetzten und teilweise sehr steilen Passagen ist zwingend erforderlich. \nSehr gute Kondition für lange Tourentage mit bis 9 Stunden Gehzeit und 1.300 bis zu 1.500 Höhenmetern im Auf- und Abstieg wird vorausgesetzt.\nMitgliedschaft im Alpenverein, ab 18 Jahren.\n\nUnterkunft: Wir wohnen in einer zentral gelegenen Unterkunft in Zakopane in Doppelzimmern mit eigenem Bad und WC. Eine Gemeinschaftsküche sowie ein Aufenthaltsraum stehen uns ebenfalls zur Verfügung.\nDie Unterkunft ist ohne Verpflegung. Wir können morgens gemeinsam in der Küche frühstücken. Abends besteht die Möglichkeit, gemeinsam in Zakopane essen zu gehen oder sich nach Lust und Laune selbst etwas in der Küche zuzubereiten.\nAnzahlung/Storno: Bei der Anmeldung ist eine Anzahlung von 75 € pro Person zu leisten. Diese Anzahlung entspricht gleichzeitig den Stornokosten und wird bei einer Absage nicht erstattet (es sei denn der TN der storniert findet selbst eine(n) Nachfolger(in).\n\nMitglieder von Fremdsektionen zahlen EUR 10,- je Tourentag\n\nVortreffen: Wird noch bekannt gegeben\nAnreise: Individuell.",
-          "bookable_id": "6af575babe461bb584627122",
-          "bookable_start": "2027-08-28",
-          "bookable_end": "2027-09-05",
+          "description": "Gemeinschaftstour Do. 25.02.-28.02.2027\nLeitung: Ute Pfüller (0176-20186674 / ute.pfueller@alpenverein-heidelberg.de ) und Torsten Wendler (DAV Konstanz)\nWas euch erwartet: Nachdem uns letztes Jahr die angespannte Lawinenlage einen Strich durch die Rechnung gemacht hat, nehmen wir dieses Jahr einen erneuten Anlauf! Eingebettet in die tief verschneite Winterlandschaft des Montafons liegt die idyllische Selbstversorgerhütte Gauenhütte auf rund 1200 Meter Höhe. Ein idealer Ausgangspunkt für gemütliche und zugleich eindrucksvolle Schneeschuhtouren durch das Gauertal. Im Vordergrund soll an diesem Wochenende das Thema Entspannung, Erholung und Erleben stehen. Ein Aufenthalt in der Gauenhütte soll die Rückkehr zu den einfachen Dingen sein: Natur, Ruhe, Wärme & Kälte, Gemeinschaft.\nDies ist ein Angebot, das ich mit Torsten Wendler in Kooperation mit der DAV Sektion Konstanz durchführe. Die Gruppe besteht aus max. 12 Teilnehmenden.\nTermin: Donnerstag 25.02.2026 – Sonntag 28.02.2026\nOrt: Selbstversorgerhütte und gemeinsames Kochen: Wir sind in der Gauenhüte des DAV Konstanz untergebracht, wo wir gemeinsam kochen und den Tag bei leckeren Mahlzeiten ausklingen lassen. Dabei ist die Mithilfe von allen TN (Planung, Einkaufen, Vorbereitung, tragen (!), kochen, aufräumen ...) ist bei dieser Gemeinschaftstour selbstverständlich! Gauenhütte, www.dav-konstanz.de/huetten/gauenhuette\nVoraussetzungen: Die Touren sind für alle „Draußen-Menschen“ mit guter Grundkondition geeignet, die auch offen sind für das Thema „Naturerleben in der Gesundheitsprävention“ . Es sind keine besonderen technischen Kenntnisse erforderlich. Die Touren im Gauertal sind technisch nicht schwierig und eignen sich bestens für Einsteiger und Genießer, erfordern dennoch gute Grundkondition, da die verschneiten Wege stellweise fordernd sein können und die Kälte auch Kraft zehrend sein kann.\nGrundkenntnisse in Lawinenkunde, wie sie z.B. an den beiden Abenden im Kurs: \"LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung\" erworbenen können sind erwünscht, jedoch keine Voraussetzung. Die Gegend liegt in einem grundsätzlich ziemlich Lawinen-sicheren Gebiet, wie wir letztes Jahr gemerkt haben jedoch nicht absolut lawinensicher. Die Tour wird nur bei sehr sicheren Verhältnissen durchgeführt! Auch werden wir zu Beginn eine Einführung in die Lawinenverschütteten-Suche (LVS) durchführen (ersetzt keinen LVs-Kurs!)\nSchwierigkeit: SS I -Höhenmeter: bis 500 hm Entfernung: bis 10 km Dauer: bis 6h\nAusrüstungsliste lt. Sektion Konstanz SS1 Schneeschuhbergsteigen www.dav-konstanz.de/ausruestung\nObligatorisch: LVS-Gerät, Sonde und Schaufel Schneeschuhe, Winterstöcke und Bergschuhe (für TN unserer Tour sind in der Geschäftsstelle Leihgeräte (LVS-Gerät, Sonde und Schaufel Schneeschuhe) reserviert!)\n· Bitte bei Anmeldung angeben was benötigt wird.\nTeilnahmegebühr: \nMitglied DAV-Heidelberg: Keine\nMitglied anderer Sektion: 30,- EUR pro Person\nEine Teilnahme für Nichtmitglieder im Alpenverein ist nicht möglich. \nFahrt, Unterbringung, Verpflegung sind nicht Bestandteil der Tour/Fahrt. Diese Kosten sind selbst zu tragen.\nUnterkunftsgebühren richten sich nach der Teilnehmerzahl (ca. 17-20 €/Nacht). Die Hütte ist exklusiv für unsere Gruppe reserviert\nAnreise: Anreise mit dem Sektionsbus – Abfahrt Donnerstag, ca. 7 Uhr HD (DAV Harbigweg): Sonntag- Abend\n· Bitte bei Anmeldung angeben wer bereit ist streckenweise den Bus zu fahren.\nMaximale Teilnehmer*innenzahl: 6\nAnmeldung möglich ab sofort\nAnmeldeschluss: Sonntag 10.Januar 2027\nOnline- Vorbesprechung: Dienstag, 19. Januar 2027 Uhrzeit: 19 Uhr\nEs gelten die Teilnahmebedingungen der DAV-Sektion Heidelberg\nTeilnehmer: 6 (einschließlich Organisator)\nVortreffen: wird noch bekannt gegeben",
+          "bookable_id": "6afda213d4feedc675efa7a4",
+          "bookable_start": "2027-02-25",
+          "bookable_end": "2027-02-28",
           "free_places": 3,
-          "max_places": 9,
+          "max_places": 7,
           "bookable_places": 3,
           "waitlist_active": true,
           "bookable_canceled": false
