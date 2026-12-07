@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-06T14:48:51.135650+00:00",
-  "previous_timestamp": "2026-12-05T14:49:53.204650+00:00",
+  "timestamp": "2026-12-07T17:45:13.863436+00:00",
+  "previous_timestamp": "2026-12-06T14:48:51.129376+00:00",
   "summary": {
     "added": 0,
     "removed": 0,
-    "modified": 1
+    "modified": 2
   },
   "changes": {
     "added": [],
     "removed": [],
     "modified": [
       {
-        "id": "6afda213d4feedc675efa79f",
+        "id": "6acc6d6959257517ccaf763b",
         "changed_fields": [
           "bookable_places",
           "free_places"
@@ -19,62 +19,131 @@
         "changes": {
           "bookable_places": {
             "from": 3,
-            "to": 0
+            "to": 1
           },
           "free_places": {
             "from": 3,
-            "to": 0
+            "to": 1
           }
         },
         "current": {
-          "id": "6afda213d4feedc675efa79f",
-          "number": "20270225_B_001",
-          "title": "Schneeschuhtour: Erholsamer Winteraufenthalt in der Gauenhütte (25.02.-28.02.2027)",
-          "type": "TOUR",
+          "id": "6acc6d6959257517ccaf763b",
+          "number": "2027AUS_008",
+          "title": "Sicher in den Winter: Fresh-Up für Tourenplanung & LVS",
+          "type": "COURSE",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
-            "Bergsteigen",
+            "Ausbildungskurse",
             "Skibergsteigen"
           ],
-          "date_from": "2027-02-25",
-          "date_to": "2027-02-28",
+          "date_from": "2027-01-18",
+          "date_to": "2027-01-21",
           "locations": [
-            "Gauenhütte"
+            "Sattelbergalm, 6156 Neder, Gries am Brenner, Österreich"
           ],
-          "description": "Gemeinschaftstour Do. 25.02.-28.02.2027\nLeitung: Ute Pfüller (0176-20186674 / ute.pfueller@alpenverein-heidelberg.de ) und Torsten Wendler (DAV Konstanz)\nWas euch erwartet: Nachdem uns letztes Jahr die angespannte Lawinenlage einen Strich durch die Rechnung gemacht hat, nehmen wir dieses Jahr einen erneuten Anlauf! Eingebettet in die tief verschneite Winterlandschaft des Montafons liegt die idyllische Selbstversorgerhütte Gauenhütte auf rund 1200 Meter Höhe. Ein idealer Ausgangspunkt für gemütliche und zugleich eindrucksvolle Schneeschuhtouren durch das Gauertal. Im Vordergrund soll an diesem Wochenende das Thema Entspannung, Erholung und Erleben stehen. Ein Aufenthalt in der Gauenhütte soll die Rückkehr zu den einfachen Dingen sein: Natur, Ruhe, Wärme & Kälte, Gemeinschaft.\nDies ist ein Angebot, das ich mit Torsten Wendler in Kooperation mit der DAV Sektion Konstanz durchführe. Die Gruppe besteht aus max. 12 Teilnehmenden.\nTermin: Donnerstag 25.02.2026 – Sonntag 28.02.2026\nOrt: Selbstversorgerhütte und gemeinsames Kochen: Wir sind in der Gauenhüte des DAV Konstanz untergebracht, wo wir gemeinsam kochen und den Tag bei leckeren Mahlzeiten ausklingen lassen. Dabei ist die Mithilfe von allen TN (Planung, Einkaufen, Vorbereitung, tragen (!), kochen, aufräumen ...) ist bei dieser Gemeinschaftstour selbstverständlich! Gauenhütte, www.dav-konstanz.de/huetten/gauenhuette\nVoraussetzungen: Die Touren sind für alle „Draußen-Menschen“ mit guter Grundkondition geeignet, die auch offen sind für das Thema „Naturerleben in der Gesundheitsprävention“ . Es sind keine besonderen technischen Kenntnisse erforderlich. Die Touren im Gauertal sind technisch nicht schwierig und eignen sich bestens für Einsteiger und Genießer, erfordern dennoch gute Grundkondition, da die verschneiten Wege stellweise fordernd sein können und die Kälte auch Kraft zehrend sein kann.\nGrundkenntnisse in Lawinenkunde, wie sie z.B. an den beiden Abenden im Kurs: \"LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung\" erworbenen können sind erwünscht, jedoch keine Voraussetzung. Die Gegend liegt in einem grundsätzlich ziemlich Lawinen-sicheren Gebiet, wie wir letztes Jahr gemerkt haben jedoch nicht absolut lawinensicher. Die Tour wird nur bei sehr sicheren Verhältnissen durchgeführt! Auch werden wir zu Beginn eine Einführung in die Lawinenverschütteten-Suche (LVS) durchführen (ersetzt keinen LVs-Kurs!)\nSchwierigkeit: SS I -Höhenmeter: bis 500 hm Entfernung: bis 10 km Dauer: bis 6h\nAusrüstungsliste lt. Sektion Konstanz SS1 Schneeschuhbergsteigen www.dav-konstanz.de/ausruestung\nObligatorisch: LVS-Gerät, Sonde und Schaufel Schneeschuhe, Winterstöcke und Bergschuhe (für TN unserer Tour sind in der Geschäftsstelle Leihgeräte (LVS-Gerät, Sonde und Schaufel Schneeschuhe) reserviert!)\n· Bitte bei Anmeldung angeben was benötigt wird.\nTeilnahmegebühr: \nMitglied DAV-Heidelberg: Keine\nMitglied anderer Sektion: 30,- EUR pro Person\nEine Teilnahme für Nichtmitglieder im Alpenverein ist nicht möglich. \nFahrt, Unterbringung, Verpflegung sind nicht Bestandteil der Tour/Fahrt. Diese Kosten sind selbst zu tragen.\nUnterkunftsgebühren richten sich nach der Teilnehmerzahl (ca. 17-20 €/Nacht). Die Hütte ist exklusiv für unsere Gruppe reserviert\nAnreise: Anreise mit dem Sektionsbus – Abfahrt Donnerstag, ca. 7 Uhr HD (DAV Harbigweg): Sonntag- Abend\n· Bitte bei Anmeldung angeben wer bereit ist streckenweise den Bus zu fahren.\nMaximale Teilnehmer*innenzahl: 6\nAnmeldung möglich ab sofort\nAnmeldeschluss: Sonntag 10.Januar 2027\nOnline- Vorbesprechung: Dienstag, 19. Januar 2027 Uhrzeit: 19 Uhr\nEs gelten die Teilnahmebedingungen der DAV-Sektion Heidelberg\nTeilnehmer: 6 (einschließlich Organisator)\nVortreffen: wird noch bekannt gegeben",
-          "bookable_id": "6afda213d4feedc675efa7a4",
-          "bookable_start": "2027-02-25",
-          "bookable_end": "2027-02-28",
-          "free_places": 0,
-          "max_places": 7,
-          "bookable_places": 0,
+          "description": "Bist du bereit für die erste Spur im Schnee? Bevor es auf die Gipfel geht, bringen wir dein Wissen und deine Lawinen-Ausrüstung auf den neuesten Stand, damit du sicher und top vorbereitet in die Saison startest! Praxis im Gelände statt reiner Theorie\nKursziel: Gemeinsam planen, Risiken minimieren und im Ernstfall richtig handeln.\nKursfokus & Inhalte\n\nFundierte Tourenplanung Zeitgemäß und digital im Team planen\nLawinenbeurteilung aufgrund der Tourenplanung: Routine festigen und Gefahren richtig einschätzen\nNotfallausrüstung: Auffrischung Effizienter Umgang mit LVS & Rettungsmitteln\nFür wen?\nFür alle DAV-Mitglieder, mit Schneeschuhen oder Tourenski Ausrüstung, die bereits einen (Praxis)LVS-Kurs absolviert haben und nun Wintertouren-Erfahrung sammeln möchten und ihre Routine auffrischen bzw. festigen wollen.\nKursinhalte:\nFundierte Tourenplanung Zeitgemäß und digital im Team planen\nLawinenbeurteilung aufgrund der Tourenplanung: Routine festigen und Gefahren richtig einschätzen\nNotfallausrüstung: Auffrischung Effizienter Umgang mit LVS & Rettungsmitteln\n\nAnforderungen: Mitglied im DAV, Teilnahme am Praxis LVS-Ausbildung, allgemeine Sportlichkeit. Ausrüstung \nAusrüstung: LVS-Gerät incl. Batterien (min. digitales 3-Antennen-Gerät), Lawinenschaufel und -sonde, Ski-/Teleskopstöcke, weiteres bei der Vorbesprechung. Skitourenski/Splitboard mit passenden Fellen und Harscheisen. Schneeschuhgänger sind ebenfalls willkommen. Tourenmaterial (Ski, Felle, Schuhe, Harscheisen oder Schneeschuhe) kann geliehen werden. \nMindestalter: ab 18 Jahre \nZiele: Gemeinsam planen, Risiken minimieren und im Ernstfall richtig handeln.\nDauer: 4 Tage \nOrt: Obernberg (Wipptal) am Brenner \nVorbesprechung: wird noch mitgeteilt\nGebühr (ermässigt): EUR 120,- (EUR 90,-) \nTeilnehmerzahl: 4-6 \n \nUnterkunft und Verpflegung:\nWir wohnen in der Sattelbergalm in Gries am Brenner, Österreich\nDie Kosten für die Halbpension sind nicht in der Kursgebühr enthalten und müssen vor Ort selbst bezahlt werden (EUR  85,-/Nacht ) \n\nAnreise:\neigene Anreise in Fahrgemeinschaften oder mit der Bahn\n\nFür ALLE Fragen steht dir die Kursleitung gerne zur Verfügung\n\nBitte nehmt vor der Anmeldung Kontakt mit dem Kursleiter auf\nmichael.pfisterer@alpenverein-heidelberg.de",
+          "bookable_id": "6acc6d6a59257517ccaf763d",
+          "bookable_start": "2027-01-18",
+          "bookable_end": "2027-01-21",
+          "free_places": 1,
+          "max_places": 6,
+          "bookable_places": 1,
           "waitlist_active": true,
           "bookable_canceled": false
         },
         "previous": {
-          "id": "6afda213d4feedc675efa79f",
-          "number": "20270225_B_001",
-          "title": "Schneeschuhtour: Erholsamer Winteraufenthalt in der Gauenhütte (25.02.-28.02.2027)",
-          "type": "TOUR",
+          "id": "6acc6d6959257517ccaf763b",
+          "number": "2027AUS_008",
+          "title": "Sicher in den Winter: Fresh-Up für Tourenplanung & LVS",
+          "type": "COURSE",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
-            "Bergsteigen",
+            "Ausbildungskurse",
             "Skibergsteigen"
           ],
-          "date_from": "2027-02-25",
-          "date_to": "2027-02-28",
+          "date_from": "2027-01-18",
+          "date_to": "2027-01-21",
           "locations": [
-            "Gauenhütte"
+            "Sattelbergalm, 6156 Neder, Gries am Brenner, Österreich"
           ],
-          "description": "Gemeinschaftstour Do. 25.02.-28.02.2027\nLeitung: Ute Pfüller (0176-20186674 / ute.pfueller@alpenverein-heidelberg.de ) und Torsten Wendler (DAV Konstanz)\nWas euch erwartet: Nachdem uns letztes Jahr die angespannte Lawinenlage einen Strich durch die Rechnung gemacht hat, nehmen wir dieses Jahr einen erneuten Anlauf! Eingebettet in die tief verschneite Winterlandschaft des Montafons liegt die idyllische Selbstversorgerhütte Gauenhütte auf rund 1200 Meter Höhe. Ein idealer Ausgangspunkt für gemütliche und zugleich eindrucksvolle Schneeschuhtouren durch das Gauertal. Im Vordergrund soll an diesem Wochenende das Thema Entspannung, Erholung und Erleben stehen. Ein Aufenthalt in der Gauenhütte soll die Rückkehr zu den einfachen Dingen sein: Natur, Ruhe, Wärme & Kälte, Gemeinschaft.\nDies ist ein Angebot, das ich mit Torsten Wendler in Kooperation mit der DAV Sektion Konstanz durchführe. Die Gruppe besteht aus max. 12 Teilnehmenden.\nTermin: Donnerstag 25.02.2026 – Sonntag 28.02.2026\nOrt: Selbstversorgerhütte und gemeinsames Kochen: Wir sind in der Gauenhüte des DAV Konstanz untergebracht, wo wir gemeinsam kochen und den Tag bei leckeren Mahlzeiten ausklingen lassen. Dabei ist die Mithilfe von allen TN (Planung, Einkaufen, Vorbereitung, tragen (!), kochen, aufräumen ...) ist bei dieser Gemeinschaftstour selbstverständlich! Gauenhütte, www.dav-konstanz.de/huetten/gauenhuette\nVoraussetzungen: Die Touren sind für alle „Draußen-Menschen“ mit guter Grundkondition geeignet, die auch offen sind für das Thema „Naturerleben in der Gesundheitsprävention“ . Es sind keine besonderen technischen Kenntnisse erforderlich. Die Touren im Gauertal sind technisch nicht schwierig und eignen sich bestens für Einsteiger und Genießer, erfordern dennoch gute Grundkondition, da die verschneiten Wege stellweise fordernd sein können und die Kälte auch Kraft zehrend sein kann.\nGrundkenntnisse in Lawinenkunde, wie sie z.B. an den beiden Abenden im Kurs: \"LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung\" erworbenen können sind erwünscht, jedoch keine Voraussetzung. Die Gegend liegt in einem grundsätzlich ziemlich Lawinen-sicheren Gebiet, wie wir letztes Jahr gemerkt haben jedoch nicht absolut lawinensicher. Die Tour wird nur bei sehr sicheren Verhältnissen durchgeführt! Auch werden wir zu Beginn eine Einführung in die Lawinenverschütteten-Suche (LVS) durchführen (ersetzt keinen LVs-Kurs!)\nSchwierigkeit: SS I -Höhenmeter: bis 500 hm Entfernung: bis 10 km Dauer: bis 6h\nAusrüstungsliste lt. Sektion Konstanz SS1 Schneeschuhbergsteigen www.dav-konstanz.de/ausruestung\nObligatorisch: LVS-Gerät, Sonde und Schaufel Schneeschuhe, Winterstöcke und Bergschuhe (für TN unserer Tour sind in der Geschäftsstelle Leihgeräte (LVS-Gerät, Sonde und Schaufel Schneeschuhe) reserviert!)\n· Bitte bei Anmeldung angeben was benötigt wird.\nTeilnahmegebühr: \nMitglied DAV-Heidelberg: Keine\nMitglied anderer Sektion: 30,- EUR pro Person\nEine Teilnahme für Nichtmitglieder im Alpenverein ist nicht möglich. \nFahrt, Unterbringung, Verpflegung sind nicht Bestandteil der Tour/Fahrt. Diese Kosten sind selbst zu tragen.\nUnterkunftsgebühren richten sich nach der Teilnehmerzahl (ca. 17-20 €/Nacht). Die Hütte ist exklusiv für unsere Gruppe reserviert\nAnreise: Anreise mit dem Sektionsbus – Abfahrt Donnerstag, ca. 7 Uhr HD (DAV Harbigweg): Sonntag- Abend\n· Bitte bei Anmeldung angeben wer bereit ist streckenweise den Bus zu fahren.\nMaximale Teilnehmer*innenzahl: 6\nAnmeldung möglich ab sofort\nAnmeldeschluss: Sonntag 10.Januar 2027\nOnline- Vorbesprechung: Dienstag, 19. Januar 2027 Uhrzeit: 19 Uhr\nEs gelten die Teilnahmebedingungen der DAV-Sektion Heidelberg\nTeilnehmer: 6 (einschließlich Organisator)\nVortreffen: wird noch bekannt gegeben",
-          "bookable_id": "6afda213d4feedc675efa7a4",
-          "bookable_start": "2027-02-25",
-          "bookable_end": "2027-02-28",
+          "description": "Bist du bereit für die erste Spur im Schnee? Bevor es auf die Gipfel geht, bringen wir dein Wissen und deine Lawinen-Ausrüstung auf den neuesten Stand, damit du sicher und top vorbereitet in die Saison startest! Praxis im Gelände statt reiner Theorie\nKursziel: Gemeinsam planen, Risiken minimieren und im Ernstfall richtig handeln.\nKursfokus & Inhalte\n\nFundierte Tourenplanung Zeitgemäß und digital im Team planen\nLawinenbeurteilung aufgrund der Tourenplanung: Routine festigen und Gefahren richtig einschätzen\nNotfallausrüstung: Auffrischung Effizienter Umgang mit LVS & Rettungsmitteln\nFür wen?\nFür alle DAV-Mitglieder, mit Schneeschuhen oder Tourenski Ausrüstung, die bereits einen (Praxis)LVS-Kurs absolviert haben und nun Wintertouren-Erfahrung sammeln möchten und ihre Routine auffrischen bzw. festigen wollen.\nKursinhalte:\nFundierte Tourenplanung Zeitgemäß und digital im Team planen\nLawinenbeurteilung aufgrund der Tourenplanung: Routine festigen und Gefahren richtig einschätzen\nNotfallausrüstung: Auffrischung Effizienter Umgang mit LVS & Rettungsmitteln\n\nAnforderungen: Mitglied im DAV, Teilnahme am Praxis LVS-Ausbildung, allgemeine Sportlichkeit. Ausrüstung \nAusrüstung: LVS-Gerät incl. Batterien (min. digitales 3-Antennen-Gerät), Lawinenschaufel und -sonde, Ski-/Teleskopstöcke, weiteres bei der Vorbesprechung. Skitourenski/Splitboard mit passenden Fellen und Harscheisen. Schneeschuhgänger sind ebenfalls willkommen. Tourenmaterial (Ski, Felle, Schuhe, Harscheisen oder Schneeschuhe) kann geliehen werden. \nMindestalter: ab 18 Jahre \nZiele: Gemeinsam planen, Risiken minimieren und im Ernstfall richtig handeln.\nDauer: 4 Tage \nOrt: Obernberg (Wipptal) am Brenner \nVorbesprechung: wird noch mitgeteilt\nGebühr (ermässigt): EUR 120,- (EUR 90,-) \nTeilnehmerzahl: 4-6 \n \nUnterkunft und Verpflegung:\nWir wohnen in der Sattelbergalm in Gries am Brenner, Österreich\nDie Kosten für die Halbpension sind nicht in der Kursgebühr enthalten und müssen vor Ort selbst bezahlt werden (EUR  85,-/Nacht ) \n\nAnreise:\neigene Anreise in Fahrgemeinschaften oder mit der Bahn\n\nFür ALLE Fragen steht dir die Kursleitung gerne zur Verfügung\n\nBitte nehmt vor der Anmeldung Kontakt mit dem Kursleiter auf\nmichael.pfisterer@alpenverein-heidelberg.de",
+          "bookable_id": "6acc6d6a59257517ccaf763d",
+          "bookable_start": "2027-01-18",
+          "bookable_end": "2027-01-21",
           "free_places": 3,
-          "max_places": 7,
+          "max_places": 6,
           "bookable_places": 3,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6ad1d2da108f1685efc3b8de",
+        "changed_fields": [
+          "bookable_places",
+          "free_places"
+        ],
+        "changes": {
+          "bookable_places": {
+            "from": 6,
+            "to": 4
+          },
+          "free_places": {
+            "from": 6,
+            "to": 4
+          }
+        },
+        "current": {
+          "id": "6ad1d2da108f1685efc3b8de",
+          "number": "2027AUS_011",
+          "title": "Theorie Kurs Skitouren Planung (2 Abende)",
+          "type": "COURSE",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Ausbildungskurse",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-01-12",
+          "date_to": "2027-01-19",
+          "locations": [
+            "Deutscher Alpenverein Sektion Heidelberg"
+          ],
+          "description": "Touren-Planung: Sicher und strukturiert in den Winter\nWer im Winter abseits der präparierten Pisten unterwegs sein möchte, trägt ein hohes Maß an Eigenverantwortung. Die Tourenplanung ist kein starres Konzept, sondern ein dynamischer Prozess, der zu Hause am Schreibtisch beginnt und erst mit der sicheren Rückkehr im Tal endet.\nDas Ziel dieses Theorie-Kurses ist es, euch die 10 Basics der klassischen Tourenplanung näherzubringen und euch praxisnah zu zeigen, wie ihr Gefahrenzonen bereits im Vorfeld strukturiert entschärft.\nVoraussetzungen für die Teilnahme:\nInterpretation des Lawinenlageberichts (LLB)\nErste Erfahrung im Umgang mit analogem und/oder digitalem Kartenmaterial\nVerwandle Risiken in planbare Herausforderungen – melde dich an und werde fit für den Winter abseits der Piste!\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Tourenplanung\nDauer: 2 Abende ab 18:00 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, kleiner Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 10\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
+          "bookable_id": "6ad1d2da108f1685efc3b8e0",
+          "bookable_start": "2027-01-12",
+          "bookable_end": "2027-01-19",
+          "free_places": 4,
+          "max_places": 10,
+          "bookable_places": 4,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6ad1d2da108f1685efc3b8de",
+          "number": "2027AUS_011",
+          "title": "Theorie Kurs Skitouren Planung (2 Abende)",
+          "type": "COURSE",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Ausbildungskurse",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-01-12",
+          "date_to": "2027-01-19",
+          "locations": [
+            "Deutscher Alpenverein Sektion Heidelberg"
+          ],
+          "description": "Touren-Planung: Sicher und strukturiert in den Winter\nWer im Winter abseits der präparierten Pisten unterwegs sein möchte, trägt ein hohes Maß an Eigenverantwortung. Die Tourenplanung ist kein starres Konzept, sondern ein dynamischer Prozess, der zu Hause am Schreibtisch beginnt und erst mit der sicheren Rückkehr im Tal endet.\nDas Ziel dieses Theorie-Kurses ist es, euch die 10 Basics der klassischen Tourenplanung näherzubringen und euch praxisnah zu zeigen, wie ihr Gefahrenzonen bereits im Vorfeld strukturiert entschärft.\nVoraussetzungen für die Teilnahme:\nInterpretation des Lawinenlageberichts (LLB)\nErste Erfahrung im Umgang mit analogem und/oder digitalem Kartenmaterial\nVerwandle Risiken in planbare Herausforderungen – melde dich an und werde fit für den Winter abseits der Piste!\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Tourenplanung\nDauer: 2 Abende ab 18:00 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, kleiner Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 10\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
+          "bookable_id": "6ad1d2da108f1685efc3b8e0",
+          "bookable_start": "2027-01-12",
+          "bookable_end": "2027-01-19",
+          "free_places": 6,
+          "max_places": 10,
+          "bookable_places": 6,
           "waitlist_active": true,
           "bookable_canceled": false
         }
