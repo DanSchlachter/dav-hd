@@ -1,14 +1,719 @@
 {
-  "timestamp": "2026-12-08T17:21:34.605708+00:00",
-  "previous_timestamp": "2026-12-07T17:45:13.857191+00:00",
+  "timestamp": "2026-12-09T19:33:48.051585+00:00",
+  "previous_timestamp": "2026-12-08T17:21:34.597400+00:00",
   "summary": {
-    "added": 0,
-    "removed": 0,
-    "modified": 0
+    "added": 1,
+    "removed": 5,
+    "modified": 8
   },
   "changes": {
-    "added": [],
-    "removed": [],
-    "modified": []
+    "added": [
+      {
+        "id": "6b17f55d2af6b7c1aac15675",
+        "number": "2027AUS_016",
+        "title": "Grundkurs Hochtouren (Tierberglihütte)",
+        "type": "COURSE",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Ausbildungskurse",
+          "Bergsteigen"
+        ],
+        "date_from": "2027-07-18",
+        "date_to": "2027-07-22",
+        "locations": [
+          "Tierberglihütte SAC"
+        ],
+        "description": "Ausbildungsziel: Vermittlung von Kenntnissen und Fähigkeiten, die eine selbständige Planung und Durchführung von leichten Hochtouren im vergletscherten Gelände ermöglichen. Hierfür bietet das Gebiet rund um die Tierberglihütte (2.795m) am Sustenpass ideale Möglichkeiten. Wenn es Wetter und Verhältnisse zulassen, werden wir das Gelernte auf Ausbildungstouren anwenden. Sustenhorn, Gwächtenhorn,  Vorderer Tierberg, ... \n\nOrt: Tierberglihütte (Susten/Schweiz)\n\nInhalte: Seil-, Knoten- und Sicherungstechnik, Gehen in Seilschaft und am Fixseil / Geländerseil, Abbremsen von Stürzen im Firn, Steigeisen- und Pickeltechniken, Legen von Fixpunkten in Eis und Firn, Spaltenbergung, Orientierung mit Karte und Kompass, Tourenplanung, Ausrüstungs- und Materialkunde, Wetterkunde, alpine Gefahren und Erste Hilfe.\n  \nAnforderungen: \nGrundkurs Bergsteigen oder entsprechende selbst erworbene Kenntnisse und Fähigkeiten, Seil- und Sicherungstechnik, \nBegehen von Wanderwegen (T3-T4). \ngute Kondition, uns erwarten Aufstiege mit Gepäck bis 1.000 Hm, Gesamttourendauer bis 8 h.\nMitgliedschaft im Alpenverein.\nab 18 Jahre\n\nAusbildungsstandort: Tierberglihütte (2.795), 4 Nächte\n\nAusrüstung: Bergsteigerschutzhelm, bed. steigeisenfeste Bergschuhe, Hüftgurt, AlpinTuber (Reverso, ATC Guide, etc.), 3x HMS-Karabiner, Prusikschlingen, Bandschlingen, Pickel, Steigeisen,  2 Expresschlingen, optional Klemmgeräte (Friends, Camalots, etc.), Klemmkeilentferner, weiteres bei der Vorbesprechung.\n\nVorbesprechung: Mittwoch, 02.06.2027 um 18:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). Die Teilnahme an der Vorbesprechung ist verpflichtend.\nWir werden schauen, ob Schuhe und Steigeisen zusammen passen, den richtigen Pickel raussuchen und eine Demo der Spaltenbergung zeigen, damit ihr seht, wie das Material auf der Materialliste zum Einsatz kommt.\n\nAusbildungsleitung: Jürgen Stroh, Georg Bauer\nLiteratur: DAV Alpenvereinskarte  1 : 25 000\nAlpin-Lehrplan Band 2a: Klettern; Sicherung, Ausrüstung\nAlpin-Lehrplan Band 3: Hochtouren, Eisklettern\nAlpin-Lehrplan Band 5: Sicherheit am Berg, Ausrüstung und Sicherung \nAlpin-Lehrplan Band 6: Wetter und Orientierung\n\nAnreise: gemeinsame Anreise mit dem DAV Bus  \nmax. Teilnehmerzahl: 8 (2 Teams à 4+1)\nKursgebühr (ermäßigt) (Fremdsektion): 200.00 EUR (150.00 EUR)(250.00)\nDie Kosten für die Unterkunft mit HP sind in der Kursgebühr nicht enthalten und müssen vor Ort selbst gezahlt werden\nAnmeldeschluss: 31.05.2027",
+        "bookable_id": "6b17f55d2af6b7c1aac15679",
+        "bookable_start": "2027-07-18",
+        "bookable_end": "2027-07-22",
+        "free_places": 8,
+        "max_places": 10,
+        "bookable_places": 8,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      }
+    ],
+    "removed": [
+      {
+        "id": "6a918ace3c8ac3a04abf438a",
+        "number": null,
+        "title": "Mittwochswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2026-12-02",
+        "date_to": "2026-12-02",
+        "locations": [
+          "Heidelberg Hbf S 3"
+        ],
+        "description": "Speyer, Altstadt, Dom, Rheinufer\n(Mittagseinkehr), Weihnachtsmarkt\n7 Km; 15 Hm; Gehzeit  ca. 3 Std.\nAbfahrt Heidelberg Hauptbahnhof 09:13 Uhr S 3 nach Speyer\n-Anmeldung nicht erforderlich-",
+        "bookable_id": null,
+        "bookable_start": "",
+        "bookable_end": "",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": null,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6a918e45c28f2b6de7dee96e",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2026-11-20",
+        "date_to": "2026-11-20",
+        "locations": [
+          "Heidelberg Hbf. S 1"
+        ],
+        "description": "Bad Dürkheim Hardenburg, Wachenheim (Schlusseinkehr)\n18,5 Km; 550 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:04 Uhr S 1 Richtung Homburg\n-Anmeldung nicht erforderlich-",
+        "bookable_id": null,
+        "bookable_start": "",
+        "bookable_end": "",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": null,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6a918e9a3c8ac3a04abf7734",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2026-11-27",
+        "date_to": "2026-11-27",
+        "locations": [
+          "Heidelberg Hbf S 7"
+        ],
+        "description": "Hoffenheim, Dietmar Hopp-Stadion, Wanderparkplatz, Daisbach, Sinsheim (Schlusseinkehr)\n14 Km; 150 Hm; Gehzeit ca. 4 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:31 Uhr S 7 Richtung  Sinsheim\nWanderführer steigt in Neckargemünd zu\n-Anmeldung nicht erforderlich-",
+        "bookable_id": null,
+        "bookable_start": "",
+        "bookable_end": "",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": null,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6a918ee7c28f2b6de7deed01",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2026-12-04",
+        "date_to": "2026-12-04",
+        "locations": [
+          "Heidelberg Hbf S 1"
+        ],
+        "description": "Neidenfels, Mollenkopf, Hochspeyer (Schlusseinkehr)\n18 Km; 500 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:04 Uhr S 1 Richtung  Homburg\n-Anmeldung nicht erforderlich-",
+        "bookable_id": null,
+        "bookable_start": "",
+        "bookable_end": "",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": null,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6a91931c3c8ac3a04abfb337",
+        "number": null,
+        "title": "Samstagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2026-11-28",
+        "date_to": "2026-11-28",
+        "locations": [
+          "Heidelberg Bismarckplatz Bus Linie 34"
+        ],
+        "description": "Heiligkreuzsteinach, Hoher Darsberg, Neckarsteinach (Schlusseinkehr)\n19 Km; 380 Hm;  Gehzeit ca. 5,5  Std.\n Abfahrt Heidelberg Bismarckplatz 09:16 Uhr Bus Linie 34 nach Heiligkreuzsteinach\n-Anmeldung nicht erforderlich-",
+        "bookable_id": null,
+        "bookable_start": "",
+        "bookable_end": "",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": null,
+        "bookable_canceled": false
+      }
+    ],
+    "modified": [
+      {
+        "id": "69bc39ac9daefa4fefc1ab22",
+        "changed_fields": [
+          "free_places",
+          "bookable_places"
+        ],
+        "changes": {
+          "free_places": {
+            "from": 18,
+            "to": 17
+          },
+          "bookable_places": {
+            "from": 18,
+            "to": 17
+          }
+        },
+        "current": {
+          "id": "69bc39ac9daefa4fefc1ab22",
+          "number": "261213FAM_G001",
+          "title": "Eislaufen (Jahresabschluss)",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Familienbergsteigen"
+          ],
+          "date_from": "2026-12-13",
+          "date_to": "2026-12-13",
+          "locations": [
+            "Alpenverein Heidelberg, Harbigweg 20, 69124 Heidelberg"
+          ],
+          "description": "Kinder ab 7 Jahren.\n\nDer genaue Veranstaltungsort wird noch bekannt gegeben.\n\nVerantwortung liegt bei teilnehmenden Familien.",
+          "bookable_id": "69bc39ad9daefa4fefc1ab7b",
+          "bookable_start": "2026-12-13",
+          "bookable_end": "2026-12-13",
+          "free_places": 17,
+          "max_places": 18,
+          "bookable_places": 17,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "69bc39ac9daefa4fefc1ab22",
+          "number": "261213FAM_G001",
+          "title": "Eislaufen (Jahresabschluss)",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Familienbergsteigen"
+          ],
+          "date_from": "2026-12-13",
+          "date_to": "2026-12-13",
+          "locations": [
+            "Alpenverein Heidelberg, Harbigweg 20, 69124 Heidelberg"
+          ],
+          "description": "Kinder ab 7 Jahren.\n\nDer genaue Veranstaltungsort wird noch bekannt gegeben.\n\nVerantwortung liegt bei teilnehmenden Familien.",
+          "bookable_id": "69bc39ad9daefa4fefc1ab7b",
+          "bookable_start": "2026-12-13",
+          "bookable_end": "2026-12-13",
+          "free_places": 18,
+          "max_places": 18,
+          "bookable_places": 18,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6a918f913c8ac3a04abf87d8",
+        "changed_fields": [
+          "description",
+          "locations"
+        ],
+        "changes": {
+          "description": {
+            "from": "N.D.",
+            "to": "Grasellenbach, Gassbachtal, Windräder, Walpurskapelle, Unterostern, Reichelsheim, Gumpen (Schlusseinkehr)\n15 Km; 200 Hm; Gehzeit ca. 4  Std.\nAbfahrt Heidelberg Hauptbahnhof 08:20 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-"
+          },
+          "locations": {
+            "from": [
+              "NN"
+            ],
+            "to": [
+              "Heidelberg Hbf RB 68"
+            ]
+          }
+        },
+        "current": {
+          "id": "6a918f913c8ac3a04abf87d8",
+          "number": null,
+          "title": "Freitagswanderung",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Wandern"
+          ],
+          "date_from": "2026-12-18",
+          "date_to": "2026-12-18",
+          "locations": [
+            "Heidelberg Hbf RB 68"
+          ],
+          "description": "Grasellenbach, Gassbachtal, Windräder, Walpurskapelle, Unterostern, Reichelsheim, Gumpen (Schlusseinkehr)\n15 Km; 200 Hm; Gehzeit ca. 4  Std.\nAbfahrt Heidelberg Hauptbahnhof 08:20 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
+          "bookable_id": "6a918f913c8ac3a04abf87da",
+          "bookable_start": "2026-12-18",
+          "bookable_end": "2026-12-18",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6a918f913c8ac3a04abf87d8",
+          "number": null,
+          "title": "Freitagswanderung",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Wandern"
+          ],
+          "date_from": "2026-12-18",
+          "date_to": "2026-12-18",
+          "locations": [
+            "NN"
+          ],
+          "description": "N.D.",
+          "bookable_id": "6a918f913c8ac3a04abf87da",
+          "bookable_start": "2026-12-18",
+          "bookable_end": "2026-12-18",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6a9193623c8ac3a04abfb5f1",
+        "changed_fields": [
+          "description",
+          "locations"
+        ],
+        "changes": {
+          "description": {
+            "from": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08:04 Uhr S1 Richtung Homburg\n-Anmeldung nicht erforderlich-",
+            "to": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08: 13 Uhr S3 nach Mannheim, weiter 08: 39 mit RE 1 nach KL.\n-Anmeldung nicht erforderlich-"
+          },
+          "locations": {
+            "from": [
+              "Heidelberg Hbf S 1"
+            ],
+            "to": [
+              "Heidelberg Hbf S 3"
+            ]
+          }
+        },
+        "current": {
+          "id": "6a9193623c8ac3a04abfb5f1",
+          "number": null,
+          "title": "Samstagswanderung",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Wandern"
+          ],
+          "date_from": "2026-12-19",
+          "date_to": "2026-12-19",
+          "locations": [
+            "Heidelberg Hbf S 3"
+          ],
+          "description": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08: 13 Uhr S3 nach Mannheim, weiter 08: 39 mit RE 1 nach KL.\n-Anmeldung nicht erforderlich-",
+          "bookable_id": "6a9193633c8ac3a04abfb5f3",
+          "bookable_start": "2026-12-19",
+          "bookable_end": "2026-12-19",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6a9193623c8ac3a04abfb5f1",
+          "number": null,
+          "title": "Samstagswanderung",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Wandern"
+          ],
+          "date_from": "2026-12-19",
+          "date_to": "2026-12-19",
+          "locations": [
+            "Heidelberg Hbf S 1"
+          ],
+          "description": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08:04 Uhr S1 Richtung Homburg\n-Anmeldung nicht erforderlich-",
+          "bookable_id": "6a9193633c8ac3a04abfb5f3",
+          "bookable_start": "2026-12-19",
+          "bookable_end": "2026-12-19",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6a9193ffc28f2b6de7df0635",
+        "changed_fields": [
+          "description",
+          "locations"
+        ],
+        "changes": {
+          "description": {
+            "from": "ND",
+            "to": "Wanderung im Pfälzerwald rund um Neustadt\nAbfahrt Heidelberg Hauptbahnhof 08:13 Uhr S 3 nach Mannheim.\nRucksackverpflegung"
+          },
+          "locations": {
+            "from": [
+              "NN"
+            ],
+            "to": [
+              "Heidelberg Hbf. S 3"
+            ]
+          }
+        },
+        "current": {
+          "id": "6a9193ffc28f2b6de7df0635",
+          "number": null,
+          "title": "In-Between-Gruppe Sonntagswanderung",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Wandern"
+          ],
+          "date_from": "2026-12-20",
+          "date_to": "2026-12-20",
+          "locations": [
+            "Heidelberg Hbf. S 3"
+          ],
+          "description": "Wanderung im Pfälzerwald rund um Neustadt\nAbfahrt Heidelberg Hauptbahnhof 08:13 Uhr S 3 nach Mannheim.\nRucksackverpflegung",
+          "bookable_id": "6a9193ffc28f2b6de7df0637",
+          "bookable_start": "2026-12-20",
+          "bookable_end": "2026-12-20",
+          "free_places": 4,
+          "max_places": 10,
+          "bookable_places": 4,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6a9193ffc28f2b6de7df0635",
+          "number": null,
+          "title": "In-Between-Gruppe Sonntagswanderung",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Wandern"
+          ],
+          "date_from": "2026-12-20",
+          "date_to": "2026-12-20",
+          "locations": [
+            "NN"
+          ],
+          "description": "ND",
+          "bookable_id": "6a9193ffc28f2b6de7df0637",
+          "bookable_start": "2026-12-20",
+          "bookable_end": "2026-12-20",
+          "free_places": 4,
+          "max_places": 10,
+          "bookable_places": 4,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6acbeba267344b53bb15ba3e",
+        "changed_fields": [
+          "free_places",
+          "bookable_places"
+        ],
+        "changes": {
+          "free_places": {
+            "from": 3,
+            "to": 1
+          },
+          "bookable_places": {
+            "from": 3,
+            "to": 1
+          }
+        },
+        "current": {
+          "id": "6acbeba267344b53bb15ba3e",
+          "number": "2027AUS_002",
+          "title": "LVS-Ausbildung - Einführung in die Handhabung des LVS-Gerätes, der Lawinensonde und -schaufel",
+          "type": "COURSE",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Ausbildungskurse",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-01-15",
+          "date_to": "2027-01-18",
+          "locations": [
+            "Sattelbergalm, 6156 Neder, Gries am Brenner, Österreich"
+          ],
+          "description": "Auch im heutigen High-Tech-Zeitalter kommt bei etwa 50 % von Lawinenverschütteten jegliche Hilfe zu spät: \nDas Lawinenopfer kann nicht rechtzeitig, das heißt binnen der ersten 15 Minuten der Verschüttung, lokalisiert und geborgen werden. Die Ursachen hierfür liegen zu oft in einer mangelnden Kenntnis der Suchtechniken und einer unzureichenden Vertrautheit mit dem LVS-Gerät. \nLernt mit aktuellen Lawinenverschüttetensuchgeräten umzugehen, übt erfolgreiche Suchstrategien ein und erlebt einen ‘Ernstfall‘ unter realistischen Bedingungen. \nFür Teilnehmer an Touren, die bisher an keinem Lawinen- oder Skitourenkurs teilgenommen haben, sehen wir das LVS-Training als verbindliche Voraussetzung an. \nVermittlung von Grundkenntnissen und -fähigkeiten in Suche und Bergung von Lawinenverschütteten mit LVS-Gerät, Lawinensonde und -schaufel. \nKursinhalte:\nInhalte: Funktionsweise des LVS-Gerätes, LVS-Geräte-Check (Empfangs- und Sendekontrolle)\nHandhabung der Lawinensonde, Signalsuche, Grobsuche, Feinsuche, Punktortung\nFreischaufeln des Verschütteten \nAusrüstungs- und Materialkunde\nGrundwissen in Schnee- und Lawinenkunde. \nAnforderungen: Mitglied im DAV, Teilnahme an der Theorie- und Seminarreihe Lawinenkunde, allgemeine Sportlichkeit. Ausrüstung \nAusrüstung: LVS-Gerät incl. Batterien (min. digitales 3-Antennen-Gerät), Lawinenschaufel und -sonde, Ski-/Teleskopstöcke, weiteres bei der Vorbesprechung. Skitourenski/Splitboard mit passenden Fellen und Harscheisen. Schneeschuhgänger sind ebenfalls willkommen. Tourenmaterial (Ski, Felle, Schuhe, Harscheisen oder Schneeschuhe) kann geliehen werden. \nMindestalter: ab 18 Jahre \nZiele: Finden und Ausgraben von Verschütteten durch sicheren Umgang mit dem LVS-Gerät, Einsatz von Sonde und Schaufel, Beurteilung von Gefahren im Vorfeld einer Skitour\nDauer: 4 Tage \nOrt: Obernberg (Wipptal) am Brenner \nVorbesprechung: wird noch mitgeteilt\nGebühr (ermässigt): EUR 160,- (EUR 120,-) \nTeilnehmerzahl: 4-6 \n \nUnterkunft und Verpflegung:\nWir wohnen in der Sattelbergalm in Gries am Brenner, Österreich\nDie Kosten für die Halbpension sind nicht in der Kursgebühr enthalten und müssen vor Ort selbst bezahlt werden (EUR  85,-/Nacht ) \n\nAnreise:\nDamit alle ihre Reise optimal planen können, hier die wichtigsten Eckdaten zu den gemeinsamen Fahrtzeiten sowie den flexiblen Alternativen:\nSektionsbus Hinfahrt: Wir starten am Freitagmorgen gegen 06:00 Uhr.\nSektionsbus Rückfahrt: Die Rückkehr ist für Montagabend gegen 20:00 Uhr geplant.\nFlexible Optionen für deine Planung:\nFalls du nicht die gesamte Zeit dabei sein kannst oder eine andere Verbindung bevorzugst, ist das kein Problem! Folgende Möglichkeiten stehen dir offen:\nSpätere Hinfahrt: Du kannst auch erst am Freitagnachmittag oder -abend individuell anreisen.\nFrühzeitige Abreise: Wenn du früher zurück musst, kannst du die Heimreise am Sonntagnachmittag gegen 16 Uhr antreten – hier bietet sich beispielsweise für eine Verbindung mit der Bahn an.\n\nFür ALLE Fragen steht dir die Kursleitung gerne zur Verfügung\n\nBitte nehmt vor der Anmeldung Kontakt mit dem Kursleiter auf\nmichael.pfisterer@alpenverein-heidelberg.de",
+          "bookable_id": "6acbeba267344b53bb15ba40",
+          "bookable_start": "2027-01-15",
+          "bookable_end": "2027-01-18",
+          "free_places": 1,
+          "max_places": 6,
+          "bookable_places": 1,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6acbeba267344b53bb15ba3e",
+          "number": "2027AUS_002",
+          "title": "LVS-Ausbildung - Einführung in die Handhabung des LVS-Gerätes, der Lawinensonde und -schaufel",
+          "type": "COURSE",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Ausbildungskurse",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-01-15",
+          "date_to": "2027-01-18",
+          "locations": [
+            "Sattelbergalm, 6156 Neder, Gries am Brenner, Österreich"
+          ],
+          "description": "Auch im heutigen High-Tech-Zeitalter kommt bei etwa 50 % von Lawinenverschütteten jegliche Hilfe zu spät: \nDas Lawinenopfer kann nicht rechtzeitig, das heißt binnen der ersten 15 Minuten der Verschüttung, lokalisiert und geborgen werden. Die Ursachen hierfür liegen zu oft in einer mangelnden Kenntnis der Suchtechniken und einer unzureichenden Vertrautheit mit dem LVS-Gerät. \nLernt mit aktuellen Lawinenverschüttetensuchgeräten umzugehen, übt erfolgreiche Suchstrategien ein und erlebt einen ‘Ernstfall‘ unter realistischen Bedingungen. \nFür Teilnehmer an Touren, die bisher an keinem Lawinen- oder Skitourenkurs teilgenommen haben, sehen wir das LVS-Training als verbindliche Voraussetzung an. \nVermittlung von Grundkenntnissen und -fähigkeiten in Suche und Bergung von Lawinenverschütteten mit LVS-Gerät, Lawinensonde und -schaufel. \nKursinhalte:\nInhalte: Funktionsweise des LVS-Gerätes, LVS-Geräte-Check (Empfangs- und Sendekontrolle)\nHandhabung der Lawinensonde, Signalsuche, Grobsuche, Feinsuche, Punktortung\nFreischaufeln des Verschütteten \nAusrüstungs- und Materialkunde\nGrundwissen in Schnee- und Lawinenkunde. \nAnforderungen: Mitglied im DAV, Teilnahme an der Theorie- und Seminarreihe Lawinenkunde, allgemeine Sportlichkeit. Ausrüstung \nAusrüstung: LVS-Gerät incl. Batterien (min. digitales 3-Antennen-Gerät), Lawinenschaufel und -sonde, Ski-/Teleskopstöcke, weiteres bei der Vorbesprechung. Skitourenski/Splitboard mit passenden Fellen und Harscheisen. Schneeschuhgänger sind ebenfalls willkommen. Tourenmaterial (Ski, Felle, Schuhe, Harscheisen oder Schneeschuhe) kann geliehen werden. \nMindestalter: ab 18 Jahre \nZiele: Finden und Ausgraben von Verschütteten durch sicheren Umgang mit dem LVS-Gerät, Einsatz von Sonde und Schaufel, Beurteilung von Gefahren im Vorfeld einer Skitour\nDauer: 4 Tage \nOrt: Obernberg (Wipptal) am Brenner \nVorbesprechung: wird noch mitgeteilt\nGebühr (ermässigt): EUR 160,- (EUR 120,-) \nTeilnehmerzahl: 4-6 \n \nUnterkunft und Verpflegung:\nWir wohnen in der Sattelbergalm in Gries am Brenner, Österreich\nDie Kosten für die Halbpension sind nicht in der Kursgebühr enthalten und müssen vor Ort selbst bezahlt werden (EUR  85,-/Nacht ) \n\nAnreise:\nDamit alle ihre Reise optimal planen können, hier die wichtigsten Eckdaten zu den gemeinsamen Fahrtzeiten sowie den flexiblen Alternativen:\nSektionsbus Hinfahrt: Wir starten am Freitagmorgen gegen 06:00 Uhr.\nSektionsbus Rückfahrt: Die Rückkehr ist für Montagabend gegen 20:00 Uhr geplant.\nFlexible Optionen für deine Planung:\nFalls du nicht die gesamte Zeit dabei sein kannst oder eine andere Verbindung bevorzugst, ist das kein Problem! Folgende Möglichkeiten stehen dir offen:\nSpätere Hinfahrt: Du kannst auch erst am Freitagnachmittag oder -abend individuell anreisen.\nFrühzeitige Abreise: Wenn du früher zurück musst, kannst du die Heimreise am Sonntagnachmittag gegen 16 Uhr antreten – hier bietet sich beispielsweise für eine Verbindung mit der Bahn an.\n\nFür ALLE Fragen steht dir die Kursleitung gerne zur Verfügung\n\nBitte nehmt vor der Anmeldung Kontakt mit dem Kursleiter auf\nmichael.pfisterer@alpenverein-heidelberg.de",
+          "bookable_id": "6acbeba267344b53bb15ba40",
+          "bookable_start": "2027-01-15",
+          "bookable_end": "2027-01-18",
+          "free_places": 3,
+          "max_places": 6,
+          "bookable_places": 3,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6acc66ed67344b53bb164e12",
+        "changed_fields": [
+          "free_places",
+          "bookable_places"
+        ],
+        "changes": {
+          "free_places": {
+            "from": 4,
+            "to": 2
+          },
+          "bookable_places": {
+            "from": 4,
+            "to": 2
+          }
+        },
+        "current": {
+          "id": "6acc66ed67344b53bb164e12",
+          "number": "2027AUS_005",
+          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
+          "type": "COURSE",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Ausbildungskurse",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-01-07",
+          "date_to": "2027-01-13",
+          "locations": [
+            "Deutscher Alpenverein Sektion Heidelberg"
+          ],
+          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
+          "bookable_id": "6acc66ed67344b53bb164e14",
+          "bookable_start": "2027-01-07",
+          "bookable_end": "2027-01-13",
+          "free_places": 2,
+          "max_places": 12,
+          "bookable_places": 2,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6acc66ed67344b53bb164e12",
+          "number": "2027AUS_005",
+          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
+          "type": "COURSE",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Ausbildungskurse",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-01-07",
+          "date_to": "2027-01-13",
+          "locations": [
+            "Deutscher Alpenverein Sektion Heidelberg"
+          ],
+          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
+          "bookable_id": "6acc66ed67344b53bb164e14",
+          "bookable_start": "2027-01-07",
+          "bookable_end": "2027-01-13",
+          "free_places": 4,
+          "max_places": 12,
+          "bookable_places": 4,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6af88024f3f2ec8874254303",
+        "changed_fields": [
+          "description"
+        ],
+        "changes": {
+          "description": {
+            "from": "Fürth, Walpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n16  Km; 470 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
+            "to": "Fürth, Wallpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n16 Km; 470 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-"
+          }
+        },
+        "current": {
+          "id": "6af88024f3f2ec8874254303",
+          "number": null,
+          "title": "Samstagswanderung, 2. Weihnachtsfeiertag",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Wandern"
+          ],
+          "date_from": "2026-12-26",
+          "date_to": "2026-12-26",
+          "locations": [
+            "Heidelberg Hbf RB 68"
+          ],
+          "description": "Fürth, Wallpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n16 Km; 470 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
+          "bookable_id": "6af88024f3f2ec8874254305",
+          "bookable_start": "2026-12-26",
+          "bookable_end": "2026-12-26",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6af88024f3f2ec8874254303",
+          "number": null,
+          "title": "Samstagswanderung, 2. Weihnachtsfeiertag",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Wandern"
+          ],
+          "date_from": "2026-12-26",
+          "date_to": "2026-12-26",
+          "locations": [
+            "Heidelberg Hbf RB 68"
+          ],
+          "description": "Fürth, Walpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n16  Km; 470 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
+          "bookable_id": "6af88024f3f2ec8874254305",
+          "bookable_start": "2026-12-26",
+          "bookable_end": "2026-12-26",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6b0d27e76d092f618f2d184c",
+        "changed_fields": [
+          "description",
+          "locations"
+        ],
+        "changes": {
+          "description": {
+            "from": "-Anmeldung nicht erforderlich-",
+            "to": "Heiligkreuzsteinach, Lichtenklingerhof, Siedelsbrunn Gasthaus Morgenstern (Schlusseinkehr)\n13 Km; 400 Hm; Gehzeit ca. 3,5 Std.\nAbfahrt Heidelberg Hauptbahnhof Bus Linie 735 09:44 Uhr; Bismarckplatz 09:50Uhr\n-Anmeldung nicht erforderlich-"
+          },
+          "locations": {
+            "from": [
+              "N.N"
+            ],
+            "to": [
+              "Heidelberg Hb. RB 68"
+            ]
+          }
+        },
+        "current": {
+          "id": "6b0d27e76d092f618f2d184c",
+          "number": null,
+          "title": "Mittwochswanderung, \"Heilige Drei Könige\"",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Wandern"
+          ],
+          "date_from": "2027-01-06",
+          "date_to": "2027-01-06",
+          "locations": [
+            "Heidelberg Hb. RB 68"
+          ],
+          "description": "Heiligkreuzsteinach, Lichtenklingerhof, Siedelsbrunn Gasthaus Morgenstern (Schlusseinkehr)\n13 Km; 400 Hm; Gehzeit ca. 3,5 Std.\nAbfahrt Heidelberg Hauptbahnhof Bus Linie 735 09:44 Uhr; Bismarckplatz 09:50Uhr\n-Anmeldung nicht erforderlich-",
+          "bookable_id": "6b0d27e76d092f618f2d184e",
+          "bookable_start": "2027-01-06",
+          "bookable_end": "2027-01-06",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6b0d27e76d092f618f2d184c",
+          "number": null,
+          "title": "Mittwochswanderung, \"Heilige Drei Könige\"",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Wandern"
+          ],
+          "date_from": "2027-01-06",
+          "date_to": "2027-01-06",
+          "locations": [
+            "N.N"
+          ],
+          "description": "-Anmeldung nicht erforderlich-",
+          "bookable_id": "6b0d27e76d092f618f2d184e",
+          "bookable_start": "2027-01-06",
+          "bookable_end": "2027-01-06",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      }
+    ]
   }
 }

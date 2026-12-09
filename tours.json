@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-08T17:21:34.597400+00:00",
+  "timestamp": "2026-12-09T19:33:48.043570+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
-  "tour_count": 100,
+  "tour_count": 96,
   "tours": [
     {
       "id": "69a854c02d4becde2f9ba537",
@@ -198,9 +198,9 @@
       "bookable_id": "69bc39ad9daefa4fefc1ab7b",
       "bookable_start": "2026-12-13",
       "bookable_end": "2026-12-13",
-      "free_places": 18,
+      "free_places": 17,
       "max_places": 18,
-      "bookable_places": 18,
+      "bookable_places": 17,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -930,106 +930,6 @@
       "bookable_canceled": false
     },
     {
-      "id": "6a918ace3c8ac3a04abf438a",
-      "number": null,
-      "title": "Mittwochswanderung",
-      "type": "TOUR",
-      "canceled": false,
-      "cancel_reason": null,
-      "categories": [
-        "Wandern"
-      ],
-      "date_from": "2026-12-02",
-      "date_to": "2026-12-02",
-      "locations": [
-        "Heidelberg Hbf S 3"
-      ],
-      "description": "Speyer, Altstadt, Dom, Rheinufer\n(Mittagseinkehr), Weihnachtsmarkt\n7 Km; 15 Hm; Gehzeit  ca. 3 Std.\nAbfahrt Heidelberg Hauptbahnhof 09:13 Uhr S 3 nach Speyer\n-Anmeldung nicht erforderlich-",
-      "bookable_id": null,
-      "bookable_start": "",
-      "bookable_end": "",
-      "free_places": null,
-      "max_places": null,
-      "bookable_places": null,
-      "waitlist_active": null,
-      "bookable_canceled": false
-    },
-    {
-      "id": "6a918e45c28f2b6de7dee96e",
-      "number": null,
-      "title": "Freitagswanderung",
-      "type": "TOUR",
-      "canceled": false,
-      "cancel_reason": null,
-      "categories": [
-        "Wandern"
-      ],
-      "date_from": "2026-11-20",
-      "date_to": "2026-11-20",
-      "locations": [
-        "Heidelberg Hbf. S 1"
-      ],
-      "description": "Bad Dürkheim Hardenburg, Wachenheim (Schlusseinkehr)\n18,5 Km; 550 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:04 Uhr S 1 Richtung Homburg\n-Anmeldung nicht erforderlich-",
-      "bookable_id": null,
-      "bookable_start": "",
-      "bookable_end": "",
-      "free_places": null,
-      "max_places": null,
-      "bookable_places": null,
-      "waitlist_active": null,
-      "bookable_canceled": false
-    },
-    {
-      "id": "6a918e9a3c8ac3a04abf7734",
-      "number": null,
-      "title": "Freitagswanderung",
-      "type": "TOUR",
-      "canceled": false,
-      "cancel_reason": null,
-      "categories": [
-        "Wandern"
-      ],
-      "date_from": "2026-11-27",
-      "date_to": "2026-11-27",
-      "locations": [
-        "Heidelberg Hbf S 7"
-      ],
-      "description": "Hoffenheim, Dietmar Hopp-Stadion, Wanderparkplatz, Daisbach, Sinsheim (Schlusseinkehr)\n14 Km; 150 Hm; Gehzeit ca. 4 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:31 Uhr S 7 Richtung  Sinsheim\nWanderführer steigt in Neckargemünd zu\n-Anmeldung nicht erforderlich-",
-      "bookable_id": null,
-      "bookable_start": "",
-      "bookable_end": "",
-      "free_places": null,
-      "max_places": null,
-      "bookable_places": null,
-      "waitlist_active": null,
-      "bookable_canceled": false
-    },
-    {
-      "id": "6a918ee7c28f2b6de7deed01",
-      "number": null,
-      "title": "Freitagswanderung",
-      "type": "TOUR",
-      "canceled": false,
-      "cancel_reason": null,
-      "categories": [
-        "Wandern"
-      ],
-      "date_from": "2026-12-04",
-      "date_to": "2026-12-04",
-      "locations": [
-        "Heidelberg Hbf S 1"
-      ],
-      "description": "Neidenfels, Mollenkopf, Hochspeyer (Schlusseinkehr)\n18 Km; 500 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:04 Uhr S 1 Richtung  Homburg\n-Anmeldung nicht erforderlich-",
-      "bookable_id": null,
-      "bookable_start": "",
-      "bookable_end": "",
-      "free_places": null,
-      "max_places": null,
-      "bookable_places": null,
-      "waitlist_active": null,
-      "bookable_canceled": false
-    },
-    {
       "id": "6a918f403c8ac3a04abf8260",
       "number": null,
       "title": "Freitagswanderung",
@@ -1067,9 +967,9 @@
       "date_from": "2026-12-18",
       "date_to": "2026-12-18",
       "locations": [
-        "NN"
+        "Heidelberg Hbf RB 68"
       ],
-      "description": "N.D.",
+      "description": "Grasellenbach, Gassbachtal, Windräder, Walpurskapelle, Unterostern, Reichelsheim, Gumpen (Schlusseinkehr)\n15 Km; 200 Hm; Gehzeit ca. 4  Std.\nAbfahrt Heidelberg Hauptbahnhof 08:20 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
       "bookable_id": "6a918f913c8ac3a04abf87da",
       "bookable_start": "2026-12-18",
       "bookable_end": "2026-12-18",
@@ -1130,31 +1030,6 @@
       "bookable_canceled": false
     },
     {
-      "id": "6a91931c3c8ac3a04abfb337",
-      "number": null,
-      "title": "Samstagswanderung",
-      "type": "TOUR",
-      "canceled": false,
-      "cancel_reason": null,
-      "categories": [
-        "Wandern"
-      ],
-      "date_from": "2026-11-28",
-      "date_to": "2026-11-28",
-      "locations": [
-        "Heidelberg Bismarckplatz Bus Linie 34"
-      ],
-      "description": "Heiligkreuzsteinach, Hoher Darsberg, Neckarsteinach (Schlusseinkehr)\n19 Km; 380 Hm;  Gehzeit ca. 5,5  Std.\n Abfahrt Heidelberg Bismarckplatz 09:16 Uhr Bus Linie 34 nach Heiligkreuzsteinach\n-Anmeldung nicht erforderlich-",
-      "bookable_id": null,
-      "bookable_start": "",
-      "bookable_end": "",
-      "free_places": null,
-      "max_places": null,
-      "bookable_places": null,
-      "waitlist_active": null,
-      "bookable_canceled": false
-    },
-    {
       "id": "6a9193623c8ac3a04abfb5f1",
       "number": null,
       "title": "Samstagswanderung",
@@ -1167,9 +1042,9 @@
       "date_from": "2026-12-19",
       "date_to": "2026-12-19",
       "locations": [
-        "Heidelberg Hbf S 1"
+        "Heidelberg Hbf S 3"
       ],
-      "description": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08:04 Uhr S1 Richtung Homburg\n-Anmeldung nicht erforderlich-",
+      "description": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08: 13 Uhr S3 nach Mannheim, weiter 08: 39 mit RE 1 nach KL.\n-Anmeldung nicht erforderlich-",
       "bookable_id": "6a9193633c8ac3a04abfb5f3",
       "bookable_start": "2026-12-19",
       "bookable_end": "2026-12-19",
@@ -1192,9 +1067,9 @@
       "date_from": "2026-12-20",
       "date_to": "2026-12-20",
       "locations": [
-        "NN"
+        "Heidelberg Hbf. S 3"
       ],
-      "description": "ND",
+      "description": "Wanderung im Pfälzerwald rund um Neustadt\nAbfahrt Heidelberg Hauptbahnhof 08:13 Uhr S 3 nach Mannheim.\nRucksackverpflegung",
       "bookable_id": "6a9193ffc28f2b6de7df0637",
       "bookable_start": "2026-12-20",
       "bookable_end": "2026-12-20",
@@ -1401,9 +1276,9 @@
       "bookable_id": "6acbeba267344b53bb15ba40",
       "bookable_start": "2027-01-15",
       "bookable_end": "2027-01-18",
-      "free_places": 3,
+      "free_places": 1,
       "max_places": 6,
-      "bookable_places": 3,
+      "bookable_places": 1,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1479,9 +1354,9 @@
       "bookable_id": "6acc66ed67344b53bb164e14",
       "bookable_start": "2027-01-07",
       "bookable_end": "2027-01-13",
-      "free_places": 4,
+      "free_places": 2,
       "max_places": 12,
-      "bookable_places": 4,
+      "bookable_places": 2,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1933,7 +1808,7 @@
       "locations": [
         "Heidelberg Hbf RB 68"
       ],
-      "description": "Fürth, Walpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n16  Km; 470 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
+      "description": "Fürth, Wallpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n16 Km; 470 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
       "bookable_id": "6af88024f3f2ec8874254305",
       "bookable_start": "2026-12-26",
       "bookable_end": "2026-12-26",
@@ -2108,9 +1983,9 @@
       "date_from": "2027-01-06",
       "date_to": "2027-01-06",
       "locations": [
-        "N.N"
+        "Heidelberg Hb. RB 68"
       ],
-      "description": "-Anmeldung nicht erforderlich-",
+      "description": "Heiligkreuzsteinach, Lichtenklingerhof, Siedelsbrunn Gasthaus Morgenstern (Schlusseinkehr)\n13 Km; 400 Hm; Gehzeit ca. 3,5 Std.\nAbfahrt Heidelberg Hauptbahnhof Bus Linie 735 09:44 Uhr; Bismarckplatz 09:50Uhr\n-Anmeldung nicht erforderlich-",
       "bookable_id": "6b0d27e76d092f618f2d184e",
       "bookable_start": "2027-01-06",
       "bookable_end": "2027-01-06",
@@ -2517,6 +2392,32 @@
       "free_places": null,
       "max_places": null,
       "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b17f55d2af6b7c1aac15675",
+      "number": "2027AUS_016",
+      "title": "Grundkurs Hochtouren (Tierberglihütte)",
+      "type": "COURSE",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Ausbildungskurse",
+        "Bergsteigen"
+      ],
+      "date_from": "2027-07-18",
+      "date_to": "2027-07-22",
+      "locations": [
+        "Tierberglihütte SAC"
+      ],
+      "description": "Ausbildungsziel: Vermittlung von Kenntnissen und Fähigkeiten, die eine selbständige Planung und Durchführung von leichten Hochtouren im vergletscherten Gelände ermöglichen. Hierfür bietet das Gebiet rund um die Tierberglihütte (2.795m) am Sustenpass ideale Möglichkeiten. Wenn es Wetter und Verhältnisse zulassen, werden wir das Gelernte auf Ausbildungstouren anwenden. Sustenhorn, Gwächtenhorn,  Vorderer Tierberg, ... \n\nOrt: Tierberglihütte (Susten/Schweiz)\n\nInhalte: Seil-, Knoten- und Sicherungstechnik, Gehen in Seilschaft und am Fixseil / Geländerseil, Abbremsen von Stürzen im Firn, Steigeisen- und Pickeltechniken, Legen von Fixpunkten in Eis und Firn, Spaltenbergung, Orientierung mit Karte und Kompass, Tourenplanung, Ausrüstungs- und Materialkunde, Wetterkunde, alpine Gefahren und Erste Hilfe.\n  \nAnforderungen: \nGrundkurs Bergsteigen oder entsprechende selbst erworbene Kenntnisse und Fähigkeiten, Seil- und Sicherungstechnik, \nBegehen von Wanderwegen (T3-T4). \ngute Kondition, uns erwarten Aufstiege mit Gepäck bis 1.000 Hm, Gesamttourendauer bis 8 h.\nMitgliedschaft im Alpenverein.\nab 18 Jahre\n\nAusbildungsstandort: Tierberglihütte (2.795), 4 Nächte\n\nAusrüstung: Bergsteigerschutzhelm, bed. steigeisenfeste Bergschuhe, Hüftgurt, AlpinTuber (Reverso, ATC Guide, etc.), 3x HMS-Karabiner, Prusikschlingen, Bandschlingen, Pickel, Steigeisen,  2 Expresschlingen, optional Klemmgeräte (Friends, Camalots, etc.), Klemmkeilentferner, weiteres bei der Vorbesprechung.\n\nVorbesprechung: Mittwoch, 02.06.2027 um 18:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). Die Teilnahme an der Vorbesprechung ist verpflichtend.\nWir werden schauen, ob Schuhe und Steigeisen zusammen passen, den richtigen Pickel raussuchen und eine Demo der Spaltenbergung zeigen, damit ihr seht, wie das Material auf der Materialliste zum Einsatz kommt.\n\nAusbildungsleitung: Jürgen Stroh, Georg Bauer\nLiteratur: DAV Alpenvereinskarte  1 : 25 000\nAlpin-Lehrplan Band 2a: Klettern; Sicherung, Ausrüstung\nAlpin-Lehrplan Band 3: Hochtouren, Eisklettern\nAlpin-Lehrplan Band 5: Sicherheit am Berg, Ausrüstung und Sicherung \nAlpin-Lehrplan Band 6: Wetter und Orientierung\n\nAnreise: gemeinsame Anreise mit dem DAV Bus  \nmax. Teilnehmerzahl: 8 (2 Teams à 4+1)\nKursgebühr (ermäßigt) (Fremdsektion): 200.00 EUR (150.00 EUR)(250.00)\nDie Kosten für die Unterkunft mit HP sind in der Kursgebühr nicht enthalten und müssen vor Ort selbst gezahlt werden\nAnmeldeschluss: 31.05.2027",
+      "bookable_id": "6b17f55d2af6b7c1aac15679",
+      "bookable_start": "2027-07-18",
+      "bookable_end": "2027-07-22",
+      "free_places": 8,
+      "max_places": 10,
+      "bookable_places": 8,
       "waitlist_active": true,
       "bookable_canceled": false
     }
