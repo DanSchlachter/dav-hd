@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T19:33:48.043570+00:00",
+  "timestamp": "2026-12-10T21:32:17.520498+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
   "tour_count": 96,
   "tours": [
@@ -969,7 +969,7 @@
       "locations": [
         "Heidelberg Hbf RB 68"
       ],
-      "description": "Grasellenbach, Gassbachtal, Windräder, Walpurskapelle, Unterostern, Reichelsheim, Gumpen (Schlusseinkehr)\n15 Km; 200 Hm; Gehzeit ca. 4  Std.\nAbfahrt Heidelberg Hauptbahnhof 08:20 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
+      "description": "Grasellenbach, Gassbachtal, Windräder, Walpurskapelle, Unterostern, Reichelsheim, Gumpen (Schlusseinkehr)\n15 Km; 200 Hm; Gehzeit ca. 4  Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
       "bookable_id": "6a918f913c8ac3a04abf87da",
       "bookable_start": "2026-12-18",
       "bookable_end": "2026-12-18",
@@ -994,7 +994,7 @@
       "locations": [
         "Heidelberg Hbf. RB 68"
       ],
-      "description": "Bensheim Auerbach, Schloss Auerbach, Waldgasthaus \"Am Borstein\" (Einkehr), Fürstenlager, Bahnhof Auerbach.\n16 Km; 590 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:26 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
+      "description": "Bensheim Auerbach, Schloss Auerbach, Waldgasthaus \"Am Borstein\" (Einkehr), Fürstenlager, Bahnhof Auerbach.\n16 Km; 590 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
       "bookable_id": "6a91919b3c8ac3a04abf9ffc",
       "bookable_start": "2026-12-16",
       "bookable_end": "2026-12-16",
@@ -1328,9 +1328,9 @@
       "bookable_id": "6acbed8a9ab509bba47b3013",
       "bookable_start": "2027-03-05",
       "bookable_end": "2027-03-08",
-      "free_places": 6,
+      "free_places": 5,
       "max_places": 6,
-      "bookable_places": 6,
+      "bookable_places": 5,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1354,9 +1354,9 @@
       "bookable_id": "6acc66ed67344b53bb164e14",
       "bookable_start": "2027-01-07",
       "bookable_end": "2027-01-13",
-      "free_places": 2,
+      "free_places": 1,
       "max_places": 12,
-      "bookable_places": 2,
+      "bookable_places": 1,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1863,9 +1863,9 @@
       "bookable_id": "6afc57092b2f912ac1cfb16b",
       "bookable_start": "2027-05-06",
       "bookable_end": "2027-05-06",
-      "free_places": 7,
+      "free_places": 6,
       "max_places": 7,
-      "bookable_places": 7,
+      "bookable_places": 6,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1939,9 +1939,9 @@
       "bookable_id": "6b0b2a94fe00510b31ab53c4",
       "bookable_start": "2027-08-21",
       "bookable_end": "2027-08-28",
-      "free_places": 5,
+      "free_places": 4,
       "max_places": 7,
-      "bookable_places": 5,
+      "bookable_places": 4,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1964,9 +1964,9 @@
       "bookable_id": "6b0b2e7ecc3cf574005850f0",
       "bookable_start": "2027-08-29",
       "bookable_end": "2027-09-06",
-      "free_places": 5,
+      "free_places": 4,
       "max_places": 7,
-      "bookable_places": 5,
+      "bookable_places": 4,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1983,7 +1983,7 @@
       "date_from": "2027-01-06",
       "date_to": "2027-01-06",
       "locations": [
-        "Heidelberg Hb. RB 68"
+        "Heidelberg Hbf. Linie 735"
       ],
       "description": "Heiligkreuzsteinach, Lichtenklingerhof, Siedelsbrunn Gasthaus Morgenstern (Schlusseinkehr)\n13 Km; 400 Hm; Gehzeit ca. 3,5 Std.\nAbfahrt Heidelberg Hauptbahnhof Bus Linie 735 09:44 Uhr; Bismarckplatz 09:50Uhr\n-Anmeldung nicht erforderlich-",
       "bookable_id": "6b0d27e76d092f618f2d184e",
@@ -2310,7 +2310,7 @@
       "locations": [
         "N.N"
       ],
-      "description": "N.D.\n\n-Anmeldung nicht erforderlich-",
+      "description": "-Anmeldung nicht erforderlich-",
       "bookable_id": "6b0da6059c30a834b0913114",
       "bookable_start": "2027-02-27",
       "bookable_end": "2027-02-27",
@@ -2415,9 +2415,9 @@
       "bookable_id": "6b17f55d2af6b7c1aac15679",
       "bookable_start": "2027-07-18",
       "bookable_end": "2027-07-22",
-      "free_places": 8,
+      "free_places": 6,
       "max_places": 10,
-      "bookable_places": 8,
+      "bookable_places": 6,
       "waitlist_active": true,
       "bookable_canceled": false
     }
