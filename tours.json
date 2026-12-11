@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-10T21:32:17.520498+00:00",
+  "timestamp": "2026-12-11T22:34:46.066254+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
-  "tour_count": 96,
+  "tour_count": 100,
   "tours": [
     {
       "id": "69a854c02d4becde2f9ba537",
@@ -945,13 +945,13 @@
         "Heidelberg Hbf. S 1"
       ],
       "description": "Haltestelle Neckargemünd-Altstadt, Bockfelsenhütte, Rainbach, Neckarsteinach,\n Abschlusseinkehr im Gasthaus \"Zum Schwanen\" in Neckarsteinach  um13:00 Uhr\n7 Km; 94 Hm; Gehzeit ca. 2,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 09:55 Uhr S 1 Richtung Osterburken\nWanderführer: Bodo\n -Anmeldung für Schlusseinkehr unbedingt erforderlich- bis 04.12.2026!",
-      "bookable_id": "6a918f403c8ac3a04abf8262",
-      "bookable_start": "2026-12-11",
-      "bookable_end": "2026-12-11",
+      "bookable_id": null,
+      "bookable_start": "",
+      "bookable_end": "",
       "free_places": null,
       "max_places": null,
       "bookable_places": null,
-      "waitlist_active": true,
+      "waitlist_active": null,
       "bookable_canceled": false
     },
     {
@@ -1328,9 +1328,9 @@
       "bookable_id": "6acbed8a9ab509bba47b3013",
       "bookable_start": "2027-03-05",
       "bookable_end": "2027-03-08",
-      "free_places": 5,
+      "free_places": 6,
       "max_places": 6,
-      "bookable_places": 5,
+      "bookable_places": 6,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1589,7 +1589,7 @@
       "free_places": 0,
       "max_places": 0,
       "bookable_places": 0,
-      "waitlist_active": false,
+      "waitlist_active": true,
       "bookable_canceled": false
     },
     {
@@ -1719,7 +1719,7 @@
     },
     {
       "id": "6ae8360fbf83c06675abc9a1",
-      "number": "20270219_B_001",
+      "number": "20270219_B_002",
       "title": "Schneeschuhdurchquerung Spitzingsee",
       "type": "TOUR",
       "canceled": false,
@@ -1846,7 +1846,7 @@
     },
     {
       "id": "6afc57092b2f912ac1cfb168",
-      "number": "202700506_B_001",
+      "number": "202700506_B_003",
       "title": "Trekking auf dem Skye Trail – Schottland (Zeitraum 06.-30.05.2027)",
       "type": "TOUR",
       "canceled": false,
@@ -1922,7 +1922,7 @@
     },
     {
       "id": "6b0b2a94fe00510b31ab53c2",
-      "number": "20270821_B_001",
+      "number": "20270821_B_005",
       "title": "Hüttentour in den Pyrenäen (21.08.-28.08.2027)",
       "type": "TOUR",
       "canceled": false,
@@ -1947,7 +1947,7 @@
     },
     {
       "id": "6b0b2e7dcc3cf574005850ee",
-      "number": "20270829_B_001",
+      "number": "20270829_B_006",
       "title": "Hüttentour in den Pyrenäen (29.08.-06.09.2027)",
       "type": "TOUR",
       "canceled": false,
@@ -2418,6 +2418,110 @@
       "free_places": 6,
       "max_places": 10,
       "bookable_places": 6,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1bdf652e5a345023583ce7",
+      "number": "270124_B_007",
+      "title": "ECO: 24.01.2027 Sportwanderung im Odenwald",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Bergsteigen",
+        "Sportwandern"
+      ],
+      "date_from": "2027-01-24",
+      "date_to": "2027-01-24",
+      "locations": [
+        "Odenwald"
+      ],
+      "description": "ECO: 24.01.2027 Sportwanderung im Odenwald\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nAnforderung: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 9\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug oder Vereinsbus. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 15.01.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+      "bookable_id": "6b1bdf652e5a345023583ce9",
+      "bookable_start": "2027-01-24",
+      "bookable_end": "2027-01-24",
+      "free_places": 8,
+      "max_places": 9,
+      "bookable_places": 8,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1be45db6244196c4ce980e",
+      "number": "270214_B_008",
+      "title": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Bergsteigen",
+        "Sportwandern"
+      ],
+      "date_from": "2027-02-14",
+      "date_to": "2027-02-14",
+      "locations": [
+        "Nordpfalz"
+      ],
+      "description": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\n\nAnforderung: \nFitness für eine etwa 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 4\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 05.02.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+      "bookable_id": "6b1be45db6244196c4ce9810",
+      "bookable_start": "2027-02-14",
+      "bookable_end": "2027-02-14",
+      "free_places": 3,
+      "max_places": 4,
+      "bookable_places": 3,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1bf170e4a461e2bb885a9e",
+      "number": "270214_B_009",
+      "title": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz für Frühaussteiger",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Bergsteigen",
+        "Sportwandern"
+      ],
+      "date_from": "2027-02-14",
+      "date_to": "2027-02-14",
+      "locations": [
+        "Nordpfalz"
+      ],
+      "description": "ECO: 14.02.2027-2 Sportwanderung in der Nordpfalz für Frühaussteiger\n\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nDiese Tour eignet sich als Einstiegstour. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden. Es ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\n\nAnforderung: \nFitness für eine mindestens 20 – 23km lange Wanderung mit ca. 600 - 900 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\nAnmeldeschluss: Fr, 5.02.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+      "bookable_id": "6b1bf170e4a461e2bb885aa0",
+      "bookable_start": "2027-02-14",
+      "bookable_end": "2027-02-14",
+      "free_places": 5,
+      "max_places": 5,
+      "bookable_places": 5,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1bf2b304834a65d91bc679",
+      "number": "270314_B_010",
+      "title": "ECO: 14.03.2027 Sportwanderung in der Pfalz",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Bergsteigen",
+        "Sportwandern"
+      ],
+      "date_from": "2027-03-14",
+      "date_to": "2027-03-14",
+      "locations": [
+        "Pfalz"
+      ],
+      "description": "ECO: 14.03.2027 Sportwanderung in der Pfalz\n\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\nAnforderung: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm im Aufstiegmit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 9\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 05.03.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+      "bookable_id": "6b1bf2b304834a65d91bc67b",
+      "bookable_start": "2027-03-14",
+      "bookable_end": "2027-03-14",
+      "free_places": 7,
+      "max_places": 9,
+      "bookable_places": 7,
       "waitlist_active": true,
       "bookable_canceled": false
     }

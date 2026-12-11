@@ -1,28 +1,148 @@
 {
-  "timestamp": "2026-12-10T21:32:17.532583+00:00",
-  "previous_timestamp": "2026-12-09T19:33:48.043570+00:00",
+  "timestamp": "2026-12-11T22:34:46.072573+00:00",
+  "previous_timestamp": "2026-12-10T21:32:17.520498+00:00",
   "summary": {
-    "added": 0,
+    "added": 4,
     "removed": 0,
-    "modified": 10
+    "modified": 7
   },
   "changes": {
-    "added": [],
+    "added": [
+      {
+        "id": "6b1bdf652e5a345023583ce7",
+        "number": "270124_B_007",
+        "title": "ECO: 24.01.2027 Sportwanderung im Odenwald",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Bergsteigen",
+          "Sportwandern"
+        ],
+        "date_from": "2027-01-24",
+        "date_to": "2027-01-24",
+        "locations": [
+          "Odenwald"
+        ],
+        "description": "ECO: 24.01.2027 Sportwanderung im Odenwald\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nAnforderung: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 9\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug oder Vereinsbus. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 15.01.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+        "bookable_id": "6b1bdf652e5a345023583ce9",
+        "bookable_start": "2027-01-24",
+        "bookable_end": "2027-01-24",
+        "free_places": 8,
+        "max_places": 9,
+        "bookable_places": 8,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1be45db6244196c4ce980e",
+        "number": "270214_B_008",
+        "title": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Bergsteigen",
+          "Sportwandern"
+        ],
+        "date_from": "2027-02-14",
+        "date_to": "2027-02-14",
+        "locations": [
+          "Nordpfalz"
+        ],
+        "description": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\n\nAnforderung: \nFitness für eine etwa 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 4\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 05.02.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+        "bookable_id": "6b1be45db6244196c4ce9810",
+        "bookable_start": "2027-02-14",
+        "bookable_end": "2027-02-14",
+        "free_places": 3,
+        "max_places": 4,
+        "bookable_places": 3,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1bf170e4a461e2bb885a9e",
+        "number": "270214_B_009",
+        "title": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz für Frühaussteiger",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Bergsteigen",
+          "Sportwandern"
+        ],
+        "date_from": "2027-02-14",
+        "date_to": "2027-02-14",
+        "locations": [
+          "Nordpfalz"
+        ],
+        "description": "ECO: 14.02.2027-2 Sportwanderung in der Nordpfalz für Frühaussteiger\n\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nDiese Tour eignet sich als Einstiegstour. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden. Es ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\n\nAnforderung: \nFitness für eine mindestens 20 – 23km lange Wanderung mit ca. 600 - 900 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\nAnmeldeschluss: Fr, 5.02.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+        "bookable_id": "6b1bf170e4a461e2bb885aa0",
+        "bookable_start": "2027-02-14",
+        "bookable_end": "2027-02-14",
+        "free_places": 5,
+        "max_places": 5,
+        "bookable_places": 5,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1bf2b304834a65d91bc679",
+        "number": "270314_B_010",
+        "title": "ECO: 14.03.2027 Sportwanderung in der Pfalz",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Bergsteigen",
+          "Sportwandern"
+        ],
+        "date_from": "2027-03-14",
+        "date_to": "2027-03-14",
+        "locations": [
+          "Pfalz"
+        ],
+        "description": "ECO: 14.03.2027 Sportwanderung in der Pfalz\n\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\nAnforderung: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm im Aufstiegmit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 9\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 05.03.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+        "bookable_id": "6b1bf2b304834a65d91bc67b",
+        "bookable_start": "2027-03-14",
+        "bookable_end": "2027-03-14",
+        "free_places": 7,
+        "max_places": 9,
+        "bookable_places": 7,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      }
+    ],
     "removed": [],
     "modified": [
       {
-        "id": "6a918f913c8ac3a04abf87d8",
+        "id": "6a918f403c8ac3a04abf8260",
         "changed_fields": [
-          "description"
+          "bookable_end",
+          "bookable_id",
+          "bookable_start",
+          "waitlist_active"
         ],
         "changes": {
-          "description": {
-            "from": "Grasellenbach, Gassbachtal, Windräder, Walpurskapelle, Unterostern, Reichelsheim, Gumpen (Schlusseinkehr)\n15 Km; 200 Hm; Gehzeit ca. 4  Std.\nAbfahrt Heidelberg Hauptbahnhof 08:20 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
-            "to": "Grasellenbach, Gassbachtal, Windräder, Walpurskapelle, Unterostern, Reichelsheim, Gumpen (Schlusseinkehr)\n15 Km; 200 Hm; Gehzeit ca. 4  Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-"
+          "bookable_end": {
+            "from": "2026-12-11",
+            "to": ""
+          },
+          "bookable_id": {
+            "from": "6a918f403c8ac3a04abf8262",
+            "to": null
+          },
+          "bookable_start": {
+            "from": "2026-12-11",
+            "to": ""
+          },
+          "waitlist_active": {
+            "from": true,
+            "to": null
           }
         },
         "current": {
-          "id": "6a918f913c8ac3a04abf87d8",
+          "id": "6a918f403c8ac3a04abf8260",
           "number": null,
           "title": "Freitagswanderung",
           "type": "TOUR",
@@ -31,23 +151,23 @@
           "categories": [
             "Wandern"
           ],
-          "date_from": "2026-12-18",
-          "date_to": "2026-12-18",
+          "date_from": "2026-12-11",
+          "date_to": "2026-12-11",
           "locations": [
-            "Heidelberg Hbf RB 68"
+            "Heidelberg Hbf. S 1"
           ],
-          "description": "Grasellenbach, Gassbachtal, Windräder, Walpurskapelle, Unterostern, Reichelsheim, Gumpen (Schlusseinkehr)\n15 Km; 200 Hm; Gehzeit ca. 4  Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
-          "bookable_id": "6a918f913c8ac3a04abf87da",
-          "bookable_start": "2026-12-18",
-          "bookable_end": "2026-12-18",
+          "description": "Haltestelle Neckargemünd-Altstadt, Bockfelsenhütte, Rainbach, Neckarsteinach,\n Abschlusseinkehr im Gasthaus \"Zum Schwanen\" in Neckarsteinach  um13:00 Uhr\n7 Km; 94 Hm; Gehzeit ca. 2,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 09:55 Uhr S 1 Richtung Osterburken\nWanderführer: Bodo\n -Anmeldung für Schlusseinkehr unbedingt erforderlich- bis 04.12.2026!",
+          "bookable_id": null,
+          "bookable_start": "",
+          "bookable_end": "",
           "free_places": null,
           "max_places": null,
           "bookable_places": null,
-          "waitlist_active": true,
+          "waitlist_active": null,
           "bookable_canceled": false
         },
         "previous": {
-          "id": "6a918f913c8ac3a04abf87d8",
+          "id": "6a918f403c8ac3a04abf8260",
           "number": null,
           "title": "Freitagswanderung",
           "type": "TOUR",
@@ -56,77 +176,15 @@
           "categories": [
             "Wandern"
           ],
-          "date_from": "2026-12-18",
-          "date_to": "2026-12-18",
+          "date_from": "2026-12-11",
+          "date_to": "2026-12-11",
           "locations": [
-            "Heidelberg Hbf RB 68"
+            "Heidelberg Hbf. S 1"
           ],
-          "description": "Grasellenbach, Gassbachtal, Windräder, Walpurskapelle, Unterostern, Reichelsheim, Gumpen (Schlusseinkehr)\n15 Km; 200 Hm; Gehzeit ca. 4  Std.\nAbfahrt Heidelberg Hauptbahnhof 08:20 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
-          "bookable_id": "6a918f913c8ac3a04abf87da",
-          "bookable_start": "2026-12-18",
-          "bookable_end": "2026-12-18",
-          "free_places": null,
-          "max_places": null,
-          "bookable_places": null,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6a91919b3c8ac3a04abf9ffa",
-        "changed_fields": [
-          "description"
-        ],
-        "changes": {
-          "description": {
-            "from": "Bensheim Auerbach, Schloss Auerbach, Waldgasthaus \"Am Borstein\" (Einkehr), Fürstenlager, Bahnhof Auerbach.\n16 Km; 590 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:26 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
-            "to": "Bensheim Auerbach, Schloss Auerbach, Waldgasthaus \"Am Borstein\" (Einkehr), Fürstenlager, Bahnhof Auerbach.\n16 Km; 590 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-"
-          }
-        },
-        "current": {
-          "id": "6a91919b3c8ac3a04abf9ffa",
-          "number": null,
-          "title": "Mittwochswanderung",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Wandern"
-          ],
-          "date_from": "2026-12-16",
-          "date_to": "2026-12-16",
-          "locations": [
-            "Heidelberg Hbf. RB 68"
-          ],
-          "description": "Bensheim Auerbach, Schloss Auerbach, Waldgasthaus \"Am Borstein\" (Einkehr), Fürstenlager, Bahnhof Auerbach.\n16 Km; 590 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
-          "bookable_id": "6a91919b3c8ac3a04abf9ffc",
-          "bookable_start": "2026-12-16",
-          "bookable_end": "2026-12-16",
-          "free_places": null,
-          "max_places": null,
-          "bookable_places": null,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6a91919b3c8ac3a04abf9ffa",
-          "number": null,
-          "title": "Mittwochswanderung",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Wandern"
-          ],
-          "date_from": "2026-12-16",
-          "date_to": "2026-12-16",
-          "locations": [
-            "Heidelberg Hbf. RB 68"
-          ],
-          "description": "Bensheim Auerbach, Schloss Auerbach, Waldgasthaus \"Am Borstein\" (Einkehr), Fürstenlager, Bahnhof Auerbach.\n16 Km; 590 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:26 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
-          "bookable_id": "6a91919b3c8ac3a04abf9ffc",
-          "bookable_start": "2026-12-16",
-          "bookable_end": "2026-12-16",
+          "description": "Haltestelle Neckargemünd-Altstadt, Bockfelsenhütte, Rainbach, Neckarsteinach,\n Abschlusseinkehr im Gasthaus \"Zum Schwanen\" in Neckarsteinach  um13:00 Uhr\n7 Km; 94 Hm; Gehzeit ca. 2,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 09:55 Uhr S 1 Richtung Osterburken\nWanderführer: Bodo\n -Anmeldung für Schlusseinkehr unbedingt erforderlich- bis 04.12.2026!",
+          "bookable_id": "6a918f403c8ac3a04abf8262",
+          "bookable_start": "2026-12-11",
+          "bookable_end": "2026-12-11",
           "free_places": null,
           "max_places": null,
           "bookable_places": null,
@@ -142,41 +200,15 @@
         ],
         "changes": {
           "bookable_places": {
-            "from": 6,
-            "to": 5
+            "from": 5,
+            "to": 6
           },
           "free_places": {
-            "from": 6,
-            "to": 5
+            "from": 5,
+            "to": 6
           }
         },
         "current": {
-          "id": "6acbed8a9ab509bba47b3011",
-          "number": "2027AUS_004",
-          "title": "LVS-Ausbildung - Einführung in die Handhabung des LVS-Gerätes, der Lawinensonde und -schaufel",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Skibergsteigen"
-          ],
-          "date_from": "2027-03-05",
-          "date_to": "2027-03-08",
-          "locations": [
-            "Sattelbergalm, 6156 Neder, Gries am Brenner, Österreich"
-          ],
-          "description": "Auch im heutigen High-Tech-Zeitalter kommt bei etwa 50 % von Lawinenverschütteten jegliche Hilfe zu spät: \nDas Lawinenopfer kann nicht rechtzeitig, das heißt binnen der ersten 15 Minuten der Verschüttung, lokalisiert und geborgen werden. Die Ursachen hierfür liegen zu oft in einer mangelnden Kenntnis der Suchtechniken und einer unzureichenden Vertrautheit mit dem LVS-Gerät. \nLernt mit aktuellen Lawinenverschüttetensuchgeräten umzugehen, übt erfolgreiche Suchstrategien ein und erlebt einen ‘Ernstfall‘ unter realistischen Bedingungen. \nFür Teilnehmer an Touren, die bisher an keinem Lawinen- oder Skitourenkurs teilgenommen haben, sehen wir das LVS-Training als verbindliche Voraussetzung an. \nVermittlung von Grundkenntnissen und -fähigkeiten in Suche und Bergung von Lawinenverschütteten mit LVS-Gerät, Lawinensonde und -schaufel. \nKursinhalte:\nInhalte: Funktionsweise des LVS-Gerätes, LVS-Geräte-Check (Empfangs- und Sendekontrolle)\nHandhabung der Lawinensonde, Signalsuche, Grobsuche, Feinsuche, Punktortung\nFreischaufeln des Verschütteten \nAusrüstungs- und Materialkunde\nGrundwissen in Schnee- und Lawinenkunde. \nAnforderungen: Mitglied im DAV, Teilnahme an der Theorie- und Seminarreihe Lawinenkunde, allgemeine Sportlichkeit. Ausrüstung \nAusrüstung: LVS-Gerät incl. Batterien (min. digitales 3-Antennen-Gerät), Lawinenschaufel und -sonde, Ski-/Teleskopstöcke, weiteres bei der Vorbesprechung. Skitourenski/Splitboard mit passenden Fellen und Harscheisen. Schneeschuhgänger sind ebenfalls willkommen. Tourenmaterial (Ski, Felle, Schuhe, Harscheisen oder Schneeschuhe) kann geliehen werden. \nMindestalter: ab 18 Jahre \nZiele: Finden und Ausgraben von Verschütteten durch sicheren Umgang mit dem LVS-Gerät, Einsatz von Sonde und Schaufel, Beurteilung von Gefahren im Vorfeld einer Skitour\nDauer: 4 Tage \nOrt: Obernberg (Wipptal) am Brenner \nVorbesprechung: wird noch mitgeteilt\nGebühr (ermässigt): EUR 160,- (EUR 120,-) \nTeilnehmerzahl: 4-6 \n \nUnterkunft und Verpflegung:\nWir wohnen in der Sattelbergalm in Gries am Brenner, Österreich\nDie Kosten für die Halbpension sind nicht in der Kursgebühr enthalten und müssen vor Ort selbst bezahlt werden (EUR  85,-/Nacht ) \n\nAnreise:\nDamit alle ihre Reise optimal planen können, hier die wichtigsten Eckdaten zu den gemeinsamen Fahrtzeiten sowie den flexiblen Alternativen:\nSektionsbus Hinfahrt: Wir starten am Freitagmorgen gegen 06:00 Uhr.\nSektionsbus Rückfahrt: Die Rückkehr ist für Montagabend gegen 20:00 Uhr geplant.\nFlexible Optionen für deine Planung:\nFalls du nicht die gesamte Zeit dabei sein kannst oder eine andere Verbindung bevorzugst, ist das kein Problem! Folgende Möglichkeiten stehen dir offen:\nSpätere Hinfahrt: Du kannst auch erst am Freitagnachmittag oder -abend individuell anreisen.\nFrühzeitige Abreise: Wenn du früher zurück musst, kannst du die Heimreise am Sonntagnachmittag gegen 16 Uhr antreten – hier bietet sich beispielsweise für eine Verbindung mit der Bahn an.\n\nFür ALLE Fragen steht dir die Kursleitung gerne zur Verfügung\n\nBitte nehmt vor der Anmeldung Kontakt mit dem Kursleiter auf\nmichael.pfisterer@alpenverein-heidelberg.de",
-          "bookable_id": "6acbed8a9ab509bba47b3013",
-          "bookable_start": "2027-03-05",
-          "bookable_end": "2027-03-08",
-          "free_places": 5,
-          "max_places": 6,
-          "bookable_places": 5,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
           "id": "6acbed8a9ab509bba47b3011",
           "number": "2027AUS_004",
           "title": "LVS-Ausbildung - Einführung in die Handhabung des LVS-Gerätes, der Lawinensonde und -schaufel",
@@ -201,28 +233,11 @@
           "bookable_places": 6,
           "waitlist_active": true,
           "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6acc66ed67344b53bb164e12",
-        "changed_fields": [
-          "bookable_places",
-          "free_places"
-        ],
-        "changes": {
-          "bookable_places": {
-            "from": 2,
-            "to": 1
-          },
-          "free_places": {
-            "from": 2,
-            "to": 1
-          }
         },
-        "current": {
-          "id": "6acc66ed67344b53bb164e12",
-          "number": "2027AUS_005",
-          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
+        "previous": {
+          "id": "6acbed8a9ab509bba47b3011",
+          "number": "2027AUS_004",
+          "title": "LVS-Ausbildung - Einführung in die Handhabung des LVS-Gerätes, der Lawinensonde und -schaufel",
           "type": "COURSE",
           "canceled": false,
           "cancel_reason": null,
@@ -230,44 +245,144 @@
             "Ausbildungskurse",
             "Skibergsteigen"
           ],
-          "date_from": "2027-01-07",
-          "date_to": "2027-01-13",
+          "date_from": "2027-03-05",
+          "date_to": "2027-03-08",
           "locations": [
-            "Deutscher Alpenverein Sektion Heidelberg"
+            "Sattelbergalm, 6156 Neder, Gries am Brenner, Österreich"
           ],
-          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
-          "bookable_id": "6acc66ed67344b53bb164e14",
-          "bookable_start": "2027-01-07",
-          "bookable_end": "2027-01-13",
-          "free_places": 1,
-          "max_places": 12,
-          "bookable_places": 1,
+          "description": "Auch im heutigen High-Tech-Zeitalter kommt bei etwa 50 % von Lawinenverschütteten jegliche Hilfe zu spät: \nDas Lawinenopfer kann nicht rechtzeitig, das heißt binnen der ersten 15 Minuten der Verschüttung, lokalisiert und geborgen werden. Die Ursachen hierfür liegen zu oft in einer mangelnden Kenntnis der Suchtechniken und einer unzureichenden Vertrautheit mit dem LVS-Gerät. \nLernt mit aktuellen Lawinenverschüttetensuchgeräten umzugehen, übt erfolgreiche Suchstrategien ein und erlebt einen ‘Ernstfall‘ unter realistischen Bedingungen. \nFür Teilnehmer an Touren, die bisher an keinem Lawinen- oder Skitourenkurs teilgenommen haben, sehen wir das LVS-Training als verbindliche Voraussetzung an. \nVermittlung von Grundkenntnissen und -fähigkeiten in Suche und Bergung von Lawinenverschütteten mit LVS-Gerät, Lawinensonde und -schaufel. \nKursinhalte:\nInhalte: Funktionsweise des LVS-Gerätes, LVS-Geräte-Check (Empfangs- und Sendekontrolle)\nHandhabung der Lawinensonde, Signalsuche, Grobsuche, Feinsuche, Punktortung\nFreischaufeln des Verschütteten \nAusrüstungs- und Materialkunde\nGrundwissen in Schnee- und Lawinenkunde. \nAnforderungen: Mitglied im DAV, Teilnahme an der Theorie- und Seminarreihe Lawinenkunde, allgemeine Sportlichkeit. Ausrüstung \nAusrüstung: LVS-Gerät incl. Batterien (min. digitales 3-Antennen-Gerät), Lawinenschaufel und -sonde, Ski-/Teleskopstöcke, weiteres bei der Vorbesprechung. Skitourenski/Splitboard mit passenden Fellen und Harscheisen. Schneeschuhgänger sind ebenfalls willkommen. Tourenmaterial (Ski, Felle, Schuhe, Harscheisen oder Schneeschuhe) kann geliehen werden. \nMindestalter: ab 18 Jahre \nZiele: Finden und Ausgraben von Verschütteten durch sicheren Umgang mit dem LVS-Gerät, Einsatz von Sonde und Schaufel, Beurteilung von Gefahren im Vorfeld einer Skitour\nDauer: 4 Tage \nOrt: Obernberg (Wipptal) am Brenner \nVorbesprechung: wird noch mitgeteilt\nGebühr (ermässigt): EUR 160,- (EUR 120,-) \nTeilnehmerzahl: 4-6 \n \nUnterkunft und Verpflegung:\nWir wohnen in der Sattelbergalm in Gries am Brenner, Österreich\nDie Kosten für die Halbpension sind nicht in der Kursgebühr enthalten und müssen vor Ort selbst bezahlt werden (EUR  85,-/Nacht ) \n\nAnreise:\nDamit alle ihre Reise optimal planen können, hier die wichtigsten Eckdaten zu den gemeinsamen Fahrtzeiten sowie den flexiblen Alternativen:\nSektionsbus Hinfahrt: Wir starten am Freitagmorgen gegen 06:00 Uhr.\nSektionsbus Rückfahrt: Die Rückkehr ist für Montagabend gegen 20:00 Uhr geplant.\nFlexible Optionen für deine Planung:\nFalls du nicht die gesamte Zeit dabei sein kannst oder eine andere Verbindung bevorzugst, ist das kein Problem! Folgende Möglichkeiten stehen dir offen:\nSpätere Hinfahrt: Du kannst auch erst am Freitagnachmittag oder -abend individuell anreisen.\nFrühzeitige Abreise: Wenn du früher zurück musst, kannst du die Heimreise am Sonntagnachmittag gegen 16 Uhr antreten – hier bietet sich beispielsweise für eine Verbindung mit der Bahn an.\n\nFür ALLE Fragen steht dir die Kursleitung gerne zur Verfügung\n\nBitte nehmt vor der Anmeldung Kontakt mit dem Kursleiter auf\nmichael.pfisterer@alpenverein-heidelberg.de",
+          "bookable_id": "6acbed8a9ab509bba47b3013",
+          "bookable_start": "2027-03-05",
+          "bookable_end": "2027-03-08",
+          "free_places": 5,
+          "max_places": 6,
+          "bookable_places": 5,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6ad67eaa62f629bcfc96888f",
+        "changed_fields": [
+          "waitlist_active"
+        ],
+        "changes": {
+          "waitlist_active": {
+            "from": false,
+            "to": true
+          }
+        },
+        "current": {
+          "id": "6ad67eaa62f629bcfc96888f",
+          "number": "270226SKI_G002",
+          "title": "Südtirol/Vinschgau/Schlinig",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-02-26",
+          "date_to": "2027-03-02",
+          "locations": [
+            "Schlinig"
+          ],
+          "description": "Hinweis zur Anmeldung:\nDiese Tour wird grundsätzlich als Warteliste geführt, auch wenn noch Plätze verfügbar sind!\n\nDie Teilnahme wird vom Tourenleiter individuell bestätigt, wobei die für die Tour erforderliche Erfahrung und Eignung berücksichtigt werden. Bitte nehmt nach der Anmeldung selbstständig Kontakt mit dem Tourenleiter auf.\n\nSüdtirol/Vinschgau/Schlinig :\nTouren: Sesvenna, Watles, Rojen, Langtaufers\nUnterkunft: Gemütliches Hotel Edelweiß in Schlinig (1700m) mit familiärer Bewirtung: 85€ mit HP\nAnforderungen: S2, K1, A1\nTeilnehmerzahl: max. 7",
+          "bookable_id": "6ad67eaa62f629bcfc968891",
+          "bookable_start": "2027-02-26",
+          "bookable_end": "2027-03-02",
+          "free_places": 0,
+          "max_places": 0,
+          "bookable_places": 0,
           "waitlist_active": true,
           "bookable_canceled": false
         },
         "previous": {
-          "id": "6acc66ed67344b53bb164e12",
-          "number": "2027AUS_005",
-          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
-          "type": "COURSE",
+          "id": "6ad67eaa62f629bcfc96888f",
+          "number": "270226SKI_G002",
+          "title": "Südtirol/Vinschgau/Schlinig",
+          "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
-            "Ausbildungskurse",
             "Skibergsteigen"
           ],
-          "date_from": "2027-01-07",
-          "date_to": "2027-01-13",
+          "date_from": "2027-02-26",
+          "date_to": "2027-03-02",
           "locations": [
-            "Deutscher Alpenverein Sektion Heidelberg"
+            "Schlinig"
           ],
-          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
-          "bookable_id": "6acc66ed67344b53bb164e14",
-          "bookable_start": "2027-01-07",
-          "bookable_end": "2027-01-13",
-          "free_places": 2,
-          "max_places": 12,
-          "bookable_places": 2,
+          "description": "Hinweis zur Anmeldung:\nDiese Tour wird grundsätzlich als Warteliste geführt, auch wenn noch Plätze verfügbar sind!\n\nDie Teilnahme wird vom Tourenleiter individuell bestätigt, wobei die für die Tour erforderliche Erfahrung und Eignung berücksichtigt werden. Bitte nehmt nach der Anmeldung selbstständig Kontakt mit dem Tourenleiter auf.\n\nSüdtirol/Vinschgau/Schlinig :\nTouren: Sesvenna, Watles, Rojen, Langtaufers\nUnterkunft: Gemütliches Hotel Edelweiß in Schlinig (1700m) mit familiärer Bewirtung: 85€ mit HP\nAnforderungen: S2, K1, A1\nTeilnehmerzahl: max. 7",
+          "bookable_id": "6ad67eaa62f629bcfc968891",
+          "bookable_start": "2027-02-26",
+          "bookable_end": "2027-03-02",
+          "free_places": 0,
+          "max_places": 0,
+          "bookable_places": 0,
+          "waitlist_active": false,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6ae8360fbf83c06675abc9a1",
+        "changed_fields": [
+          "number"
+        ],
+        "changes": {
+          "number": {
+            "from": "20270219_B_001",
+            "to": "20270219_B_002"
+          }
+        },
+        "current": {
+          "id": "6ae8360fbf83c06675abc9a1",
+          "number": "20270219_B_002",
+          "title": "Schneeschuhdurchquerung Spitzingsee",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Bergsteigen",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-02-19",
+          "date_to": "2027-02-21",
+          "locations": [
+            "Spitzingsee, Schliersee, Deutschland"
+          ],
+          "description": "Gemeinschaftstour: 19.–21.02.2027\nDrei Tage mit Schneeschuhen durch die winterliche Berglandschaft rund um den Spitzingsee. Von Fischhausen-Neuhaus führt uns die Route über die Bodenschneid (1.668 m) und das Rotwandgebiet bis nach Osterhofen bei Bayrischzell.\nGeplanter Tourenverlauf:\n· Freitag: Fischhausen-Neuhaus – Bodenschneidhaus (1.365 m), ca. 575 Hm, 2 Std.\n· Samstag: Bodenschneid (1.668 m) – Obere Firstalm – Spitzingsee – Rotwandhaus (1.737 m), ca. 950 Hm Aufstieg, 6 Std.\n· Sonntag: Hochmiesing (1.883 m) – Soinsee – Osterhofen, ca. 400 Hm Aufstieg, 6 Std.\nOrt: Spitzingsee\nOrganisation:\nAn- und Abreise mit öffentlichen Verkehrsmitteln. Zwei Übernachtungen in Alpenvereinshütten.\nSollte nicht ausreichend Schnee für eine Schneeschuhtour liegen, führen wir die Tour nach Möglichkeit als Winterwanderung mit Grödeln durch. Die genaue Routenwahl und gegebenenfalls notwendige Anpassungen richten sich nach den aktuellen Schnee-, Wetter- und Lawinenverhältnissen.\n\nAls Gemeinschaftstour planen und entscheiden wir gemeinsam. Alle Teilnehmenden übernehmen einen Teil der Tourenplanung und sollten in der Lage sein, eigenständig und verantwortungsbewusst im winterlichen Gebirge unterwegs zu sein\n\nAnforderungen: Voraussetzung sind ein \naktueller LVS-Kurs \nvollständige Lawinennotfallausrüstung (LVS-Gerät, Sonde, Schaufel) sowie sichere Beherrschung der Ausrüstung\nKondition für bis zu 7 Stunden Gehzeit und rund 1.000 Höhenmeter im Aufstieg erforderlich\nDie Tour richtet sich an erfahrene, konditionsstarke Schneeschuhbergsteiger mit alpiner Wintererfahrung\nTeilnehmer: 6 (einschließlich Organisator)\nVortreffen: wird noch bekannt gegeben",
+          "bookable_id": "6ae8360fbf83c06675abc9a4",
+          "bookable_start": "2027-02-19",
+          "bookable_end": "2027-02-21",
+          "free_places": 4,
+          "max_places": 5,
+          "bookable_places": 4,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6ae8360fbf83c06675abc9a1",
+          "number": "20270219_B_001",
+          "title": "Schneeschuhdurchquerung Spitzingsee",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Bergsteigen",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-02-19",
+          "date_to": "2027-02-21",
+          "locations": [
+            "Spitzingsee, Schliersee, Deutschland"
+          ],
+          "description": "Gemeinschaftstour: 19.–21.02.2027\nDrei Tage mit Schneeschuhen durch die winterliche Berglandschaft rund um den Spitzingsee. Von Fischhausen-Neuhaus führt uns die Route über die Bodenschneid (1.668 m) und das Rotwandgebiet bis nach Osterhofen bei Bayrischzell.\nGeplanter Tourenverlauf:\n· Freitag: Fischhausen-Neuhaus – Bodenschneidhaus (1.365 m), ca. 575 Hm, 2 Std.\n· Samstag: Bodenschneid (1.668 m) – Obere Firstalm – Spitzingsee – Rotwandhaus (1.737 m), ca. 950 Hm Aufstieg, 6 Std.\n· Sonntag: Hochmiesing (1.883 m) – Soinsee – Osterhofen, ca. 400 Hm Aufstieg, 6 Std.\nOrt: Spitzingsee\nOrganisation:\nAn- und Abreise mit öffentlichen Verkehrsmitteln. Zwei Übernachtungen in Alpenvereinshütten.\nSollte nicht ausreichend Schnee für eine Schneeschuhtour liegen, führen wir die Tour nach Möglichkeit als Winterwanderung mit Grödeln durch. Die genaue Routenwahl und gegebenenfalls notwendige Anpassungen richten sich nach den aktuellen Schnee-, Wetter- und Lawinenverhältnissen.\n\nAls Gemeinschaftstour planen und entscheiden wir gemeinsam. Alle Teilnehmenden übernehmen einen Teil der Tourenplanung und sollten in der Lage sein, eigenständig und verantwortungsbewusst im winterlichen Gebirge unterwegs zu sein\n\nAnforderungen: Voraussetzung sind ein \naktueller LVS-Kurs \nvollständige Lawinennotfallausrüstung (LVS-Gerät, Sonde, Schaufel) sowie sichere Beherrschung der Ausrüstung\nKondition für bis zu 7 Stunden Gehzeit und rund 1.000 Höhenmeter im Aufstieg erforderlich\nDie Tour richtet sich an erfahrene, konditionsstarke Schneeschuhbergsteiger mit alpiner Wintererfahrung\nTeilnehmer: 6 (einschließlich Organisator)\nVortreffen: wird noch bekannt gegeben",
+          "bookable_id": "6ae8360fbf83c06675abc9a4",
+          "bookable_start": "2027-02-19",
+          "bookable_end": "2027-02-21",
+          "free_places": 4,
+          "max_places": 5,
+          "bookable_places": 4,
           "waitlist_active": true,
           "bookable_canceled": false
         }
@@ -275,22 +390,17 @@
       {
         "id": "6afc57092b2f912ac1cfb168",
         "changed_fields": [
-          "bookable_places",
-          "free_places"
+          "number"
         ],
         "changes": {
-          "bookable_places": {
-            "from": 7,
-            "to": 6
-          },
-          "free_places": {
-            "from": 7,
-            "to": 6
+          "number": {
+            "from": "202700506_B_001",
+            "to": "202700506_B_003"
           }
         },
         "current": {
           "id": "6afc57092b2f912ac1cfb168",
-          "number": "202700506_B_001",
+          "number": "202700506_B_003",
           "title": "Trekking auf dem Skye Trail – Schottland (Zeitraum 06.-30.05.2027)",
           "type": "TOUR",
           "canceled": false,
@@ -332,9 +442,9 @@
           "bookable_id": "6afc57092b2f912ac1cfb16b",
           "bookable_start": "2027-05-06",
           "bookable_end": "2027-05-06",
-          "free_places": 7,
+          "free_places": 6,
           "max_places": 7,
-          "bookable_places": 7,
+          "bookable_places": 6,
           "waitlist_active": true,
           "bookable_canceled": false
         }
@@ -342,22 +452,17 @@
       {
         "id": "6b0b2a94fe00510b31ab53c2",
         "changed_fields": [
-          "bookable_places",
-          "free_places"
+          "number"
         ],
         "changes": {
-          "bookable_places": {
-            "from": 5,
-            "to": 4
-          },
-          "free_places": {
-            "from": 5,
-            "to": 4
+          "number": {
+            "from": "20270821_B_001",
+            "to": "20270821_B_005"
           }
         },
         "current": {
           "id": "6b0b2a94fe00510b31ab53c2",
-          "number": "20270821_B_001",
+          "number": "20270821_B_005",
           "title": "Hüttentour in den Pyrenäen (21.08.-28.08.2027)",
           "type": "TOUR",
           "canceled": false,
@@ -399,9 +504,9 @@
           "bookable_id": "6b0b2a94fe00510b31ab53c4",
           "bookable_start": "2027-08-21",
           "bookable_end": "2027-08-28",
-          "free_places": 5,
+          "free_places": 4,
           "max_places": 7,
-          "bookable_places": 5,
+          "bookable_places": 4,
           "waitlist_active": true,
           "bookable_canceled": false
         }
@@ -409,22 +514,17 @@
       {
         "id": "6b0b2e7dcc3cf574005850ee",
         "changed_fields": [
-          "bookable_places",
-          "free_places"
+          "number"
         ],
         "changes": {
-          "bookable_places": {
-            "from": 5,
-            "to": 4
-          },
-          "free_places": {
-            "from": 5,
-            "to": 4
+          "number": {
+            "from": "20270829_B_001",
+            "to": "20270829_B_006"
           }
         },
         "current": {
           "id": "6b0b2e7dcc3cf574005850ee",
-          "number": "20270829_B_001",
+          "number": "20270829_B_006",
           "title": "Hüttentour in den Pyrenäen (29.08.-06.09.2027)",
           "type": "TOUR",
           "canceled": false,
@@ -466,206 +566,9 @@
           "bookable_id": "6b0b2e7ecc3cf574005850f0",
           "bookable_start": "2027-08-29",
           "bookable_end": "2027-09-06",
-          "free_places": 5,
+          "free_places": 4,
           "max_places": 7,
-          "bookable_places": 5,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6b0d27e76d092f618f2d184c",
-        "changed_fields": [
-          "locations"
-        ],
-        "changes": {
-          "locations": {
-            "from": [
-              "Heidelberg Hb. RB 68"
-            ],
-            "to": [
-              "Heidelberg Hbf. Linie 735"
-            ]
-          }
-        },
-        "current": {
-          "id": "6b0d27e76d092f618f2d184c",
-          "number": null,
-          "title": "Mittwochswanderung, \"Heilige Drei Könige\"",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Wandern"
-          ],
-          "date_from": "2027-01-06",
-          "date_to": "2027-01-06",
-          "locations": [
-            "Heidelberg Hbf. Linie 735"
-          ],
-          "description": "Heiligkreuzsteinach, Lichtenklingerhof, Siedelsbrunn Gasthaus Morgenstern (Schlusseinkehr)\n13 Km; 400 Hm; Gehzeit ca. 3,5 Std.\nAbfahrt Heidelberg Hauptbahnhof Bus Linie 735 09:44 Uhr; Bismarckplatz 09:50Uhr\n-Anmeldung nicht erforderlich-",
-          "bookable_id": "6b0d27e76d092f618f2d184e",
-          "bookable_start": "2027-01-06",
-          "bookable_end": "2027-01-06",
-          "free_places": null,
-          "max_places": null,
-          "bookable_places": null,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6b0d27e76d092f618f2d184c",
-          "number": null,
-          "title": "Mittwochswanderung, \"Heilige Drei Könige\"",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Wandern"
-          ],
-          "date_from": "2027-01-06",
-          "date_to": "2027-01-06",
-          "locations": [
-            "Heidelberg Hb. RB 68"
-          ],
-          "description": "Heiligkreuzsteinach, Lichtenklingerhof, Siedelsbrunn Gasthaus Morgenstern (Schlusseinkehr)\n13 Km; 400 Hm; Gehzeit ca. 3,5 Std.\nAbfahrt Heidelberg Hauptbahnhof Bus Linie 735 09:44 Uhr; Bismarckplatz 09:50Uhr\n-Anmeldung nicht erforderlich-",
-          "bookable_id": "6b0d27e76d092f618f2d184e",
-          "bookable_start": "2027-01-06",
-          "bookable_end": "2027-01-06",
-          "free_places": null,
-          "max_places": null,
-          "bookable_places": null,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6b0da6059c30a834b0913111",
-        "changed_fields": [
-          "description"
-        ],
-        "changes": {
-          "description": {
-            "from": "N.D.\n\n-Anmeldung nicht erforderlich-",
-            "to": "-Anmeldung nicht erforderlich-"
-          }
-        },
-        "current": {
-          "id": "6b0da6059c30a834b0913111",
-          "number": null,
-          "title": "Samstagswanderung",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Wandern"
-          ],
-          "date_from": "2027-02-27",
-          "date_to": "2027-02-27",
-          "locations": [
-            "N.N"
-          ],
-          "description": "-Anmeldung nicht erforderlich-",
-          "bookable_id": "6b0da6059c30a834b0913114",
-          "bookable_start": "2027-02-27",
-          "bookable_end": "2027-02-27",
-          "free_places": null,
-          "max_places": null,
-          "bookable_places": null,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6b0da6059c30a834b0913111",
-          "number": null,
-          "title": "Samstagswanderung",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Wandern"
-          ],
-          "date_from": "2027-02-27",
-          "date_to": "2027-02-27",
-          "locations": [
-            "N.N"
-          ],
-          "description": "N.D.\n\n-Anmeldung nicht erforderlich-",
-          "bookable_id": "6b0da6059c30a834b0913114",
-          "bookable_start": "2027-02-27",
-          "bookable_end": "2027-02-27",
-          "free_places": null,
-          "max_places": null,
-          "bookable_places": null,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6b17f55d2af6b7c1aac15675",
-        "changed_fields": [
-          "bookable_places",
-          "free_places"
-        ],
-        "changes": {
-          "bookable_places": {
-            "from": 8,
-            "to": 6
-          },
-          "free_places": {
-            "from": 8,
-            "to": 6
-          }
-        },
-        "current": {
-          "id": "6b17f55d2af6b7c1aac15675",
-          "number": "2027AUS_016",
-          "title": "Grundkurs Hochtouren (Tierberglihütte)",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Bergsteigen"
-          ],
-          "date_from": "2027-07-18",
-          "date_to": "2027-07-22",
-          "locations": [
-            "Tierberglihütte SAC"
-          ],
-          "description": "Ausbildungsziel: Vermittlung von Kenntnissen und Fähigkeiten, die eine selbständige Planung und Durchführung von leichten Hochtouren im vergletscherten Gelände ermöglichen. Hierfür bietet das Gebiet rund um die Tierberglihütte (2.795m) am Sustenpass ideale Möglichkeiten. Wenn es Wetter und Verhältnisse zulassen, werden wir das Gelernte auf Ausbildungstouren anwenden. Sustenhorn, Gwächtenhorn,  Vorderer Tierberg, ... \n\nOrt: Tierberglihütte (Susten/Schweiz)\n\nInhalte: Seil-, Knoten- und Sicherungstechnik, Gehen in Seilschaft und am Fixseil / Geländerseil, Abbremsen von Stürzen im Firn, Steigeisen- und Pickeltechniken, Legen von Fixpunkten in Eis und Firn, Spaltenbergung, Orientierung mit Karte und Kompass, Tourenplanung, Ausrüstungs- und Materialkunde, Wetterkunde, alpine Gefahren und Erste Hilfe.\n  \nAnforderungen: \nGrundkurs Bergsteigen oder entsprechende selbst erworbene Kenntnisse und Fähigkeiten, Seil- und Sicherungstechnik, \nBegehen von Wanderwegen (T3-T4). \ngute Kondition, uns erwarten Aufstiege mit Gepäck bis 1.000 Hm, Gesamttourendauer bis 8 h.\nMitgliedschaft im Alpenverein.\nab 18 Jahre\n\nAusbildungsstandort: Tierberglihütte (2.795), 4 Nächte\n\nAusrüstung: Bergsteigerschutzhelm, bed. steigeisenfeste Bergschuhe, Hüftgurt, AlpinTuber (Reverso, ATC Guide, etc.), 3x HMS-Karabiner, Prusikschlingen, Bandschlingen, Pickel, Steigeisen,  2 Expresschlingen, optional Klemmgeräte (Friends, Camalots, etc.), Klemmkeilentferner, weiteres bei der Vorbesprechung.\n\nVorbesprechung: Mittwoch, 02.06.2027 um 18:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). Die Teilnahme an der Vorbesprechung ist verpflichtend.\nWir werden schauen, ob Schuhe und Steigeisen zusammen passen, den richtigen Pickel raussuchen und eine Demo der Spaltenbergung zeigen, damit ihr seht, wie das Material auf der Materialliste zum Einsatz kommt.\n\nAusbildungsleitung: Jürgen Stroh, Georg Bauer\nLiteratur: DAV Alpenvereinskarte  1 : 25 000\nAlpin-Lehrplan Band 2a: Klettern; Sicherung, Ausrüstung\nAlpin-Lehrplan Band 3: Hochtouren, Eisklettern\nAlpin-Lehrplan Band 5: Sicherheit am Berg, Ausrüstung und Sicherung \nAlpin-Lehrplan Band 6: Wetter und Orientierung\n\nAnreise: gemeinsame Anreise mit dem DAV Bus  \nmax. Teilnehmerzahl: 8 (2 Teams à 4+1)\nKursgebühr (ermäßigt) (Fremdsektion): 200.00 EUR (150.00 EUR)(250.00)\nDie Kosten für die Unterkunft mit HP sind in der Kursgebühr nicht enthalten und müssen vor Ort selbst gezahlt werden\nAnmeldeschluss: 31.05.2027",
-          "bookable_id": "6b17f55d2af6b7c1aac15679",
-          "bookable_start": "2027-07-18",
-          "bookable_end": "2027-07-22",
-          "free_places": 6,
-          "max_places": 10,
-          "bookable_places": 6,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6b17f55d2af6b7c1aac15675",
-          "number": "2027AUS_016",
-          "title": "Grundkurs Hochtouren (Tierberglihütte)",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Bergsteigen"
-          ],
-          "date_from": "2027-07-18",
-          "date_to": "2027-07-22",
-          "locations": [
-            "Tierberglihütte SAC"
-          ],
-          "description": "Ausbildungsziel: Vermittlung von Kenntnissen und Fähigkeiten, die eine selbständige Planung und Durchführung von leichten Hochtouren im vergletscherten Gelände ermöglichen. Hierfür bietet das Gebiet rund um die Tierberglihütte (2.795m) am Sustenpass ideale Möglichkeiten. Wenn es Wetter und Verhältnisse zulassen, werden wir das Gelernte auf Ausbildungstouren anwenden. Sustenhorn, Gwächtenhorn,  Vorderer Tierberg, ... \n\nOrt: Tierberglihütte (Susten/Schweiz)\n\nInhalte: Seil-, Knoten- und Sicherungstechnik, Gehen in Seilschaft und am Fixseil / Geländerseil, Abbremsen von Stürzen im Firn, Steigeisen- und Pickeltechniken, Legen von Fixpunkten in Eis und Firn, Spaltenbergung, Orientierung mit Karte und Kompass, Tourenplanung, Ausrüstungs- und Materialkunde, Wetterkunde, alpine Gefahren und Erste Hilfe.\n  \nAnforderungen: \nGrundkurs Bergsteigen oder entsprechende selbst erworbene Kenntnisse und Fähigkeiten, Seil- und Sicherungstechnik, \nBegehen von Wanderwegen (T3-T4). \ngute Kondition, uns erwarten Aufstiege mit Gepäck bis 1.000 Hm, Gesamttourendauer bis 8 h.\nMitgliedschaft im Alpenverein.\nab 18 Jahre\n\nAusbildungsstandort: Tierberglihütte (2.795), 4 Nächte\n\nAusrüstung: Bergsteigerschutzhelm, bed. steigeisenfeste Bergschuhe, Hüftgurt, AlpinTuber (Reverso, ATC Guide, etc.), 3x HMS-Karabiner, Prusikschlingen, Bandschlingen, Pickel, Steigeisen,  2 Expresschlingen, optional Klemmgeräte (Friends, Camalots, etc.), Klemmkeilentferner, weiteres bei der Vorbesprechung.\n\nVorbesprechung: Mittwoch, 02.06.2027 um 18:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). Die Teilnahme an der Vorbesprechung ist verpflichtend.\nWir werden schauen, ob Schuhe und Steigeisen zusammen passen, den richtigen Pickel raussuchen und eine Demo der Spaltenbergung zeigen, damit ihr seht, wie das Material auf der Materialliste zum Einsatz kommt.\n\nAusbildungsleitung: Jürgen Stroh, Georg Bauer\nLiteratur: DAV Alpenvereinskarte  1 : 25 000\nAlpin-Lehrplan Band 2a: Klettern; Sicherung, Ausrüstung\nAlpin-Lehrplan Band 3: Hochtouren, Eisklettern\nAlpin-Lehrplan Band 5: Sicherheit am Berg, Ausrüstung und Sicherung \nAlpin-Lehrplan Band 6: Wetter und Orientierung\n\nAnreise: gemeinsame Anreise mit dem DAV Bus  \nmax. Teilnehmerzahl: 8 (2 Teams à 4+1)\nKursgebühr (ermäßigt) (Fremdsektion): 200.00 EUR (150.00 EUR)(250.00)\nDie Kosten für die Unterkunft mit HP sind in der Kursgebühr nicht enthalten und müssen vor Ort selbst gezahlt werden\nAnmeldeschluss: 31.05.2027",
-          "bookable_id": "6b17f55d2af6b7c1aac15679",
-          "bookable_start": "2027-07-18",
-          "bookable_end": "2027-07-22",
-          "free_places": 8,
-          "max_places": 10,
-          "bookable_places": 8,
+          "bookable_places": 4,
           "waitlist_active": true,
           "bookable_canceled": false
         }
