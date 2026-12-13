@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-12T21:11:18.323795+00:00",
+  "timestamp": "2026-12-13T20:31:47.385400+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
-  "tour_count": 100,
+  "tour_count": 114,
   "tours": [
     {
       "id": "69a854c02d4becde2f9ba537",
@@ -195,13 +195,13 @@
         "Alpenverein Heidelberg, Harbigweg 20, 69124 Heidelberg"
       ],
       "description": "Kinder ab 7 Jahren.\n\nDer genaue Veranstaltungsort wird noch bekannt gegeben.\n\nVerantwortung liegt bei teilnehmenden Familien.",
-      "bookable_id": "69bc39ad9daefa4fefc1ab7b",
-      "bookable_start": "2026-12-13",
-      "bookable_end": "2026-12-13",
-      "free_places": 17,
-      "max_places": 18,
-      "bookable_places": 17,
-      "waitlist_active": true,
+      "bookable_id": null,
+      "bookable_start": "",
+      "bookable_end": "",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": null,
       "bookable_canceled": false
     },
     {
@@ -1044,7 +1044,7 @@
       "locations": [
         "Heidelberg Hbf S 3"
       ],
-      "description": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08: 13 Uhr S3 nach Mannheim, weiter 08: 39 mit RE 1 nach KL.\n-Anmeldung nicht erforderlich-",
+      "description": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr keine Kartenzahlung!)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08: 13 Uhr S3 nach Mannheim, weiter 08: 39 mit RE 1 nach KL.\n-Anmeldung nicht erforderlich-",
       "bookable_id": "6a9193633c8ac3a04abfb5f3",
       "bookable_start": "2026-12-19",
       "bookable_end": "2026-12-19",
@@ -1170,13 +1170,13 @@
         "Odenwald"
       ],
       "description": "Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 4\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-      "bookable_id": "6aa90738cfc93993cbc62e98",
-      "bookable_start": "2026-12-13",
-      "bookable_end": "2026-12-13",
-      "free_places": 0,
-      "max_places": 4,
-      "bookable_places": 0,
-      "waitlist_active": true,
+      "bookable_id": null,
+      "bookable_start": "",
+      "bookable_end": "",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": null,
       "bookable_canceled": false
     },
     {
@@ -1195,13 +1195,13 @@
         "Odenwald"
       ],
       "description": "Diese Tour eignet sich als Einstiegstour. Sie endet nach ca. 20 - 23 km. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden). Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine mindestens 20 - 23km lange Wanderung mit ca. 500 - 900 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-      "bookable_id": "6aa907f60364f6427737aae9",
-      "bookable_start": "2026-12-13",
-      "bookable_end": "2026-12-13",
-      "free_places": 1,
-      "max_places": 5,
-      "bookable_places": 1,
-      "waitlist_active": true,
+      "bookable_id": null,
+      "bookable_start": "",
+      "bookable_end": "",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": null,
       "bookable_canceled": false
     },
     {
@@ -1808,7 +1808,7 @@
       "locations": [
         "Heidelberg Hbf RB 68"
       ],
-      "description": "Fürth, Wallpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n16 Km; 470 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
+      "description": "Brombach, Wallpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n13 Km; 435 Hm; Gehzeit ca. 4Std.\nAbfahrt Heidelberg Hauptbahnhof 09:26 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
       "bookable_id": "6af88024f3f2ec8874254305",
       "bookable_start": "2026-12-26",
       "bookable_end": "2026-12-26",
@@ -2441,9 +2441,9 @@
       "bookable_id": "6b1bdf652e5a345023583ce9",
       "bookable_start": "2027-01-24",
       "bookable_end": "2027-01-24",
-      "free_places": 8,
+      "free_places": 6,
       "max_places": 9,
-      "bookable_places": 8,
+      "bookable_places": 6,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -2519,9 +2519,341 @@
       "bookable_id": "6b1bf2b304834a65d91bc67b",
       "bookable_start": "2027-03-14",
       "bookable_end": "2027-03-14",
-      "free_places": 5,
+      "free_places": 4,
       "max_places": 9,
-      "bookable_places": 5,
+      "bookable_places": 4,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1ec93e75ed44c7c692ebad",
+      "number": null,
+      "title": "Klettersonntag Januar",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [],
+      "date_from": "2027-01-17",
+      "date_to": "2027-01-17",
+      "locations": [
+        "DAV Kletterzentrum Heidelberg"
+      ],
+      "description": "",
+      "bookable_id": "6b1ec93e75ed44c7c692ebb5",
+      "bookable_start": "2027-01-17",
+      "bookable_end": "2027-01-17",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1ec9cc75ed44c7c692edf6",
+      "number": null,
+      "title": "Klettersonntag Februar",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [],
+      "date_from": "2027-02-07",
+      "date_to": "2027-02-07",
+      "locations": [
+        "wird noch festgelegt"
+      ],
+      "description": "",
+      "bookable_id": "6b1ec9cc75ed44c7c692edf8",
+      "bookable_start": "2027-02-07",
+      "bookable_end": "2027-02-07",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1eca0875ed44c7c692ef26",
+      "number": null,
+      "title": "Klettersonntag April",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [],
+      "date_from": "2027-04-04",
+      "date_to": "2027-04-04",
+      "locations": [
+        "wird noch festgelegt"
+      ],
+      "description": "",
+      "bookable_id": "6b1eca0875ed44c7c692ef28",
+      "bookable_start": "2027-04-04",
+      "bookable_end": "2027-04-04",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1eca3e4d29782e06c4e1fa",
+      "number": null,
+      "title": "Klettersonntag Mai",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [],
+      "date_from": "2027-05-02",
+      "date_to": "2027-05-02",
+      "locations": [
+        "wird noch festgelegt"
+      ],
+      "description": "",
+      "bookable_id": "6b1eca3e4d29782e06c4e207",
+      "bookable_start": "2027-05-02",
+      "bookable_end": "2027-05-02",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1eca7b4d29782e06c4e320",
+      "number": null,
+      "title": "Klettersonntag Juni",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [],
+      "date_from": "2027-06-06",
+      "date_to": "2027-06-06",
+      "locations": [
+        "wird noch festgelegt"
+      ],
+      "description": "",
+      "bookable_id": "6b1eca7b4d29782e06c4e322",
+      "bookable_start": "2027-06-06",
+      "bookable_end": "2027-06-06",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1ecadc75ed44c7c692f334",
+      "number": null,
+      "title": "Klettersonntag Juli",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [],
+      "date_from": "2027-07-04",
+      "date_to": "2027-07-04",
+      "locations": [
+        "wird noch festgelegt"
+      ],
+      "description": "",
+      "bookable_id": "6b1ecadc75ed44c7c692f337",
+      "bookable_start": "2027-07-04",
+      "bookable_end": "2027-07-04",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1ecba34d29782e06c4e830",
+      "number": null,
+      "title": "Klettersonntag Oktober",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [],
+      "date_from": "2027-10-03",
+      "date_to": "2027-10-03",
+      "locations": [
+        "wird noch festgelegt"
+      ],
+      "description": "",
+      "bookable_id": "6b1ecba34d29782e06c4e832",
+      "bookable_start": "2027-10-03",
+      "bookable_end": "2027-10-03",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1ecbd6db7e90e8f1730c4e",
+      "number": null,
+      "title": "Klettersonntag November",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [],
+      "date_from": "2027-11-07",
+      "date_to": "2027-11-07",
+      "locations": [
+        "wird noch festgelegt"
+      ],
+      "description": "",
+      "bookable_id": "6b1ecbd7db7e90e8f1730c50",
+      "bookable_start": "2027-11-07",
+      "bookable_end": "2027-11-07",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1ecc05db7e90e8f1730e76",
+      "number": null,
+      "title": "Klettersonntag Dezember",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [],
+      "date_from": "2027-12-05",
+      "date_to": "2027-12-05",
+      "locations": [
+        "wird noch festgelegt"
+      ],
+      "description": "",
+      "bookable_id": "6b1ecc05db7e90e8f1730e78",
+      "bookable_start": "2027-12-05",
+      "bookable_end": "2027-12-05",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1ecce575ed44c7c692fad8",
+      "number": null,
+      "title": "Anklettern am Battert",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Klettern"
+      ],
+      "date_from": "2027-03-19",
+      "date_to": "2027-03-21",
+      "locations": [
+        "Wiedenbachhütte"
+      ],
+      "description": "Traditionelles Anklettern am Battert oberhalb von Baden-Baden. Die Veranstaltung findet bei jeder Witterung statt. Übernachtet, gekocht und gequatscht wird auf der Wiedenbachhütte.\nAnforderungen: Vorstieg V, eigenverantwortliches Klettern, Umgang mit mobilen Sicherungsgeräten\nAnzahlung: 20 Euro",
+      "bookable_id": "6b1ecce575ed44c7c692fadb",
+      "bookable_start": "2027-03-19",
+      "bookable_end": "2027-03-21",
+      "free_places": 20,
+      "max_places": 20,
+      "bookable_places": 20,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1ecea475ed44c7c69301fd",
+      "number": null,
+      "title": "Klettern am Battert und Kochen auf der Wiedenbachhütte",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Klettern"
+      ],
+      "date_from": "2027-04-16",
+      "date_to": "2027-04-18",
+      "locations": [
+        "Wiedenbachhütte"
+      ],
+      "description": "Übernachtung auf der Wiedenbachhütte. Abends wird gemeinsam gekocht. Die Lebensmittelkosten werden auf alle Personen aufgeteilt.\nAnforderungen: Kletterkönnen Vorstieg, alpin 5; Kenntnisse im Umgang mit mobilen Sicherungen.\nBereitschaft und Können, den hoffentlich hochwertigen Essensplan gemeinsam auszuarbeiten und umzusetzen. Nichts für Vegetarier*innen oder Veganer*innen.",
+      "bookable_id": "6b1ecea475ed44c7c69301ff",
+      "bookable_start": "2027-04-16",
+      "bookable_end": "2027-04-18",
+      "free_places": 7,
+      "max_places": 7,
+      "bookable_places": 7,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1ecfad4d29782e06c50fd4",
+      "number": null,
+      "title": "Klettertreff Arco",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Klettern"
+      ],
+      "date_from": "2027-05-22",
+      "date_to": "2027-06-05",
+      "locations": [
+        "Arco"
+      ],
+      "description": "Offener Klettertreff in Arco, keine organisierte Tour. Standort ist der Campingplatz Arco Prabi. Dieser muss selbst reserviert werden.",
+      "bookable_id": "6b1ecfad4d29782e06c50fd6",
+      "bookable_start": "2027-05-22",
+      "bookable_end": "2027-06-05",
+      "free_places": 20,
+      "max_places": 20,
+      "bookable_places": 20,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1ed0d875ed44c7c6931cc7",
+      "number": null,
+      "title": "Klettern in Albbruck im Südschwarzwald",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Klettern"
+      ],
+      "date_from": "2027-06-25",
+      "date_to": "2027-06-27",
+      "locations": [
+        "Albbruck"
+      ],
+      "description": "Anforderungen: Vorstieg V+\n\nÜbernachtung im Gasthaus zum Bahnhöfle",
+      "bookable_id": "6b1ed0d875ed44c7c6931cc9",
+      "bookable_start": "2027-06-25",
+      "bookable_end": "2027-06-27",
+      "free_places": 8,
+      "max_places": 8,
+      "bookable_places": 8,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1ed14775ed44c7c6931e6b",
+      "number": null,
+      "title": "Klettern im Donautal",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Klettern"
+      ],
+      "date_from": "2027-07-16",
+      "date_to": "2027-07-18",
+      "locations": [
+        "Donautal"
+      ],
+      "description": "Ein- und Mehrseillängenklettern\nUnterkunft noch offen\nAnforderungen: Vorstieg V, Eigenverantwortliches Klettern, Umgang mit mobilen Sicherungsgeräten",
+      "bookable_id": "6b1ed14775ed44c7c6931e6d",
+      "bookable_start": "2027-07-16",
+      "bookable_end": "2027-07-18",
+      "free_places": 0,
+      "max_places": 0,
+      "bookable_places": 0,
       "waitlist_active": true,
       "bookable_canceled": false
     }

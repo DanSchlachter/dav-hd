@@ -1,173 +1,768 @@
 {
-  "timestamp": "2026-12-12T21:11:18.338749+00:00",
-  "previous_timestamp": "2026-12-11T22:34:46.066254+00:00",
+  "timestamp": "2026-12-13T20:31:47.396838+00:00",
+  "previous_timestamp": "2026-12-12T21:11:18.323795+00:00",
   "summary": {
-    "added": 0,
+    "added": 14,
     "removed": 0,
-    "modified": 4
+    "modified": 7
   },
   "changes": {
-    "added": [],
+    "added": [
+      {
+        "id": "6b1ec93e75ed44c7c692ebad",
+        "number": null,
+        "title": "Klettersonntag Januar",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [],
+        "date_from": "2027-01-17",
+        "date_to": "2027-01-17",
+        "locations": [
+          "DAV Kletterzentrum Heidelberg"
+        ],
+        "description": "",
+        "bookable_id": "6b1ec93e75ed44c7c692ebb5",
+        "bookable_start": "2027-01-17",
+        "bookable_end": "2027-01-17",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1ec9cc75ed44c7c692edf6",
+        "number": null,
+        "title": "Klettersonntag Februar",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [],
+        "date_from": "2027-02-07",
+        "date_to": "2027-02-07",
+        "locations": [
+          "wird noch festgelegt"
+        ],
+        "description": "",
+        "bookable_id": "6b1ec9cc75ed44c7c692edf8",
+        "bookable_start": "2027-02-07",
+        "bookable_end": "2027-02-07",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1eca0875ed44c7c692ef26",
+        "number": null,
+        "title": "Klettersonntag April",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [],
+        "date_from": "2027-04-04",
+        "date_to": "2027-04-04",
+        "locations": [
+          "wird noch festgelegt"
+        ],
+        "description": "",
+        "bookable_id": "6b1eca0875ed44c7c692ef28",
+        "bookable_start": "2027-04-04",
+        "bookable_end": "2027-04-04",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1eca3e4d29782e06c4e1fa",
+        "number": null,
+        "title": "Klettersonntag Mai",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [],
+        "date_from": "2027-05-02",
+        "date_to": "2027-05-02",
+        "locations": [
+          "wird noch festgelegt"
+        ],
+        "description": "",
+        "bookable_id": "6b1eca3e4d29782e06c4e207",
+        "bookable_start": "2027-05-02",
+        "bookable_end": "2027-05-02",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1eca7b4d29782e06c4e320",
+        "number": null,
+        "title": "Klettersonntag Juni",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [],
+        "date_from": "2027-06-06",
+        "date_to": "2027-06-06",
+        "locations": [
+          "wird noch festgelegt"
+        ],
+        "description": "",
+        "bookable_id": "6b1eca7b4d29782e06c4e322",
+        "bookable_start": "2027-06-06",
+        "bookable_end": "2027-06-06",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1ecadc75ed44c7c692f334",
+        "number": null,
+        "title": "Klettersonntag Juli",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [],
+        "date_from": "2027-07-04",
+        "date_to": "2027-07-04",
+        "locations": [
+          "wird noch festgelegt"
+        ],
+        "description": "",
+        "bookable_id": "6b1ecadc75ed44c7c692f337",
+        "bookable_start": "2027-07-04",
+        "bookable_end": "2027-07-04",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1ecba34d29782e06c4e830",
+        "number": null,
+        "title": "Klettersonntag Oktober",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [],
+        "date_from": "2027-10-03",
+        "date_to": "2027-10-03",
+        "locations": [
+          "wird noch festgelegt"
+        ],
+        "description": "",
+        "bookable_id": "6b1ecba34d29782e06c4e832",
+        "bookable_start": "2027-10-03",
+        "bookable_end": "2027-10-03",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1ecbd6db7e90e8f1730c4e",
+        "number": null,
+        "title": "Klettersonntag November",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [],
+        "date_from": "2027-11-07",
+        "date_to": "2027-11-07",
+        "locations": [
+          "wird noch festgelegt"
+        ],
+        "description": "",
+        "bookable_id": "6b1ecbd7db7e90e8f1730c50",
+        "bookable_start": "2027-11-07",
+        "bookable_end": "2027-11-07",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1ecc05db7e90e8f1730e76",
+        "number": null,
+        "title": "Klettersonntag Dezember",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [],
+        "date_from": "2027-12-05",
+        "date_to": "2027-12-05",
+        "locations": [
+          "wird noch festgelegt"
+        ],
+        "description": "",
+        "bookable_id": "6b1ecc05db7e90e8f1730e78",
+        "bookable_start": "2027-12-05",
+        "bookable_end": "2027-12-05",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1ecce575ed44c7c692fad8",
+        "number": null,
+        "title": "Anklettern am Battert",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Klettern"
+        ],
+        "date_from": "2027-03-19",
+        "date_to": "2027-03-21",
+        "locations": [
+          "Wiedenbachhütte"
+        ],
+        "description": "Traditionelles Anklettern am Battert oberhalb von Baden-Baden. Die Veranstaltung findet bei jeder Witterung statt. Übernachtet, gekocht und gequatscht wird auf der Wiedenbachhütte.\nAnforderungen: Vorstieg V, eigenverantwortliches Klettern, Umgang mit mobilen Sicherungsgeräten\nAnzahlung: 20 Euro",
+        "bookable_id": "6b1ecce575ed44c7c692fadb",
+        "bookable_start": "2027-03-19",
+        "bookable_end": "2027-03-21",
+        "free_places": 20,
+        "max_places": 20,
+        "bookable_places": 20,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1ecea475ed44c7c69301fd",
+        "number": null,
+        "title": "Klettern am Battert und Kochen auf der Wiedenbachhütte",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Klettern"
+        ],
+        "date_from": "2027-04-16",
+        "date_to": "2027-04-18",
+        "locations": [
+          "Wiedenbachhütte"
+        ],
+        "description": "Übernachtung auf der Wiedenbachhütte. Abends wird gemeinsam gekocht. Die Lebensmittelkosten werden auf alle Personen aufgeteilt.\nAnforderungen: Kletterkönnen Vorstieg, alpin 5; Kenntnisse im Umgang mit mobilen Sicherungen.\nBereitschaft und Können, den hoffentlich hochwertigen Essensplan gemeinsam auszuarbeiten und umzusetzen. Nichts für Vegetarier*innen oder Veganer*innen.",
+        "bookable_id": "6b1ecea475ed44c7c69301ff",
+        "bookable_start": "2027-04-16",
+        "bookable_end": "2027-04-18",
+        "free_places": 7,
+        "max_places": 7,
+        "bookable_places": 7,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1ecfad4d29782e06c50fd4",
+        "number": null,
+        "title": "Klettertreff Arco",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Klettern"
+        ],
+        "date_from": "2027-05-22",
+        "date_to": "2027-06-05",
+        "locations": [
+          "Arco"
+        ],
+        "description": "Offener Klettertreff in Arco, keine organisierte Tour. Standort ist der Campingplatz Arco Prabi. Dieser muss selbst reserviert werden.",
+        "bookable_id": "6b1ecfad4d29782e06c50fd6",
+        "bookable_start": "2027-05-22",
+        "bookable_end": "2027-06-05",
+        "free_places": 20,
+        "max_places": 20,
+        "bookable_places": 20,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1ed0d875ed44c7c6931cc7",
+        "number": null,
+        "title": "Klettern in Albbruck im Südschwarzwald",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Klettern"
+        ],
+        "date_from": "2027-06-25",
+        "date_to": "2027-06-27",
+        "locations": [
+          "Albbruck"
+        ],
+        "description": "Anforderungen: Vorstieg V+\n\nÜbernachtung im Gasthaus zum Bahnhöfle",
+        "bookable_id": "6b1ed0d875ed44c7c6931cc9",
+        "bookable_start": "2027-06-25",
+        "bookable_end": "2027-06-27",
+        "free_places": 8,
+        "max_places": 8,
+        "bookable_places": 8,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1ed14775ed44c7c6931e6b",
+        "number": null,
+        "title": "Klettern im Donautal",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Klettern"
+        ],
+        "date_from": "2027-07-16",
+        "date_to": "2027-07-18",
+        "locations": [
+          "Donautal"
+        ],
+        "description": "Ein- und Mehrseillängenklettern\nUnterkunft noch offen\nAnforderungen: Vorstieg V, Eigenverantwortliches Klettern, Umgang mit mobilen Sicherungsgeräten",
+        "bookable_id": "6b1ed14775ed44c7c6931e6d",
+        "bookable_start": "2027-07-16",
+        "bookable_end": "2027-07-18",
+        "free_places": 0,
+        "max_places": 0,
+        "bookable_places": 0,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      }
+    ],
     "removed": [],
     "modified": [
       {
-        "id": "6acc66ed67344b53bb164e12",
+        "id": "69bc39ac9daefa4fefc1ab22",
         "changed_fields": [
-          "bookable_places",
-          "free_places"
+          "bookable_id",
+          "bookable_end",
+          "free_places",
+          "bookable_start",
+          "max_places",
+          "waitlist_active",
+          "bookable_places"
         ],
         "changes": {
-          "bookable_places": {
-            "from": 1,
-            "to": 0
+          "bookable_id": {
+            "from": "69bc39ad9daefa4fefc1ab7b",
+            "to": null
+          },
+          "bookable_end": {
+            "from": "2026-12-13",
+            "to": ""
           },
           "free_places": {
-            "from": 1,
-            "to": 0
+            "from": 17,
+            "to": null
+          },
+          "bookable_start": {
+            "from": "2026-12-13",
+            "to": ""
+          },
+          "max_places": {
+            "from": 18,
+            "to": null
+          },
+          "waitlist_active": {
+            "from": true,
+            "to": null
+          },
+          "bookable_places": {
+            "from": 17,
+            "to": null
           }
         },
         "current": {
-          "id": "6acc66ed67344b53bb164e12",
-          "number": "2027AUS_005",
-          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
-          "type": "COURSE",
+          "id": "69bc39ac9daefa4fefc1ab22",
+          "number": "261213FAM_G001",
+          "title": "Eislaufen (Jahresabschluss)",
+          "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
-            "Ausbildungskurse",
-            "Skibergsteigen"
+            "Familienbergsteigen"
           ],
-          "date_from": "2027-01-07",
-          "date_to": "2027-01-13",
+          "date_from": "2026-12-13",
+          "date_to": "2026-12-13",
           "locations": [
-            "Deutscher Alpenverein Sektion Heidelberg"
+            "Alpenverein Heidelberg, Harbigweg 20, 69124 Heidelberg"
           ],
-          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
-          "bookable_id": "6acc66ed67344b53bb164e14",
-          "bookable_start": "2027-01-07",
-          "bookable_end": "2027-01-13",
-          "free_places": 0,
-          "max_places": 12,
-          "bookable_places": 0,
+          "description": "Kinder ab 7 Jahren.\n\nDer genaue Veranstaltungsort wird noch bekannt gegeben.\n\nVerantwortung liegt bei teilnehmenden Familien.",
+          "bookable_id": null,
+          "bookable_start": "",
+          "bookable_end": "",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": null,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "69bc39ac9daefa4fefc1ab22",
+          "number": "261213FAM_G001",
+          "title": "Eislaufen (Jahresabschluss)",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Familienbergsteigen"
+          ],
+          "date_from": "2026-12-13",
+          "date_to": "2026-12-13",
+          "locations": [
+            "Alpenverein Heidelberg, Harbigweg 20, 69124 Heidelberg"
+          ],
+          "description": "Kinder ab 7 Jahren.\n\nDer genaue Veranstaltungsort wird noch bekannt gegeben.\n\nVerantwortung liegt bei teilnehmenden Familien.",
+          "bookable_id": "69bc39ad9daefa4fefc1ab7b",
+          "bookable_start": "2026-12-13",
+          "bookable_end": "2026-12-13",
+          "free_places": 17,
+          "max_places": 18,
+          "bookable_places": 17,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6a9193623c8ac3a04abfb5f1",
+        "changed_fields": [
+          "description"
+        ],
+        "changes": {
+          "description": {
+            "from": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08: 13 Uhr S3 nach Mannheim, weiter 08: 39 mit RE 1 nach KL.\n-Anmeldung nicht erforderlich-",
+            "to": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr keine Kartenzahlung!)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08: 13 Uhr S3 nach Mannheim, weiter 08: 39 mit RE 1 nach KL.\n-Anmeldung nicht erforderlich-"
+          }
+        },
+        "current": {
+          "id": "6a9193623c8ac3a04abfb5f1",
+          "number": null,
+          "title": "Samstagswanderung",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Wandern"
+          ],
+          "date_from": "2026-12-19",
+          "date_to": "2026-12-19",
+          "locations": [
+            "Heidelberg Hbf S 3"
+          ],
+          "description": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr keine Kartenzahlung!)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08: 13 Uhr S3 nach Mannheim, weiter 08: 39 mit RE 1 nach KL.\n-Anmeldung nicht erforderlich-",
+          "bookable_id": "6a9193633c8ac3a04abfb5f3",
+          "bookable_start": "2026-12-19",
+          "bookable_end": "2026-12-19",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
           "waitlist_active": true,
           "bookable_canceled": false
         },
         "previous": {
-          "id": "6acc66ed67344b53bb164e12",
-          "number": "2027AUS_005",
-          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
-          "type": "COURSE",
+          "id": "6a9193623c8ac3a04abfb5f1",
+          "number": null,
+          "title": "Samstagswanderung",
+          "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
-            "Ausbildungskurse",
-            "Skibergsteigen"
+            "Wandern"
           ],
-          "date_from": "2027-01-07",
-          "date_to": "2027-01-13",
+          "date_from": "2026-12-19",
+          "date_to": "2026-12-19",
           "locations": [
-            "Deutscher Alpenverein Sektion Heidelberg"
+            "Heidelberg Hbf S 3"
           ],
-          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
-          "bookable_id": "6acc66ed67344b53bb164e14",
-          "bookable_start": "2027-01-07",
-          "bookable_end": "2027-01-13",
+          "description": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08: 13 Uhr S3 nach Mannheim, weiter 08: 39 mit RE 1 nach KL.\n-Anmeldung nicht erforderlich-",
+          "bookable_id": "6a9193633c8ac3a04abfb5f3",
+          "bookable_start": "2026-12-19",
+          "bookable_end": "2026-12-19",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6aa90738cfc93993cbc62e95",
+        "changed_fields": [
+          "bookable_id",
+          "bookable_end",
+          "free_places",
+          "bookable_start",
+          "max_places",
+          "waitlist_active",
+          "bookable_places"
+        ],
+        "changes": {
+          "bookable_id": {
+            "from": "6aa90738cfc93993cbc62e98",
+            "to": null
+          },
+          "bookable_end": {
+            "from": "2026-12-13",
+            "to": ""
+          },
+          "free_places": {
+            "from": 0,
+            "to": null
+          },
+          "bookable_start": {
+            "from": "2026-12-13",
+            "to": ""
+          },
+          "max_places": {
+            "from": 4,
+            "to": null
+          },
+          "waitlist_active": {
+            "from": true,
+            "to": null
+          },
+          "bookable_places": {
+            "from": 0,
+            "to": null
+          }
+        },
+        "current": {
+          "id": "6aa90738cfc93993cbc62e95",
+          "number": "261213-1B_004",
+          "title": "ECO: 13.12.2026-1 Sportwanderung im Odenwald",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Sportwandern"
+          ],
+          "date_from": "2026-12-13",
+          "date_to": "2026-12-13",
+          "locations": [
+            "Odenwald"
+          ],
+          "description": "Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 4\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+          "bookable_id": null,
+          "bookable_start": "",
+          "bookable_end": "",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": null,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6aa90738cfc93993cbc62e95",
+          "number": "261213-1B_004",
+          "title": "ECO: 13.12.2026-1 Sportwanderung im Odenwald",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Sportwandern"
+          ],
+          "date_from": "2026-12-13",
+          "date_to": "2026-12-13",
+          "locations": [
+            "Odenwald"
+          ],
+          "description": "Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 4\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+          "bookable_id": "6aa90738cfc93993cbc62e98",
+          "bookable_start": "2026-12-13",
+          "bookable_end": "2026-12-13",
+          "free_places": 0,
+          "max_places": 4,
+          "bookable_places": 0,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6aa907f60364f6427737aae7",
+        "changed_fields": [
+          "bookable_id",
+          "bookable_end",
+          "free_places",
+          "bookable_start",
+          "max_places",
+          "waitlist_active",
+          "bookable_places"
+        ],
+        "changes": {
+          "bookable_id": {
+            "from": "6aa907f60364f6427737aae9",
+            "to": null
+          },
+          "bookable_end": {
+            "from": "2026-12-13",
+            "to": ""
+          },
+          "free_places": {
+            "from": 1,
+            "to": null
+          },
+          "bookable_start": {
+            "from": "2026-12-13",
+            "to": ""
+          },
+          "max_places": {
+            "from": 5,
+            "to": null
+          },
+          "waitlist_active": {
+            "from": true,
+            "to": null
+          },
+          "bookable_places": {
+            "from": 1,
+            "to": null
+          }
+        },
+        "current": {
+          "id": "6aa907f60364f6427737aae7",
+          "number": "261213-2B_005",
+          "title": "ECO: 13.12.2026-2 Sportwanderung im Odenwald für Frühaussteiger",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Sportwandern"
+          ],
+          "date_from": "2026-12-13",
+          "date_to": "2026-12-13",
+          "locations": [
+            "Odenwald"
+          ],
+          "description": "Diese Tour eignet sich als Einstiegstour. Sie endet nach ca. 20 - 23 km. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden). Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine mindestens 20 - 23km lange Wanderung mit ca. 500 - 900 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+          "bookable_id": null,
+          "bookable_start": "",
+          "bookable_end": "",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": null,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6aa907f60364f6427737aae7",
+          "number": "261213-2B_005",
+          "title": "ECO: 13.12.2026-2 Sportwanderung im Odenwald für Frühaussteiger",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Sportwandern"
+          ],
+          "date_from": "2026-12-13",
+          "date_to": "2026-12-13",
+          "locations": [
+            "Odenwald"
+          ],
+          "description": "Diese Tour eignet sich als Einstiegstour. Sie endet nach ca. 20 - 23 km. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden). Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine mindestens 20 - 23km lange Wanderung mit ca. 500 - 900 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+          "bookable_id": "6aa907f60364f6427737aae9",
+          "bookable_start": "2026-12-13",
+          "bookable_end": "2026-12-13",
           "free_places": 1,
-          "max_places": 12,
+          "max_places": 5,
           "bookable_places": 1,
           "waitlist_active": true,
           "bookable_canceled": false
         }
       },
       {
-        "id": "6b1be45db6244196c4ce980e",
+        "id": "6af88024f3f2ec8874254303",
         "changed_fields": [
-          "bookable_places",
-          "free_places"
+          "description"
         ],
         "changes": {
-          "bookable_places": {
-            "from": 3,
-            "to": 2
-          },
-          "free_places": {
-            "from": 3,
-            "to": 2
+          "description": {
+            "from": "Fürth, Wallpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n16 Km; 470 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
+            "to": "Brombach, Wallpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n13 Km; 435 Hm; Gehzeit ca. 4Std.\nAbfahrt Heidelberg Hauptbahnhof 09:26 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-"
           }
         },
         "current": {
-          "id": "6b1be45db6244196c4ce980e",
-          "number": "270214_B_008",
-          "title": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz",
+          "id": "6af88024f3f2ec8874254303",
+          "number": null,
+          "title": "Samstagswanderung, 2. Weihnachtsfeiertag",
           "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
-            "Bergsteigen",
-            "Sportwandern"
+            "Wandern"
           ],
-          "date_from": "2027-02-14",
-          "date_to": "2027-02-14",
+          "date_from": "2026-12-26",
+          "date_to": "2026-12-26",
           "locations": [
-            "Nordpfalz"
+            "Heidelberg Hbf RB 68"
           ],
-          "description": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\n\nAnforderung: \nFitness für eine etwa 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 4\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 05.02.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": "6b1be45db6244196c4ce9810",
-          "bookable_start": "2027-02-14",
-          "bookable_end": "2027-02-14",
-          "free_places": 2,
-          "max_places": 4,
-          "bookable_places": 2,
+          "description": "Brombach, Wallpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n13 Km; 435 Hm; Gehzeit ca. 4Std.\nAbfahrt Heidelberg Hauptbahnhof 09:26 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
+          "bookable_id": "6af88024f3f2ec8874254305",
+          "bookable_start": "2026-12-26",
+          "bookable_end": "2026-12-26",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
           "waitlist_active": true,
           "bookable_canceled": false
         },
         "previous": {
-          "id": "6b1be45db6244196c4ce980e",
-          "number": "270214_B_008",
-          "title": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz",
+          "id": "6af88024f3f2ec8874254303",
+          "number": null,
+          "title": "Samstagswanderung, 2. Weihnachtsfeiertag",
           "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
-            "Bergsteigen",
-            "Sportwandern"
+            "Wandern"
           ],
-          "date_from": "2027-02-14",
-          "date_to": "2027-02-14",
+          "date_from": "2026-12-26",
+          "date_to": "2026-12-26",
           "locations": [
-            "Nordpfalz"
+            "Heidelberg Hbf RB 68"
           ],
-          "description": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\n\nAnforderung: \nFitness für eine etwa 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 4\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 05.02.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": "6b1be45db6244196c4ce9810",
-          "bookable_start": "2027-02-14",
-          "bookable_end": "2027-02-14",
-          "free_places": 3,
-          "max_places": 4,
-          "bookable_places": 3,
+          "description": "Fürth, Wallpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n16 Km; 470 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
+          "bookable_id": "6af88024f3f2ec8874254305",
+          "bookable_start": "2026-12-26",
+          "bookable_end": "2026-12-26",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
           "waitlist_active": true,
           "bookable_canceled": false
         }
       },
       {
-        "id": "6b1bf170e4a461e2bb885a9e",
+        "id": "6b1bdf652e5a345023583ce7",
         "changed_fields": [
-          "bookable_places",
-          "free_places"
+          "free_places",
+          "bookable_places"
         ],
         "changes": {
-          "bookable_places": {
-            "from": 5,
-            "to": 4
-          },
           "free_places": {
-            "from": 5,
-            "to": 4
+            "from": 8,
+            "to": 6
+          },
+          "bookable_places": {
+            "from": 8,
+            "to": 6
           }
         },
         "current": {
-          "id": "6b1bf170e4a461e2bb885a9e",
-          "number": "270214_B_009",
-          "title": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz für Frühaussteiger",
+          "id": "6b1bdf652e5a345023583ce7",
+          "number": "270124_B_007",
+          "title": "ECO: 24.01.2027 Sportwanderung im Odenwald",
           "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
@@ -175,25 +770,25 @@
             "Bergsteigen",
             "Sportwandern"
           ],
-          "date_from": "2027-02-14",
-          "date_to": "2027-02-14",
+          "date_from": "2027-01-24",
+          "date_to": "2027-01-24",
           "locations": [
-            "Nordpfalz"
+            "Odenwald"
           ],
-          "description": "ECO: 14.02.2027-2 Sportwanderung in der Nordpfalz für Frühaussteiger\n\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nDiese Tour eignet sich als Einstiegstour. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden. Es ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\n\nAnforderung: \nFitness für eine mindestens 20 – 23km lange Wanderung mit ca. 600 - 900 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\nAnmeldeschluss: Fr, 5.02.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": "6b1bf170e4a461e2bb885aa0",
-          "bookable_start": "2027-02-14",
-          "bookable_end": "2027-02-14",
-          "free_places": 4,
-          "max_places": 5,
-          "bookable_places": 4,
+          "description": "ECO: 24.01.2027 Sportwanderung im Odenwald\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nAnforderung: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 9\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug oder Vereinsbus. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 15.01.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+          "bookable_id": "6b1bdf652e5a345023583ce9",
+          "bookable_start": "2027-01-24",
+          "bookable_end": "2027-01-24",
+          "free_places": 6,
+          "max_places": 9,
+          "bookable_places": 6,
           "waitlist_active": true,
           "bookable_canceled": false
         },
         "previous": {
-          "id": "6b1bf170e4a461e2bb885a9e",
-          "number": "270214_B_009",
-          "title": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz für Frühaussteiger",
+          "id": "6b1bdf652e5a345023583ce7",
+          "number": "270124_B_007",
+          "title": "ECO: 24.01.2027 Sportwanderung im Odenwald",
           "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
@@ -201,18 +796,18 @@
             "Bergsteigen",
             "Sportwandern"
           ],
-          "date_from": "2027-02-14",
-          "date_to": "2027-02-14",
+          "date_from": "2027-01-24",
+          "date_to": "2027-01-24",
           "locations": [
-            "Nordpfalz"
+            "Odenwald"
           ],
-          "description": "ECO: 14.02.2027-2 Sportwanderung in der Nordpfalz für Frühaussteiger\n\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nDiese Tour eignet sich als Einstiegstour. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden. Es ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\n\nAnforderung: \nFitness für eine mindestens 20 – 23km lange Wanderung mit ca. 600 - 900 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\nAnmeldeschluss: Fr, 5.02.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": "6b1bf170e4a461e2bb885aa0",
-          "bookable_start": "2027-02-14",
-          "bookable_end": "2027-02-14",
-          "free_places": 5,
-          "max_places": 5,
-          "bookable_places": 5,
+          "description": "ECO: 24.01.2027 Sportwanderung im Odenwald\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nAnforderung: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 9\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug oder Vereinsbus. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 15.01.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+          "bookable_id": "6b1bdf652e5a345023583ce9",
+          "bookable_start": "2027-01-24",
+          "bookable_end": "2027-01-24",
+          "free_places": 8,
+          "max_places": 9,
+          "bookable_places": 8,
           "waitlist_active": true,
           "bookable_canceled": false
         }
@@ -220,17 +815,17 @@
       {
         "id": "6b1bf2b304834a65d91bc679",
         "changed_fields": [
-          "bookable_places",
-          "free_places"
+          "free_places",
+          "bookable_places"
         ],
         "changes": {
-          "bookable_places": {
-            "from": 7,
-            "to": 5
-          },
           "free_places": {
-            "from": 7,
-            "to": 5
+            "from": 5,
+            "to": 4
+          },
+          "bookable_places": {
+            "from": 5,
+            "to": 4
           }
         },
         "current": {
@@ -253,9 +848,9 @@
           "bookable_id": "6b1bf2b304834a65d91bc67b",
           "bookable_start": "2027-03-14",
           "bookable_end": "2027-03-14",
-          "free_places": 5,
+          "free_places": 4,
           "max_places": 9,
-          "bookable_places": 5,
+          "bookable_places": 4,
           "waitlist_active": true,
           "bookable_canceled": false
         },
@@ -279,9 +874,9 @@
           "bookable_id": "6b1bf2b304834a65d91bc67b",
           "bookable_start": "2027-03-14",
           "bookable_end": "2027-03-14",
-          "free_places": 7,
+          "free_places": 5,
           "max_places": 9,
-          "bookable_places": 7,
+          "bookable_places": 5,
           "waitlist_active": true,
           "bookable_canceled": false
         }
