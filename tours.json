@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-13T20:31:47.385400+00:00",
+  "timestamp": "2026-12-14T23:45:07.812662+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
-  "tour_count": 114,
+  "tour_count": 142,
   "tours": [
     {
       "id": "69a854c02d4becde2f9ba537",
@@ -920,31 +920,6 @@
         "Heidelberg"
       ],
       "description": "Wir machen eine große Runde (ca 70km, 1300-1800hm) durch den Odenwald mit dem Ziel Ireneturm auf der Tromm.\nNatürlich besuchen wir auch die schönesten Trails dort. Der Rückweg kann je nach Wunsch der Teilnehmer flacher oder hügeliger ausfallen.\n\nAnforderungen: S2, K2",
-      "bookable_id": null,
-      "bookable_start": "",
-      "bookable_end": "",
-      "free_places": null,
-      "max_places": null,
-      "bookable_places": null,
-      "waitlist_active": null,
-      "bookable_canceled": false
-    },
-    {
-      "id": "6a918f403c8ac3a04abf8260",
-      "number": null,
-      "title": "Freitagswanderung",
-      "type": "TOUR",
-      "canceled": false,
-      "cancel_reason": null,
-      "categories": [
-        "Wandern"
-      ],
-      "date_from": "2026-12-11",
-      "date_to": "2026-12-11",
-      "locations": [
-        "Heidelberg Hbf. S 1"
-      ],
-      "description": "Haltestelle Neckargemünd-Altstadt, Bockfelsenhütte, Rainbach, Neckarsteinach,\n Abschlusseinkehr im Gasthaus \"Zum Schwanen\" in Neckarsteinach  um13:00 Uhr\n7 Km; 94 Hm; Gehzeit ca. 2,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 09:55 Uhr S 1 Richtung Osterburken\nWanderführer: Bodo\n -Anmeldung für Schlusseinkehr unbedingt erforderlich- bis 04.12.2026!",
       "bookable_id": null,
       "bookable_start": "",
       "bookable_end": "",
@@ -2415,9 +2390,9 @@
       "bookable_id": "6b17f55d2af6b7c1aac15679",
       "bookable_start": "2027-07-18",
       "bookable_end": "2027-07-22",
-      "free_places": 6,
+      "free_places": 5,
       "max_places": 10,
-      "bookable_places": 6,
+      "bookable_places": 5,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -2441,9 +2416,9 @@
       "bookable_id": "6b1bdf652e5a345023583ce9",
       "bookable_start": "2027-01-24",
       "bookable_end": "2027-01-24",
-      "free_places": 6,
+      "free_places": 5,
       "max_places": 9,
-      "bookable_places": 6,
+      "bookable_places": 5,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -2467,9 +2442,9 @@
       "bookable_id": "6b1be45db6244196c4ce9810",
       "bookable_start": "2027-02-14",
       "bookable_end": "2027-02-14",
-      "free_places": 2,
+      "free_places": 1,
       "max_places": 4,
-      "bookable_places": 2,
+      "bookable_places": 1,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -2519,9 +2494,9 @@
       "bookable_id": "6b1bf2b304834a65d91bc67b",
       "bookable_start": "2027-03-14",
       "bookable_end": "2027-03-14",
-      "free_places": 4,
+      "free_places": 3,
       "max_places": 9,
-      "bookable_places": 4,
+      "bookable_places": 3,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -2854,6 +2829,731 @@
       "free_places": 0,
       "max_places": 0,
       "bookable_places": 0,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fa9e875ed44c7c698638e",
+      "number": null,
+      "title": "Mittwochswanderung, Senioren",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-04-07",
+      "date_to": "2027-04-07",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fa9e875ed44c7c6986390",
+      "bookable_start": "2027-04-07",
+      "bookable_end": "2027-04-07",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1faa75feffce5c5b44caad",
+      "number": null,
+      "title": "Mittwochswanderung, Senioren",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-05-05",
+      "date_to": "2027-05-05",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1faa75feffce5c5b44caaf",
+      "bookable_start": "2027-05-05",
+      "bookable_end": "2027-05-05",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1faae1db7e90e8f17ed905",
+      "number": null,
+      "title": "Mittwochswanderung, Senioren",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-06-02",
+      "date_to": "2027-06-02",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1faae1db7e90e8f17ed907",
+      "bookable_start": "2027-06-02",
+      "bookable_end": "2027-06-02",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fab77db7e90e8f17ee16f",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-03-05",
+      "date_to": "2027-03-05",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fab77db7e90e8f17ee171",
+      "bookable_start": "2027-03-05",
+      "bookable_end": "2027-03-05",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fabfffeffce5c5b44d531",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-03-12",
+      "date_to": "2027-03-12",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fabfffeffce5c5b44d534",
+      "bookable_start": "2027-03-12",
+      "bookable_end": "2027-03-12",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fac6fdb7e90e8f17eed5c",
+      "number": null,
+      "title": "Mittwochswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-03-17",
+      "date_to": "2027-03-17",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fac6fdb7e90e8f17eed5e",
+      "bookable_start": "2027-03-17",
+      "bookable_end": "2027-03-17",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fad4fdb7e90e8f17f024d",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-03-19",
+      "date_to": "2027-03-19",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fad4fdb7e90e8f17f024f",
+      "bookable_start": "2027-03-19",
+      "bookable_end": "2027-03-19",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fadb7fa945c61890380bb",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-04-02",
+      "date_to": "2027-04-02",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fadb7fa945c61890380be",
+      "bookable_start": "2027-04-02",
+      "bookable_end": "2027-04-02",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fae2285ec72ba2b602a2d",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-04-09",
+      "date_to": "2027-04-09",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fae2285ec72ba2b602a30",
+      "bookable_start": "2027-04-09",
+      "bookable_end": "2027-04-09",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fae9585ec72ba2b602c77",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-04-16",
+      "date_to": "2027-04-16",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fae9585ec72ba2b602c7a",
+      "bookable_start": "2027-04-16",
+      "bookable_end": "2027-04-16",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1faf00fa945c6189038d02",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-04-23",
+      "date_to": "2027-04-23",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1faf00fa945c6189038d06",
+      "bookable_start": "2027-04-23",
+      "bookable_end": "2027-04-23",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1faf6885ec72ba2b60320e",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-04-30",
+      "date_to": "2027-04-30",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1faf6885ec72ba2b603211",
+      "bookable_start": "2027-04-30",
+      "bookable_end": "2027-04-30",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb0b6ce907469294679d5",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-05-07",
+      "date_to": "2027-05-07",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fb0b6ce907469294679d8",
+      "bookable_start": "2027-05-07",
+      "bookable_end": "2027-05-07",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb112ce90746929467e3b",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-05-14",
+      "date_to": "2027-05-14",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fb113ce90746929467e3d",
+      "bookable_start": "2027-05-14",
+      "bookable_end": "2027-05-14",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb179ce90746929468180",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-05-21",
+      "date_to": "2027-05-21",
+      "locations": [
+        "N.N."
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fb17ace90746929468183",
+      "bookable_start": "2027-05-21",
+      "bookable_end": "2027-05-21",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb26ece90746929468a5e",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-05-28",
+      "date_to": "2027-05-28",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fb26ece90746929468a60",
+      "bookable_start": "2027-05-28",
+      "bookable_end": "2027-05-28",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb2d6ce90746929468eda",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-06-04",
+      "date_to": "2027-06-04",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fb2d6ce90746929468ee0",
+      "bookable_start": "2027-06-04",
+      "bookable_end": "2027-06-04",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb33785ec72ba2b606b0f",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-06-11",
+      "date_to": "2027-06-11",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fb33785ec72ba2b606b11",
+      "bookable_start": "2027-06-11",
+      "bookable_end": "2027-06-11",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb394ce907469294693dd",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-06-18",
+      "date_to": "2027-06-18",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fb394ce907469294693df",
+      "bookable_start": "2027-06-18",
+      "bookable_end": "2027-06-18",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb3f8fa945c61890408eb",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-06-25",
+      "date_to": "2027-06-25",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fb3f8fa945c61890408ed",
+      "bookable_start": "2027-06-25",
+      "bookable_end": "2027-06-25",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb481ce9074692946a409",
+      "number": null,
+      "title": "Samstagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-03-13",
+      "date_to": "2027-03-13",
+      "locations": [
+        "N.N"
+      ],
+      "description": "-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fb481ce9074692946a40c",
+      "bookable_start": "2027-03-13",
+      "bookable_end": "2027-03-13",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb4e0ce9074692946a81d",
+      "number": null,
+      "title": "Samstagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-04-17",
+      "date_to": "2027-04-17",
+      "locations": [
+        "N.N"
+      ],
+      "description": "-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fb4e0ce9074692946a81f",
+      "bookable_start": "2027-04-17",
+      "bookable_end": "2027-04-17",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb54dfa945c6189041f34",
+      "number": null,
+      "title": "Samstagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-05-29",
+      "date_to": "2027-05-29",
+      "locations": [
+        "N.N"
+      ],
+      "description": "-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fb54dfa945c6189041f36",
+      "bookable_start": "2027-05-29",
+      "bookable_end": "2027-05-29",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb5b9ce9074692946b019",
+      "number": null,
+      "title": "Samstagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-06-19",
+      "date_to": "2027-06-19",
+      "locations": [
+        "N.N"
+      ],
+      "description": "-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fb5b9ce9074692946b01b",
+      "bookable_start": "2027-06-19",
+      "bookable_end": "2027-06-19",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb639ce9074692946b472",
+      "number": null,
+      "title": "In-Between-Gruppe Sonntagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-03-21",
+      "date_to": "2027-03-21",
+      "locations": [
+        "N.N"
+      ],
+      "description": "ND\n\n-Anmeldung erorderlich-",
+      "bookable_id": "6b1fb639ce9074692946b474",
+      "bookable_start": "2027-03-21",
+      "bookable_end": "2027-03-21",
+      "free_places": 10,
+      "max_places": 10,
+      "bookable_places": 10,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb6c0ce9074692946b739",
+      "number": null,
+      "title": "In-Between-Gruppe Sonntagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-06-06",
+      "date_to": "2027-06-06",
+      "locations": [
+        "N.N"
+      ],
+      "description": "ND\n\n-Anmeldung erorderlich-",
+      "bookable_id": "6b1fb6c0ce9074692946b73b",
+      "bookable_start": "2027-06-06",
+      "bookable_end": "2027-06-06",
+      "free_places": 10,
+      "max_places": 10,
+      "bookable_places": 10,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb93dce9074692946d202",
+      "number": null,
+      "title": "Mittwochswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-04-21",
+      "date_to": "2027-04-21",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fb93dce9074692946d204",
+      "bookable_start": "2027-04-21",
+      "bookable_end": "2027-04-21",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fb9b1fa945c618904634d",
+      "number": null,
+      "title": "Mittwochswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-05-19",
+      "date_to": "2027-05-19",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fb9b1fa945c618904634f",
+      "bookable_start": "2027-05-19",
+      "bookable_end": "2027-05-19",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b1fba1185ec72ba2b60ab17",
+      "number": null,
+      "title": "Mittwochswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-06-16",
+      "date_to": "2027-06-16",
+      "locations": [
+        "N.N"
+      ],
+      "description": "N.N\n-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b1fba1185ec72ba2b60ab19",
+      "bookable_start": "2027-06-16",
+      "bookable_end": "2027-06-16",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
       "waitlist_active": true,
       "bookable_canceled": false
     }

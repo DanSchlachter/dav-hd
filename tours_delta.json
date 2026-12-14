@@ -1,30 +1,32 @@
 {
-  "timestamp": "2026-12-13T20:31:47.396838+00:00",
-  "previous_timestamp": "2026-12-12T21:11:18.323795+00:00",
+  "timestamp": "2026-12-14T23:45:07.825137+00:00",
+  "previous_timestamp": "2026-12-13T20:31:47.385400+00:00",
   "summary": {
-    "added": 14,
-    "removed": 0,
-    "modified": 7
+    "added": 29,
+    "removed": 1,
+    "modified": 4
   },
   "changes": {
     "added": [
       {
-        "id": "6b1ec93e75ed44c7c692ebad",
+        "id": "6b1fa9e875ed44c7c698638e",
         "number": null,
-        "title": "Klettersonntag Januar",
+        "title": "Mittwochswanderung, Senioren",
         "type": "TOUR",
         "canceled": false,
         "cancel_reason": null,
-        "categories": [],
-        "date_from": "2027-01-17",
-        "date_to": "2027-01-17",
-        "locations": [
-          "DAV Kletterzentrum Heidelberg"
+        "categories": [
+          "Wandern"
         ],
-        "description": "",
-        "bookable_id": "6b1ec93e75ed44c7c692ebb5",
-        "bookable_start": "2027-01-17",
-        "bookable_end": "2027-01-17",
+        "date_from": "2027-04-07",
+        "date_to": "2027-04-07",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N.\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fa9e875ed44c7c6986390",
+        "bookable_start": "2027-04-07",
+        "bookable_end": "2027-04-07",
         "free_places": null,
         "max_places": null,
         "bookable_places": null,
@@ -32,22 +34,24 @@
         "bookable_canceled": false
       },
       {
-        "id": "6b1ec9cc75ed44c7c692edf6",
+        "id": "6b1faa75feffce5c5b44caad",
         "number": null,
-        "title": "Klettersonntag Februar",
+        "title": "Mittwochswanderung, Senioren",
         "type": "TOUR",
         "canceled": false,
         "cancel_reason": null,
-        "categories": [],
-        "date_from": "2027-02-07",
-        "date_to": "2027-02-07",
-        "locations": [
-          "wird noch festgelegt"
+        "categories": [
+          "Wandern"
         ],
-        "description": "",
-        "bookable_id": "6b1ec9cc75ed44c7c692edf8",
-        "bookable_start": "2027-02-07",
-        "bookable_end": "2027-02-07",
+        "date_from": "2027-05-05",
+        "date_to": "2027-05-05",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N.\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1faa75feffce5c5b44caaf",
+        "bookable_start": "2027-05-05",
+        "bookable_end": "2027-05-05",
         "free_places": null,
         "max_places": null,
         "bookable_places": null,
@@ -55,22 +59,24 @@
         "bookable_canceled": false
       },
       {
-        "id": "6b1eca0875ed44c7c692ef26",
+        "id": "6b1faae1db7e90e8f17ed905",
         "number": null,
-        "title": "Klettersonntag April",
+        "title": "Mittwochswanderung, Senioren",
         "type": "TOUR",
         "canceled": false,
         "cancel_reason": null,
-        "categories": [],
-        "date_from": "2027-04-04",
-        "date_to": "2027-04-04",
-        "locations": [
-          "wird noch festgelegt"
+        "categories": [
+          "Wandern"
         ],
-        "description": "",
-        "bookable_id": "6b1eca0875ed44c7c692ef28",
-        "bookable_start": "2027-04-04",
-        "bookable_end": "2027-04-04",
+        "date_from": "2027-06-02",
+        "date_to": "2027-06-02",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N.\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1faae1db7e90e8f17ed907",
+        "bookable_start": "2027-06-02",
+        "bookable_end": "2027-06-02",
         "free_places": null,
         "max_places": null,
         "bookable_places": null,
@@ -78,22 +84,24 @@
         "bookable_canceled": false
       },
       {
-        "id": "6b1eca3e4d29782e06c4e1fa",
+        "id": "6b1fab77db7e90e8f17ee16f",
         "number": null,
-        "title": "Klettersonntag Mai",
+        "title": "Freitagswanderung",
         "type": "TOUR",
         "canceled": false,
         "cancel_reason": null,
-        "categories": [],
-        "date_from": "2027-05-02",
-        "date_to": "2027-05-02",
-        "locations": [
-          "wird noch festgelegt"
+        "categories": [
+          "Wandern"
         ],
-        "description": "",
-        "bookable_id": "6b1eca3e4d29782e06c4e207",
-        "bookable_start": "2027-05-02",
-        "bookable_end": "2027-05-02",
+        "date_from": "2027-03-05",
+        "date_to": "2027-03-05",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fab77db7e90e8f17ee171",
+        "bookable_start": "2027-03-05",
+        "bookable_end": "2027-03-05",
         "free_places": null,
         "max_places": null,
         "bookable_places": null,
@@ -101,22 +109,574 @@
         "bookable_canceled": false
       },
       {
-        "id": "6b1eca7b4d29782e06c4e320",
+        "id": "6b1fabfffeffce5c5b44d531",
         "number": null,
-        "title": "Klettersonntag Juni",
+        "title": "Freitagswanderung",
         "type": "TOUR",
         "canceled": false,
         "cancel_reason": null,
-        "categories": [],
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-03-12",
+        "date_to": "2027-03-12",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fabfffeffce5c5b44d534",
+        "bookable_start": "2027-03-12",
+        "bookable_end": "2027-03-12",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fac6fdb7e90e8f17eed5c",
+        "number": null,
+        "title": "Mittwochswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-03-17",
+        "date_to": "2027-03-17",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fac6fdb7e90e8f17eed5e",
+        "bookable_start": "2027-03-17",
+        "bookable_end": "2027-03-17",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fad4fdb7e90e8f17f024d",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-03-19",
+        "date_to": "2027-03-19",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fad4fdb7e90e8f17f024f",
+        "bookable_start": "2027-03-19",
+        "bookable_end": "2027-03-19",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fadb7fa945c61890380bb",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-04-02",
+        "date_to": "2027-04-02",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fadb7fa945c61890380be",
+        "bookable_start": "2027-04-02",
+        "bookable_end": "2027-04-02",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fae2285ec72ba2b602a2d",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-04-09",
+        "date_to": "2027-04-09",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fae2285ec72ba2b602a30",
+        "bookable_start": "2027-04-09",
+        "bookable_end": "2027-04-09",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fae9585ec72ba2b602c77",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-04-16",
+        "date_to": "2027-04-16",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fae9585ec72ba2b602c7a",
+        "bookable_start": "2027-04-16",
+        "bookable_end": "2027-04-16",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1faf00fa945c6189038d02",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-04-23",
+        "date_to": "2027-04-23",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1faf00fa945c6189038d06",
+        "bookable_start": "2027-04-23",
+        "bookable_end": "2027-04-23",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1faf6885ec72ba2b60320e",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-04-30",
+        "date_to": "2027-04-30",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1faf6885ec72ba2b603211",
+        "bookable_start": "2027-04-30",
+        "bookable_end": "2027-04-30",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fb0b6ce907469294679d5",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-05-07",
+        "date_to": "2027-05-07",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fb0b6ce907469294679d8",
+        "bookable_start": "2027-05-07",
+        "bookable_end": "2027-05-07",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fb112ce90746929467e3b",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-05-14",
+        "date_to": "2027-05-14",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fb113ce90746929467e3d",
+        "bookable_start": "2027-05-14",
+        "bookable_end": "2027-05-14",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fb179ce90746929468180",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-05-21",
+        "date_to": "2027-05-21",
+        "locations": [
+          "N.N."
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fb17ace90746929468183",
+        "bookable_start": "2027-05-21",
+        "bookable_end": "2027-05-21",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fb26ece90746929468a5e",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-05-28",
+        "date_to": "2027-05-28",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fb26ece90746929468a60",
+        "bookable_start": "2027-05-28",
+        "bookable_end": "2027-05-28",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fb2d6ce90746929468eda",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-06-04",
+        "date_to": "2027-06-04",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fb2d6ce90746929468ee0",
+        "bookable_start": "2027-06-04",
+        "bookable_end": "2027-06-04",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fb33785ec72ba2b606b0f",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-06-11",
+        "date_to": "2027-06-11",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fb33785ec72ba2b606b11",
+        "bookable_start": "2027-06-11",
+        "bookable_end": "2027-06-11",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fb394ce907469294693dd",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-06-18",
+        "date_to": "2027-06-18",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fb394ce907469294693df",
+        "bookable_start": "2027-06-18",
+        "bookable_end": "2027-06-18",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fb3f8fa945c61890408eb",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-06-25",
+        "date_to": "2027-06-25",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fb3f8fa945c61890408ed",
+        "bookable_start": "2027-06-25",
+        "bookable_end": "2027-06-25",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fb481ce9074692946a409",
+        "number": null,
+        "title": "Samstagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-03-13",
+        "date_to": "2027-03-13",
+        "locations": [
+          "N.N"
+        ],
+        "description": "-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fb481ce9074692946a40c",
+        "bookable_start": "2027-03-13",
+        "bookable_end": "2027-03-13",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fb4e0ce9074692946a81d",
+        "number": null,
+        "title": "Samstagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-04-17",
+        "date_to": "2027-04-17",
+        "locations": [
+          "N.N"
+        ],
+        "description": "-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fb4e0ce9074692946a81f",
+        "bookable_start": "2027-04-17",
+        "bookable_end": "2027-04-17",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fb54dfa945c6189041f34",
+        "number": null,
+        "title": "Samstagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-05-29",
+        "date_to": "2027-05-29",
+        "locations": [
+          "N.N"
+        ],
+        "description": "-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fb54dfa945c6189041f36",
+        "bookable_start": "2027-05-29",
+        "bookable_end": "2027-05-29",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fb5b9ce9074692946b019",
+        "number": null,
+        "title": "Samstagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-06-19",
+        "date_to": "2027-06-19",
+        "locations": [
+          "N.N"
+        ],
+        "description": "-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fb5b9ce9074692946b01b",
+        "bookable_start": "2027-06-19",
+        "bookable_end": "2027-06-19",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fb639ce9074692946b472",
+        "number": null,
+        "title": "In-Between-Gruppe Sonntagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-03-21",
+        "date_to": "2027-03-21",
+        "locations": [
+          "N.N"
+        ],
+        "description": "ND\n\n-Anmeldung erorderlich-",
+        "bookable_id": "6b1fb639ce9074692946b474",
+        "bookable_start": "2027-03-21",
+        "bookable_end": "2027-03-21",
+        "free_places": 10,
+        "max_places": 10,
+        "bookable_places": 10,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fb6c0ce9074692946b739",
+        "number": null,
+        "title": "In-Between-Gruppe Sonntagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
         "date_from": "2027-06-06",
         "date_to": "2027-06-06",
         "locations": [
-          "wird noch festgelegt"
+          "N.N"
         ],
-        "description": "",
-        "bookable_id": "6b1eca7b4d29782e06c4e322",
+        "description": "ND\n\n-Anmeldung erorderlich-",
+        "bookable_id": "6b1fb6c0ce9074692946b73b",
         "bookable_start": "2027-06-06",
         "bookable_end": "2027-06-06",
+        "free_places": 10,
+        "max_places": 10,
+        "bookable_places": 10,
+        "waitlist_active": true,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6b1fb93dce9074692946d202",
+        "number": null,
+        "title": "Mittwochswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2027-04-21",
+        "date_to": "2027-04-21",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fb93dce9074692946d204",
+        "bookable_start": "2027-04-21",
+        "bookable_end": "2027-04-21",
         "free_places": null,
         "max_places": null,
         "bookable_places": null,
@@ -124,22 +684,24 @@
         "bookable_canceled": false
       },
       {
-        "id": "6b1ecadc75ed44c7c692f334",
+        "id": "6b1fb9b1fa945c618904634d",
         "number": null,
-        "title": "Klettersonntag Juli",
+        "title": "Mittwochswanderung",
         "type": "TOUR",
         "canceled": false,
         "cancel_reason": null,
-        "categories": [],
-        "date_from": "2027-07-04",
-        "date_to": "2027-07-04",
-        "locations": [
-          "wird noch festgelegt"
+        "categories": [
+          "Wandern"
         ],
-        "description": "",
-        "bookable_id": "6b1ecadc75ed44c7c692f337",
-        "bookable_start": "2027-07-04",
-        "bookable_end": "2027-07-04",
+        "date_from": "2027-05-19",
+        "date_to": "2027-05-19",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fb9b1fa945c618904634f",
+        "bookable_start": "2027-05-19",
+        "bookable_end": "2027-05-19",
         "free_places": null,
         "max_places": null,
         "bookable_places": null,
@@ -147,598 +709,124 @@
         "bookable_canceled": false
       },
       {
-        "id": "6b1ecba34d29782e06c4e830",
+        "id": "6b1fba1185ec72ba2b60ab17",
         "number": null,
-        "title": "Klettersonntag Oktober",
+        "title": "Mittwochswanderung",
         "type": "TOUR",
         "canceled": false,
         "cancel_reason": null,
-        "categories": [],
-        "date_from": "2027-10-03",
-        "date_to": "2027-10-03",
-        "locations": [
-          "wird noch festgelegt"
+        "categories": [
+          "Wandern"
         ],
-        "description": "",
-        "bookable_id": "6b1ecba34d29782e06c4e832",
-        "bookable_start": "2027-10-03",
-        "bookable_end": "2027-10-03",
+        "date_from": "2027-06-16",
+        "date_to": "2027-06-16",
+        "locations": [
+          "N.N"
+        ],
+        "description": "N.N\n-Anmeldung nicht erforderlich-",
+        "bookable_id": "6b1fba1185ec72ba2b60ab19",
+        "bookable_start": "2027-06-16",
+        "bookable_end": "2027-06-16",
         "free_places": null,
         "max_places": null,
         "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1ecbd6db7e90e8f1730c4e",
-        "number": null,
-        "title": "Klettersonntag November",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [],
-        "date_from": "2027-11-07",
-        "date_to": "2027-11-07",
-        "locations": [
-          "wird noch festgelegt"
-        ],
-        "description": "",
-        "bookable_id": "6b1ecbd7db7e90e8f1730c50",
-        "bookable_start": "2027-11-07",
-        "bookable_end": "2027-11-07",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1ecc05db7e90e8f1730e76",
-        "number": null,
-        "title": "Klettersonntag Dezember",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [],
-        "date_from": "2027-12-05",
-        "date_to": "2027-12-05",
-        "locations": [
-          "wird noch festgelegt"
-        ],
-        "description": "",
-        "bookable_id": "6b1ecc05db7e90e8f1730e78",
-        "bookable_start": "2027-12-05",
-        "bookable_end": "2027-12-05",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1ecce575ed44c7c692fad8",
-        "number": null,
-        "title": "Anklettern am Battert",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Klettern"
-        ],
-        "date_from": "2027-03-19",
-        "date_to": "2027-03-21",
-        "locations": [
-          "Wiedenbachhütte"
-        ],
-        "description": "Traditionelles Anklettern am Battert oberhalb von Baden-Baden. Die Veranstaltung findet bei jeder Witterung statt. Übernachtet, gekocht und gequatscht wird auf der Wiedenbachhütte.\nAnforderungen: Vorstieg V, eigenverantwortliches Klettern, Umgang mit mobilen Sicherungsgeräten\nAnzahlung: 20 Euro",
-        "bookable_id": "6b1ecce575ed44c7c692fadb",
-        "bookable_start": "2027-03-19",
-        "bookable_end": "2027-03-21",
-        "free_places": 20,
-        "max_places": 20,
-        "bookable_places": 20,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1ecea475ed44c7c69301fd",
-        "number": null,
-        "title": "Klettern am Battert und Kochen auf der Wiedenbachhütte",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Klettern"
-        ],
-        "date_from": "2027-04-16",
-        "date_to": "2027-04-18",
-        "locations": [
-          "Wiedenbachhütte"
-        ],
-        "description": "Übernachtung auf der Wiedenbachhütte. Abends wird gemeinsam gekocht. Die Lebensmittelkosten werden auf alle Personen aufgeteilt.\nAnforderungen: Kletterkönnen Vorstieg, alpin 5; Kenntnisse im Umgang mit mobilen Sicherungen.\nBereitschaft und Können, den hoffentlich hochwertigen Essensplan gemeinsam auszuarbeiten und umzusetzen. Nichts für Vegetarier*innen oder Veganer*innen.",
-        "bookable_id": "6b1ecea475ed44c7c69301ff",
-        "bookable_start": "2027-04-16",
-        "bookable_end": "2027-04-18",
-        "free_places": 7,
-        "max_places": 7,
-        "bookable_places": 7,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1ecfad4d29782e06c50fd4",
-        "number": null,
-        "title": "Klettertreff Arco",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Klettern"
-        ],
-        "date_from": "2027-05-22",
-        "date_to": "2027-06-05",
-        "locations": [
-          "Arco"
-        ],
-        "description": "Offener Klettertreff in Arco, keine organisierte Tour. Standort ist der Campingplatz Arco Prabi. Dieser muss selbst reserviert werden.",
-        "bookable_id": "6b1ecfad4d29782e06c50fd6",
-        "bookable_start": "2027-05-22",
-        "bookable_end": "2027-06-05",
-        "free_places": 20,
-        "max_places": 20,
-        "bookable_places": 20,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1ed0d875ed44c7c6931cc7",
-        "number": null,
-        "title": "Klettern in Albbruck im Südschwarzwald",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Klettern"
-        ],
-        "date_from": "2027-06-25",
-        "date_to": "2027-06-27",
-        "locations": [
-          "Albbruck"
-        ],
-        "description": "Anforderungen: Vorstieg V+\n\nÜbernachtung im Gasthaus zum Bahnhöfle",
-        "bookable_id": "6b1ed0d875ed44c7c6931cc9",
-        "bookable_start": "2027-06-25",
-        "bookable_end": "2027-06-27",
-        "free_places": 8,
-        "max_places": 8,
-        "bookable_places": 8,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1ed14775ed44c7c6931e6b",
-        "number": null,
-        "title": "Klettern im Donautal",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Klettern"
-        ],
-        "date_from": "2027-07-16",
-        "date_to": "2027-07-18",
-        "locations": [
-          "Donautal"
-        ],
-        "description": "Ein- und Mehrseillängenklettern\nUnterkunft noch offen\nAnforderungen: Vorstieg V, Eigenverantwortliches Klettern, Umgang mit mobilen Sicherungsgeräten",
-        "bookable_id": "6b1ed14775ed44c7c6931e6d",
-        "bookable_start": "2027-07-16",
-        "bookable_end": "2027-07-18",
-        "free_places": 0,
-        "max_places": 0,
-        "bookable_places": 0,
         "waitlist_active": true,
         "bookable_canceled": false
       }
     ],
-    "removed": [],
+    "removed": [
+      {
+        "id": "6a918f403c8ac3a04abf8260",
+        "number": null,
+        "title": "Freitagswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2026-12-11",
+        "date_to": "2026-12-11",
+        "locations": [
+          "Heidelberg Hbf. S 1"
+        ],
+        "description": "Haltestelle Neckargemünd-Altstadt, Bockfelsenhütte, Rainbach, Neckarsteinach,\n Abschlusseinkehr im Gasthaus \"Zum Schwanen\" in Neckarsteinach  um13:00 Uhr\n7 Km; 94 Hm; Gehzeit ca. 2,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 09:55 Uhr S 1 Richtung Osterburken\nWanderführer: Bodo\n -Anmeldung für Schlusseinkehr unbedingt erforderlich- bis 04.12.2026!",
+        "bookable_id": null,
+        "bookable_start": "",
+        "bookable_end": "",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": null,
+        "bookable_canceled": false
+      }
+    ],
     "modified": [
       {
-        "id": "69bc39ac9daefa4fefc1ab22",
+        "id": "6b17f55d2af6b7c1aac15675",
         "changed_fields": [
-          "bookable_id",
-          "bookable_end",
           "free_places",
-          "bookable_start",
-          "max_places",
-          "waitlist_active",
           "bookable_places"
         ],
         "changes": {
-          "bookable_id": {
-            "from": "69bc39ad9daefa4fefc1ab7b",
-            "to": null
-          },
-          "bookable_end": {
-            "from": "2026-12-13",
-            "to": ""
-          },
           "free_places": {
-            "from": 17,
-            "to": null
-          },
-          "bookable_start": {
-            "from": "2026-12-13",
-            "to": ""
-          },
-          "max_places": {
-            "from": 18,
-            "to": null
-          },
-          "waitlist_active": {
-            "from": true,
-            "to": null
+            "from": 6,
+            "to": 5
           },
           "bookable_places": {
-            "from": 17,
-            "to": null
+            "from": 6,
+            "to": 5
           }
         },
         "current": {
-          "id": "69bc39ac9daefa4fefc1ab22",
-          "number": "261213FAM_G001",
-          "title": "Eislaufen (Jahresabschluss)",
-          "type": "TOUR",
+          "id": "6b17f55d2af6b7c1aac15675",
+          "number": "2027AUS_016",
+          "title": "Grundkurs Hochtouren (Tierberglihütte)",
+          "type": "COURSE",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
-            "Familienbergsteigen"
+            "Ausbildungskurse",
+            "Bergsteigen"
           ],
-          "date_from": "2026-12-13",
-          "date_to": "2026-12-13",
+          "date_from": "2027-07-18",
+          "date_to": "2027-07-22",
           "locations": [
-            "Alpenverein Heidelberg, Harbigweg 20, 69124 Heidelberg"
+            "Tierberglihütte SAC"
           ],
-          "description": "Kinder ab 7 Jahren.\n\nDer genaue Veranstaltungsort wird noch bekannt gegeben.\n\nVerantwortung liegt bei teilnehmenden Familien.",
-          "bookable_id": null,
-          "bookable_start": "",
-          "bookable_end": "",
-          "free_places": null,
-          "max_places": null,
-          "bookable_places": null,
-          "waitlist_active": null,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "69bc39ac9daefa4fefc1ab22",
-          "number": "261213FAM_G001",
-          "title": "Eislaufen (Jahresabschluss)",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Familienbergsteigen"
-          ],
-          "date_from": "2026-12-13",
-          "date_to": "2026-12-13",
-          "locations": [
-            "Alpenverein Heidelberg, Harbigweg 20, 69124 Heidelberg"
-          ],
-          "description": "Kinder ab 7 Jahren.\n\nDer genaue Veranstaltungsort wird noch bekannt gegeben.\n\nVerantwortung liegt bei teilnehmenden Familien.",
-          "bookable_id": "69bc39ad9daefa4fefc1ab7b",
-          "bookable_start": "2026-12-13",
-          "bookable_end": "2026-12-13",
-          "free_places": 17,
-          "max_places": 18,
-          "bookable_places": 17,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6a9193623c8ac3a04abfb5f1",
-        "changed_fields": [
-          "description"
-        ],
-        "changes": {
-          "description": {
-            "from": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08: 13 Uhr S3 nach Mannheim, weiter 08: 39 mit RE 1 nach KL.\n-Anmeldung nicht erforderlich-",
-            "to": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr keine Kartenzahlung!)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08: 13 Uhr S3 nach Mannheim, weiter 08: 39 mit RE 1 nach KL.\n-Anmeldung nicht erforderlich-"
-          }
-        },
-        "current": {
-          "id": "6a9193623c8ac3a04abfb5f1",
-          "number": null,
-          "title": "Samstagswanderung",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Wandern"
-          ],
-          "date_from": "2026-12-19",
-          "date_to": "2026-12-19",
-          "locations": [
-            "Heidelberg Hbf S 3"
-          ],
-          "description": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr keine Kartenzahlung!)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08: 13 Uhr S3 nach Mannheim, weiter 08: 39 mit RE 1 nach KL.\n-Anmeldung nicht erforderlich-",
-          "bookable_id": "6a9193633c8ac3a04abfb5f3",
-          "bookable_start": "2026-12-19",
-          "bookable_end": "2026-12-19",
-          "free_places": null,
-          "max_places": null,
-          "bookable_places": null,
+          "description": "Ausbildungsziel: Vermittlung von Kenntnissen und Fähigkeiten, die eine selbständige Planung und Durchführung von leichten Hochtouren im vergletscherten Gelände ermöglichen. Hierfür bietet das Gebiet rund um die Tierberglihütte (2.795m) am Sustenpass ideale Möglichkeiten. Wenn es Wetter und Verhältnisse zulassen, werden wir das Gelernte auf Ausbildungstouren anwenden. Sustenhorn, Gwächtenhorn,  Vorderer Tierberg, ... \n\nOrt: Tierberglihütte (Susten/Schweiz)\n\nInhalte: Seil-, Knoten- und Sicherungstechnik, Gehen in Seilschaft und am Fixseil / Geländerseil, Abbremsen von Stürzen im Firn, Steigeisen- und Pickeltechniken, Legen von Fixpunkten in Eis und Firn, Spaltenbergung, Orientierung mit Karte und Kompass, Tourenplanung, Ausrüstungs- und Materialkunde, Wetterkunde, alpine Gefahren und Erste Hilfe.\n  \nAnforderungen: \nGrundkurs Bergsteigen oder entsprechende selbst erworbene Kenntnisse und Fähigkeiten, Seil- und Sicherungstechnik, \nBegehen von Wanderwegen (T3-T4). \ngute Kondition, uns erwarten Aufstiege mit Gepäck bis 1.000 Hm, Gesamttourendauer bis 8 h.\nMitgliedschaft im Alpenverein.\nab 18 Jahre\n\nAusbildungsstandort: Tierberglihütte (2.795), 4 Nächte\n\nAusrüstung: Bergsteigerschutzhelm, bed. steigeisenfeste Bergschuhe, Hüftgurt, AlpinTuber (Reverso, ATC Guide, etc.), 3x HMS-Karabiner, Prusikschlingen, Bandschlingen, Pickel, Steigeisen,  2 Expresschlingen, optional Klemmgeräte (Friends, Camalots, etc.), Klemmkeilentferner, weiteres bei der Vorbesprechung.\n\nVorbesprechung: Mittwoch, 02.06.2027 um 18:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). Die Teilnahme an der Vorbesprechung ist verpflichtend.\nWir werden schauen, ob Schuhe und Steigeisen zusammen passen, den richtigen Pickel raussuchen und eine Demo der Spaltenbergung zeigen, damit ihr seht, wie das Material auf der Materialliste zum Einsatz kommt.\n\nAusbildungsleitung: Jürgen Stroh, Georg Bauer\nLiteratur: DAV Alpenvereinskarte  1 : 25 000\nAlpin-Lehrplan Band 2a: Klettern; Sicherung, Ausrüstung\nAlpin-Lehrplan Band 3: Hochtouren, Eisklettern\nAlpin-Lehrplan Band 5: Sicherheit am Berg, Ausrüstung und Sicherung \nAlpin-Lehrplan Band 6: Wetter und Orientierung\n\nAnreise: gemeinsame Anreise mit dem DAV Bus  \nmax. Teilnehmerzahl: 8 (2 Teams à 4+1)\nKursgebühr (ermäßigt) (Fremdsektion): 200.00 EUR (150.00 EUR)(250.00)\nDie Kosten für die Unterkunft mit HP sind in der Kursgebühr nicht enthalten und müssen vor Ort selbst gezahlt werden\nAnmeldeschluss: 31.05.2027",
+          "bookable_id": "6b17f55d2af6b7c1aac15679",
+          "bookable_start": "2027-07-18",
+          "bookable_end": "2027-07-22",
+          "free_places": 5,
+          "max_places": 10,
+          "bookable_places": 5,
           "waitlist_active": true,
           "bookable_canceled": false
         },
         "previous": {
-          "id": "6a9193623c8ac3a04abfb5f1",
-          "number": null,
-          "title": "Samstagswanderung",
-          "type": "TOUR",
+          "id": "6b17f55d2af6b7c1aac15675",
+          "number": "2027AUS_016",
+          "title": "Grundkurs Hochtouren (Tierberglihütte)",
+          "type": "COURSE",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
-            "Wandern"
+            "Ausbildungskurse",
+            "Bergsteigen"
           ],
-          "date_from": "2026-12-19",
-          "date_to": "2026-12-19",
+          "date_from": "2027-07-18",
+          "date_to": "2027-07-22",
           "locations": [
-            "Heidelberg Hbf S 3"
+            "Tierberglihütte SAC"
           ],
-          "description": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08: 13 Uhr S3 nach Mannheim, weiter 08: 39 mit RE 1 nach KL.\n-Anmeldung nicht erforderlich-",
-          "bookable_id": "6a9193633c8ac3a04abfb5f3",
-          "bookable_start": "2026-12-19",
-          "bookable_end": "2026-12-19",
-          "free_places": null,
-          "max_places": null,
-          "bookable_places": null,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6aa90738cfc93993cbc62e95",
-        "changed_fields": [
-          "bookable_id",
-          "bookable_end",
-          "free_places",
-          "bookable_start",
-          "max_places",
-          "waitlist_active",
-          "bookable_places"
-        ],
-        "changes": {
-          "bookable_id": {
-            "from": "6aa90738cfc93993cbc62e98",
-            "to": null
-          },
-          "bookable_end": {
-            "from": "2026-12-13",
-            "to": ""
-          },
-          "free_places": {
-            "from": 0,
-            "to": null
-          },
-          "bookable_start": {
-            "from": "2026-12-13",
-            "to": ""
-          },
-          "max_places": {
-            "from": 4,
-            "to": null
-          },
-          "waitlist_active": {
-            "from": true,
-            "to": null
-          },
-          "bookable_places": {
-            "from": 0,
-            "to": null
-          }
-        },
-        "current": {
-          "id": "6aa90738cfc93993cbc62e95",
-          "number": "261213-1B_004",
-          "title": "ECO: 13.12.2026-1 Sportwanderung im Odenwald",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Sportwandern"
-          ],
-          "date_from": "2026-12-13",
-          "date_to": "2026-12-13",
-          "locations": [
-            "Odenwald"
-          ],
-          "description": "Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 4\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": null,
-          "bookable_start": "",
-          "bookable_end": "",
-          "free_places": null,
-          "max_places": null,
-          "bookable_places": null,
-          "waitlist_active": null,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6aa90738cfc93993cbc62e95",
-          "number": "261213-1B_004",
-          "title": "ECO: 13.12.2026-1 Sportwanderung im Odenwald",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Sportwandern"
-          ],
-          "date_from": "2026-12-13",
-          "date_to": "2026-12-13",
-          "locations": [
-            "Odenwald"
-          ],
-          "description": "Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 4\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": "6aa90738cfc93993cbc62e98",
-          "bookable_start": "2026-12-13",
-          "bookable_end": "2026-12-13",
-          "free_places": 0,
-          "max_places": 4,
-          "bookable_places": 0,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6aa907f60364f6427737aae7",
-        "changed_fields": [
-          "bookable_id",
-          "bookable_end",
-          "free_places",
-          "bookable_start",
-          "max_places",
-          "waitlist_active",
-          "bookable_places"
-        ],
-        "changes": {
-          "bookable_id": {
-            "from": "6aa907f60364f6427737aae9",
-            "to": null
-          },
-          "bookable_end": {
-            "from": "2026-12-13",
-            "to": ""
-          },
-          "free_places": {
-            "from": 1,
-            "to": null
-          },
-          "bookable_start": {
-            "from": "2026-12-13",
-            "to": ""
-          },
-          "max_places": {
-            "from": 5,
-            "to": null
-          },
-          "waitlist_active": {
-            "from": true,
-            "to": null
-          },
-          "bookable_places": {
-            "from": 1,
-            "to": null
-          }
-        },
-        "current": {
-          "id": "6aa907f60364f6427737aae7",
-          "number": "261213-2B_005",
-          "title": "ECO: 13.12.2026-2 Sportwanderung im Odenwald für Frühaussteiger",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Sportwandern"
-          ],
-          "date_from": "2026-12-13",
-          "date_to": "2026-12-13",
-          "locations": [
-            "Odenwald"
-          ],
-          "description": "Diese Tour eignet sich als Einstiegstour. Sie endet nach ca. 20 - 23 km. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden). Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine mindestens 20 - 23km lange Wanderung mit ca. 500 - 900 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": null,
-          "bookable_start": "",
-          "bookable_end": "",
-          "free_places": null,
-          "max_places": null,
-          "bookable_places": null,
-          "waitlist_active": null,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6aa907f60364f6427737aae7",
-          "number": "261213-2B_005",
-          "title": "ECO: 13.12.2026-2 Sportwanderung im Odenwald für Frühaussteiger",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Sportwandern"
-          ],
-          "date_from": "2026-12-13",
-          "date_to": "2026-12-13",
-          "locations": [
-            "Odenwald"
-          ],
-          "description": "Diese Tour eignet sich als Einstiegstour. Sie endet nach ca. 20 - 23 km. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden). Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine mindestens 20 - 23km lange Wanderung mit ca. 500 - 900 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": "6aa907f60364f6427737aae9",
-          "bookable_start": "2026-12-13",
-          "bookable_end": "2026-12-13",
-          "free_places": 1,
-          "max_places": 5,
-          "bookable_places": 1,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6af88024f3f2ec8874254303",
-        "changed_fields": [
-          "description"
-        ],
-        "changes": {
-          "description": {
-            "from": "Fürth, Wallpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n16 Km; 470 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
-            "to": "Brombach, Wallpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n13 Km; 435 Hm; Gehzeit ca. 4Std.\nAbfahrt Heidelberg Hauptbahnhof 09:26 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-"
-          }
-        },
-        "current": {
-          "id": "6af88024f3f2ec8874254303",
-          "number": null,
-          "title": "Samstagswanderung, 2. Weihnachtsfeiertag",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Wandern"
-          ],
-          "date_from": "2026-12-26",
-          "date_to": "2026-12-26",
-          "locations": [
-            "Heidelberg Hbf RB 68"
-          ],
-          "description": "Brombach, Wallpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n13 Km; 435 Hm; Gehzeit ca. 4Std.\nAbfahrt Heidelberg Hauptbahnhof 09:26 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
-          "bookable_id": "6af88024f3f2ec8874254305",
-          "bookable_start": "2026-12-26",
-          "bookable_end": "2026-12-26",
-          "free_places": null,
-          "max_places": null,
-          "bookable_places": null,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6af88024f3f2ec8874254303",
-          "number": null,
-          "title": "Samstagswanderung, 2. Weihnachtsfeiertag",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Wandern"
-          ],
-          "date_from": "2026-12-26",
-          "date_to": "2026-12-26",
-          "locations": [
-            "Heidelberg Hbf RB 68"
-          ],
-          "description": "Fürth, Wallpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n16 Km; 470 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
-          "bookable_id": "6af88024f3f2ec8874254305",
-          "bookable_start": "2026-12-26",
-          "bookable_end": "2026-12-26",
-          "free_places": null,
-          "max_places": null,
-          "bookable_places": null,
+          "description": "Ausbildungsziel: Vermittlung von Kenntnissen und Fähigkeiten, die eine selbständige Planung und Durchführung von leichten Hochtouren im vergletscherten Gelände ermöglichen. Hierfür bietet das Gebiet rund um die Tierberglihütte (2.795m) am Sustenpass ideale Möglichkeiten. Wenn es Wetter und Verhältnisse zulassen, werden wir das Gelernte auf Ausbildungstouren anwenden. Sustenhorn, Gwächtenhorn,  Vorderer Tierberg, ... \n\nOrt: Tierberglihütte (Susten/Schweiz)\n\nInhalte: Seil-, Knoten- und Sicherungstechnik, Gehen in Seilschaft und am Fixseil / Geländerseil, Abbremsen von Stürzen im Firn, Steigeisen- und Pickeltechniken, Legen von Fixpunkten in Eis und Firn, Spaltenbergung, Orientierung mit Karte und Kompass, Tourenplanung, Ausrüstungs- und Materialkunde, Wetterkunde, alpine Gefahren und Erste Hilfe.\n  \nAnforderungen: \nGrundkurs Bergsteigen oder entsprechende selbst erworbene Kenntnisse und Fähigkeiten, Seil- und Sicherungstechnik, \nBegehen von Wanderwegen (T3-T4). \ngute Kondition, uns erwarten Aufstiege mit Gepäck bis 1.000 Hm, Gesamttourendauer bis 8 h.\nMitgliedschaft im Alpenverein.\nab 18 Jahre\n\nAusbildungsstandort: Tierberglihütte (2.795), 4 Nächte\n\nAusrüstung: Bergsteigerschutzhelm, bed. steigeisenfeste Bergschuhe, Hüftgurt, AlpinTuber (Reverso, ATC Guide, etc.), 3x HMS-Karabiner, Prusikschlingen, Bandschlingen, Pickel, Steigeisen,  2 Expresschlingen, optional Klemmgeräte (Friends, Camalots, etc.), Klemmkeilentferner, weiteres bei der Vorbesprechung.\n\nVorbesprechung: Mittwoch, 02.06.2027 um 18:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). Die Teilnahme an der Vorbesprechung ist verpflichtend.\nWir werden schauen, ob Schuhe und Steigeisen zusammen passen, den richtigen Pickel raussuchen und eine Demo der Spaltenbergung zeigen, damit ihr seht, wie das Material auf der Materialliste zum Einsatz kommt.\n\nAusbildungsleitung: Jürgen Stroh, Georg Bauer\nLiteratur: DAV Alpenvereinskarte  1 : 25 000\nAlpin-Lehrplan Band 2a: Klettern; Sicherung, Ausrüstung\nAlpin-Lehrplan Band 3: Hochtouren, Eisklettern\nAlpin-Lehrplan Band 5: Sicherheit am Berg, Ausrüstung und Sicherung \nAlpin-Lehrplan Band 6: Wetter und Orientierung\n\nAnreise: gemeinsame Anreise mit dem DAV Bus  \nmax. Teilnehmerzahl: 8 (2 Teams à 4+1)\nKursgebühr (ermäßigt) (Fremdsektion): 200.00 EUR (150.00 EUR)(250.00)\nDie Kosten für die Unterkunft mit HP sind in der Kursgebühr nicht enthalten und müssen vor Ort selbst gezahlt werden\nAnmeldeschluss: 31.05.2027",
+          "bookable_id": "6b17f55d2af6b7c1aac15679",
+          "bookable_start": "2027-07-18",
+          "bookable_end": "2027-07-22",
+          "free_places": 6,
+          "max_places": 10,
+          "bookable_places": 6,
           "waitlist_active": true,
           "bookable_canceled": false
         }
@@ -751,15 +839,41 @@
         ],
         "changes": {
           "free_places": {
-            "from": 8,
-            "to": 6
+            "from": 6,
+            "to": 5
           },
           "bookable_places": {
-            "from": 8,
-            "to": 6
+            "from": 6,
+            "to": 5
           }
         },
         "current": {
+          "id": "6b1bdf652e5a345023583ce7",
+          "number": "270124_B_007",
+          "title": "ECO: 24.01.2027 Sportwanderung im Odenwald",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Bergsteigen",
+            "Sportwandern"
+          ],
+          "date_from": "2027-01-24",
+          "date_to": "2027-01-24",
+          "locations": [
+            "Odenwald"
+          ],
+          "description": "ECO: 24.01.2027 Sportwanderung im Odenwald\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nAnforderung: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 9\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug oder Vereinsbus. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 15.01.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+          "bookable_id": "6b1bdf652e5a345023583ce9",
+          "bookable_start": "2027-01-24",
+          "bookable_end": "2027-01-24",
+          "free_places": 5,
+          "max_places": 9,
+          "bookable_places": 5,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
           "id": "6b1bdf652e5a345023583ce7",
           "number": "270124_B_007",
           "title": "ECO: 24.01.2027 Sportwanderung im Odenwald",
@@ -784,11 +898,28 @@
           "bookable_places": 6,
           "waitlist_active": true,
           "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6b1be45db6244196c4ce980e",
+        "changed_fields": [
+          "free_places",
+          "bookable_places"
+        ],
+        "changes": {
+          "free_places": {
+            "from": 2,
+            "to": 1
+          },
+          "bookable_places": {
+            "from": 2,
+            "to": 1
+          }
         },
-        "previous": {
-          "id": "6b1bdf652e5a345023583ce7",
-          "number": "270124_B_007",
-          "title": "ECO: 24.01.2027 Sportwanderung im Odenwald",
+        "current": {
+          "id": "6b1be45db6244196c4ce980e",
+          "number": "270214_B_008",
+          "title": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz",
           "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
@@ -796,18 +927,44 @@
             "Bergsteigen",
             "Sportwandern"
           ],
-          "date_from": "2027-01-24",
-          "date_to": "2027-01-24",
+          "date_from": "2027-02-14",
+          "date_to": "2027-02-14",
           "locations": [
-            "Odenwald"
+            "Nordpfalz"
           ],
-          "description": "ECO: 24.01.2027 Sportwanderung im Odenwald\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nAnforderung: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 9\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug oder Vereinsbus. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 15.01.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": "6b1bdf652e5a345023583ce9",
-          "bookable_start": "2027-01-24",
-          "bookable_end": "2027-01-24",
-          "free_places": 8,
-          "max_places": 9,
-          "bookable_places": 8,
+          "description": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\n\nAnforderung: \nFitness für eine etwa 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 4\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 05.02.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+          "bookable_id": "6b1be45db6244196c4ce9810",
+          "bookable_start": "2027-02-14",
+          "bookable_end": "2027-02-14",
+          "free_places": 1,
+          "max_places": 4,
+          "bookable_places": 1,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6b1be45db6244196c4ce980e",
+          "number": "270214_B_008",
+          "title": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz",
+          "type": "TOUR",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Bergsteigen",
+            "Sportwandern"
+          ],
+          "date_from": "2027-02-14",
+          "date_to": "2027-02-14",
+          "locations": [
+            "Nordpfalz"
+          ],
+          "description": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\n\nAnforderung: \nFitness für eine etwa 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 4\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 05.02.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+          "bookable_id": "6b1be45db6244196c4ce9810",
+          "bookable_start": "2027-02-14",
+          "bookable_end": "2027-02-14",
+          "free_places": 2,
+          "max_places": 4,
+          "bookable_places": 2,
           "waitlist_active": true,
           "bookable_canceled": false
         }
@@ -820,12 +977,12 @@
         ],
         "changes": {
           "free_places": {
-            "from": 5,
-            "to": 4
+            "from": 4,
+            "to": 3
           },
           "bookable_places": {
-            "from": 5,
-            "to": 4
+            "from": 4,
+            "to": 3
           }
         },
         "current": {
@@ -848,9 +1005,9 @@
           "bookable_id": "6b1bf2b304834a65d91bc67b",
           "bookable_start": "2027-03-14",
           "bookable_end": "2027-03-14",
-          "free_places": 4,
+          "free_places": 3,
           "max_places": 9,
-          "bookable_places": 4,
+          "bookable_places": 3,
           "waitlist_active": true,
           "bookable_canceled": false
         },
@@ -874,9 +1031,9 @@
           "bookable_id": "6b1bf2b304834a65d91bc67b",
           "bookable_start": "2027-03-14",
           "bookable_end": "2027-03-14",
-          "free_places": 5,
+          "free_places": 4,
           "max_places": 9,
-          "bookable_places": 5,
+          "bookable_places": 4,
           "waitlist_active": true,
           "bookable_canceled": false
         }
