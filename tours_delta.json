@@ -1,767 +1,227 @@
 {
-  "timestamp": "2026-12-14T23:45:07.825137+00:00",
-  "previous_timestamp": "2026-12-13T20:31:47.385400+00:00",
+  "timestamp": "2026-12-16T01:41:24.619846+00:00",
+  "previous_timestamp": "2026-12-14T23:45:07.812662+00:00",
   "summary": {
-    "added": 29,
-    "removed": 1,
+    "added": 0,
+    "removed": 0,
     "modified": 4
   },
   "changes": {
-    "added": [
-      {
-        "id": "6b1fa9e875ed44c7c698638e",
-        "number": null,
-        "title": "Mittwochswanderung, Senioren",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-04-07",
-        "date_to": "2027-04-07",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N.\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fa9e875ed44c7c6986390",
-        "bookable_start": "2027-04-07",
-        "bookable_end": "2027-04-07",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1faa75feffce5c5b44caad",
-        "number": null,
-        "title": "Mittwochswanderung, Senioren",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-05-05",
-        "date_to": "2027-05-05",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N.\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1faa75feffce5c5b44caaf",
-        "bookable_start": "2027-05-05",
-        "bookable_end": "2027-05-05",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1faae1db7e90e8f17ed905",
-        "number": null,
-        "title": "Mittwochswanderung, Senioren",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-06-02",
-        "date_to": "2027-06-02",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N.\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1faae1db7e90e8f17ed907",
-        "bookable_start": "2027-06-02",
-        "bookable_end": "2027-06-02",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fab77db7e90e8f17ee16f",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-03-05",
-        "date_to": "2027-03-05",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fab77db7e90e8f17ee171",
-        "bookable_start": "2027-03-05",
-        "bookable_end": "2027-03-05",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fabfffeffce5c5b44d531",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-03-12",
-        "date_to": "2027-03-12",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fabfffeffce5c5b44d534",
-        "bookable_start": "2027-03-12",
-        "bookable_end": "2027-03-12",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fac6fdb7e90e8f17eed5c",
-        "number": null,
-        "title": "Mittwochswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-03-17",
-        "date_to": "2027-03-17",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fac6fdb7e90e8f17eed5e",
-        "bookable_start": "2027-03-17",
-        "bookable_end": "2027-03-17",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fad4fdb7e90e8f17f024d",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-03-19",
-        "date_to": "2027-03-19",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fad4fdb7e90e8f17f024f",
-        "bookable_start": "2027-03-19",
-        "bookable_end": "2027-03-19",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fadb7fa945c61890380bb",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-04-02",
-        "date_to": "2027-04-02",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fadb7fa945c61890380be",
-        "bookable_start": "2027-04-02",
-        "bookable_end": "2027-04-02",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fae2285ec72ba2b602a2d",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-04-09",
-        "date_to": "2027-04-09",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fae2285ec72ba2b602a30",
-        "bookable_start": "2027-04-09",
-        "bookable_end": "2027-04-09",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fae9585ec72ba2b602c77",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-04-16",
-        "date_to": "2027-04-16",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fae9585ec72ba2b602c7a",
-        "bookable_start": "2027-04-16",
-        "bookable_end": "2027-04-16",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1faf00fa945c6189038d02",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-04-23",
-        "date_to": "2027-04-23",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1faf00fa945c6189038d06",
-        "bookable_start": "2027-04-23",
-        "bookable_end": "2027-04-23",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1faf6885ec72ba2b60320e",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-04-30",
-        "date_to": "2027-04-30",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1faf6885ec72ba2b603211",
-        "bookable_start": "2027-04-30",
-        "bookable_end": "2027-04-30",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb0b6ce907469294679d5",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-05-07",
-        "date_to": "2027-05-07",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fb0b6ce907469294679d8",
-        "bookable_start": "2027-05-07",
-        "bookable_end": "2027-05-07",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb112ce90746929467e3b",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-05-14",
-        "date_to": "2027-05-14",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fb113ce90746929467e3d",
-        "bookable_start": "2027-05-14",
-        "bookable_end": "2027-05-14",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb179ce90746929468180",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-05-21",
-        "date_to": "2027-05-21",
-        "locations": [
-          "N.N."
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fb17ace90746929468183",
-        "bookable_start": "2027-05-21",
-        "bookable_end": "2027-05-21",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb26ece90746929468a5e",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-05-28",
-        "date_to": "2027-05-28",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fb26ece90746929468a60",
-        "bookable_start": "2027-05-28",
-        "bookable_end": "2027-05-28",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb2d6ce90746929468eda",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-06-04",
-        "date_to": "2027-06-04",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fb2d6ce90746929468ee0",
-        "bookable_start": "2027-06-04",
-        "bookable_end": "2027-06-04",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb33785ec72ba2b606b0f",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-06-11",
-        "date_to": "2027-06-11",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fb33785ec72ba2b606b11",
-        "bookable_start": "2027-06-11",
-        "bookable_end": "2027-06-11",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb394ce907469294693dd",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-06-18",
-        "date_to": "2027-06-18",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fb394ce907469294693df",
-        "bookable_start": "2027-06-18",
-        "bookable_end": "2027-06-18",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb3f8fa945c61890408eb",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-06-25",
-        "date_to": "2027-06-25",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fb3f8fa945c61890408ed",
-        "bookable_start": "2027-06-25",
-        "bookable_end": "2027-06-25",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb481ce9074692946a409",
-        "number": null,
-        "title": "Samstagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-03-13",
-        "date_to": "2027-03-13",
-        "locations": [
-          "N.N"
-        ],
-        "description": "-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fb481ce9074692946a40c",
-        "bookable_start": "2027-03-13",
-        "bookable_end": "2027-03-13",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb4e0ce9074692946a81d",
-        "number": null,
-        "title": "Samstagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-04-17",
-        "date_to": "2027-04-17",
-        "locations": [
-          "N.N"
-        ],
-        "description": "-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fb4e0ce9074692946a81f",
-        "bookable_start": "2027-04-17",
-        "bookable_end": "2027-04-17",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb54dfa945c6189041f34",
-        "number": null,
-        "title": "Samstagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-05-29",
-        "date_to": "2027-05-29",
-        "locations": [
-          "N.N"
-        ],
-        "description": "-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fb54dfa945c6189041f36",
-        "bookable_start": "2027-05-29",
-        "bookable_end": "2027-05-29",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb5b9ce9074692946b019",
-        "number": null,
-        "title": "Samstagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-06-19",
-        "date_to": "2027-06-19",
-        "locations": [
-          "N.N"
-        ],
-        "description": "-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fb5b9ce9074692946b01b",
-        "bookable_start": "2027-06-19",
-        "bookable_end": "2027-06-19",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb639ce9074692946b472",
-        "number": null,
-        "title": "In-Between-Gruppe Sonntagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-03-21",
-        "date_to": "2027-03-21",
-        "locations": [
-          "N.N"
-        ],
-        "description": "ND\n\n-Anmeldung erorderlich-",
-        "bookable_id": "6b1fb639ce9074692946b474",
-        "bookable_start": "2027-03-21",
-        "bookable_end": "2027-03-21",
-        "free_places": 10,
-        "max_places": 10,
-        "bookable_places": 10,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb6c0ce9074692946b739",
-        "number": null,
-        "title": "In-Between-Gruppe Sonntagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-06-06",
-        "date_to": "2027-06-06",
-        "locations": [
-          "N.N"
-        ],
-        "description": "ND\n\n-Anmeldung erorderlich-",
-        "bookable_id": "6b1fb6c0ce9074692946b73b",
-        "bookable_start": "2027-06-06",
-        "bookable_end": "2027-06-06",
-        "free_places": 10,
-        "max_places": 10,
-        "bookable_places": 10,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb93dce9074692946d202",
-        "number": null,
-        "title": "Mittwochswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-04-21",
-        "date_to": "2027-04-21",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fb93dce9074692946d204",
-        "bookable_start": "2027-04-21",
-        "bookable_end": "2027-04-21",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fb9b1fa945c618904634d",
-        "number": null,
-        "title": "Mittwochswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-05-19",
-        "date_to": "2027-05-19",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fb9b1fa945c618904634f",
-        "bookable_start": "2027-05-19",
-        "bookable_end": "2027-05-19",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      },
-      {
-        "id": "6b1fba1185ec72ba2b60ab17",
-        "number": null,
-        "title": "Mittwochswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2027-06-16",
-        "date_to": "2027-06-16",
-        "locations": [
-          "N.N"
-        ],
-        "description": "N.N\n-Anmeldung nicht erforderlich-",
-        "bookable_id": "6b1fba1185ec72ba2b60ab19",
-        "bookable_start": "2027-06-16",
-        "bookable_end": "2027-06-16",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": true,
-        "bookable_canceled": false
-      }
-    ],
-    "removed": [
-      {
-        "id": "6a918f403c8ac3a04abf8260",
-        "number": null,
-        "title": "Freitagswanderung",
-        "type": "TOUR",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Wandern"
-        ],
-        "date_from": "2026-12-11",
-        "date_to": "2026-12-11",
-        "locations": [
-          "Heidelberg Hbf. S 1"
-        ],
-        "description": "Haltestelle Neckargemünd-Altstadt, Bockfelsenhütte, Rainbach, Neckarsteinach,\n Abschlusseinkehr im Gasthaus \"Zum Schwanen\" in Neckarsteinach  um13:00 Uhr\n7 Km; 94 Hm; Gehzeit ca. 2,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 09:55 Uhr S 1 Richtung Osterburken\nWanderführer: Bodo\n -Anmeldung für Schlusseinkehr unbedingt erforderlich- bis 04.12.2026!",
-        "bookable_id": null,
-        "bookable_start": "",
-        "bookable_end": "",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": null,
-        "bookable_canceled": false
-      }
-    ],
+    "added": [],
+    "removed": [],
     "modified": [
+      {
+        "id": "6acc66ed67344b53bb164e12",
+        "changed_fields": [
+          "free_places",
+          "bookable_places",
+          "max_places"
+        ],
+        "changes": {
+          "free_places": {
+            "from": 0,
+            "to": 3
+          },
+          "bookable_places": {
+            "from": 0,
+            "to": 3
+          },
+          "max_places": {
+            "from": 12,
+            "to": 16
+          }
+        },
+        "current": {
+          "id": "6acc66ed67344b53bb164e12",
+          "number": "2027AUS_005",
+          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
+          "type": "COURSE",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Ausbildungskurse",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-01-07",
+          "date_to": "2027-01-13",
+          "locations": [
+            "Deutscher Alpenverein Sektion Heidelberg"
+          ],
+          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
+          "bookable_id": "6acc66ed67344b53bb164e14",
+          "bookable_start": "2027-01-07",
+          "bookable_end": "2027-01-13",
+          "free_places": 3,
+          "max_places": 16,
+          "bookable_places": 3,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6acc66ed67344b53bb164e12",
+          "number": "2027AUS_005",
+          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
+          "type": "COURSE",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Ausbildungskurse",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-01-07",
+          "date_to": "2027-01-13",
+          "locations": [
+            "Deutscher Alpenverein Sektion Heidelberg"
+          ],
+          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
+          "bookable_id": "6acc66ed67344b53bb164e14",
+          "bookable_start": "2027-01-07",
+          "bookable_end": "2027-01-13",
+          "free_places": 0,
+          "max_places": 12,
+          "bookable_places": 0,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6acc683b59257517ccaf6699",
+        "changed_fields": [
+          "free_places",
+          "bookable_places"
+        ],
+        "changes": {
+          "free_places": {
+            "from": 9,
+            "to": 8
+          },
+          "bookable_places": {
+            "from": 9,
+            "to": 8
+          }
+        },
+        "current": {
+          "id": "6acc683b59257517ccaf6699",
+          "number": "2027AUS_006",
+          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
+          "type": "COURSE",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Ausbildungskurse",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-02-10",
+          "date_to": "2027-02-17",
+          "locations": [
+            "Deutscher Alpenverein Sektion Heidelberg"
+          ],
+          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
+          "bookable_id": "6acc683b59257517ccaf669f",
+          "bookable_start": "2027-02-10",
+          "bookable_end": "2027-02-17",
+          "free_places": 8,
+          "max_places": 12,
+          "bookable_places": 8,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6acc683b59257517ccaf6699",
+          "number": "2027AUS_006",
+          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
+          "type": "COURSE",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Ausbildungskurse",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-02-10",
+          "date_to": "2027-02-17",
+          "locations": [
+            "Deutscher Alpenverein Sektion Heidelberg"
+          ],
+          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
+          "bookable_id": "6acc683b59257517ccaf669f",
+          "bookable_start": "2027-02-10",
+          "bookable_end": "2027-02-17",
+          "free_places": 9,
+          "max_places": 12,
+          "bookable_places": 9,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6ad1d2da108f1685efc3b8de",
+        "changed_fields": [
+          "free_places",
+          "bookable_places"
+        ],
+        "changes": {
+          "free_places": {
+            "from": 4,
+            "to": 5
+          },
+          "bookable_places": {
+            "from": 4,
+            "to": 5
+          }
+        },
+        "current": {
+          "id": "6ad1d2da108f1685efc3b8de",
+          "number": "2027AUS_011",
+          "title": "Theorie Kurs Skitouren Planung (2 Abende)",
+          "type": "COURSE",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Ausbildungskurse",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-01-12",
+          "date_to": "2027-01-19",
+          "locations": [
+            "Deutscher Alpenverein Sektion Heidelberg"
+          ],
+          "description": "Touren-Planung: Sicher und strukturiert in den Winter\nWer im Winter abseits der präparierten Pisten unterwegs sein möchte, trägt ein hohes Maß an Eigenverantwortung. Die Tourenplanung ist kein starres Konzept, sondern ein dynamischer Prozess, der zu Hause am Schreibtisch beginnt und erst mit der sicheren Rückkehr im Tal endet.\nDas Ziel dieses Theorie-Kurses ist es, euch die 10 Basics der klassischen Tourenplanung näherzubringen und euch praxisnah zu zeigen, wie ihr Gefahrenzonen bereits im Vorfeld strukturiert entschärft.\nVoraussetzungen für die Teilnahme:\nInterpretation des Lawinenlageberichts (LLB)\nErste Erfahrung im Umgang mit analogem und/oder digitalem Kartenmaterial\nVerwandle Risiken in planbare Herausforderungen – melde dich an und werde fit für den Winter abseits der Piste!\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Tourenplanung\nDauer: 2 Abende ab 18:00 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, kleiner Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 10\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
+          "bookable_id": "6ad1d2da108f1685efc3b8e0",
+          "bookable_start": "2027-01-12",
+          "bookable_end": "2027-01-19",
+          "free_places": 5,
+          "max_places": 10,
+          "bookable_places": 5,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6ad1d2da108f1685efc3b8de",
+          "number": "2027AUS_011",
+          "title": "Theorie Kurs Skitouren Planung (2 Abende)",
+          "type": "COURSE",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Ausbildungskurse",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-01-12",
+          "date_to": "2027-01-19",
+          "locations": [
+            "Deutscher Alpenverein Sektion Heidelberg"
+          ],
+          "description": "Touren-Planung: Sicher und strukturiert in den Winter\nWer im Winter abseits der präparierten Pisten unterwegs sein möchte, trägt ein hohes Maß an Eigenverantwortung. Die Tourenplanung ist kein starres Konzept, sondern ein dynamischer Prozess, der zu Hause am Schreibtisch beginnt und erst mit der sicheren Rückkehr im Tal endet.\nDas Ziel dieses Theorie-Kurses ist es, euch die 10 Basics der klassischen Tourenplanung näherzubringen und euch praxisnah zu zeigen, wie ihr Gefahrenzonen bereits im Vorfeld strukturiert entschärft.\nVoraussetzungen für die Teilnahme:\nInterpretation des Lawinenlageberichts (LLB)\nErste Erfahrung im Umgang mit analogem und/oder digitalem Kartenmaterial\nVerwandle Risiken in planbare Herausforderungen – melde dich an und werde fit für den Winter abseits der Piste!\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Tourenplanung\nDauer: 2 Abende ab 18:00 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, kleiner Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 10\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
+          "bookable_id": "6ad1d2da108f1685efc3b8e0",
+          "bookable_start": "2027-01-12",
+          "bookable_end": "2027-01-19",
+          "free_places": 4,
+          "max_places": 10,
+          "bookable_places": 4,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
       {
         "id": "6b17f55d2af6b7c1aac15675",
         "changed_fields": [
@@ -770,12 +230,12 @@
         ],
         "changes": {
           "free_places": {
-            "from": 6,
-            "to": 5
+            "from": 5,
+            "to": 4
           },
           "bookable_places": {
-            "from": 6,
-            "to": 5
+            "from": 5,
+            "to": 4
           }
         },
         "current": {
@@ -798,242 +258,35 @@
           "bookable_id": "6b17f55d2af6b7c1aac15679",
           "bookable_start": "2027-07-18",
           "bookable_end": "2027-07-22",
-          "free_places": 5,
-          "max_places": 10,
-          "bookable_places": 5,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6b17f55d2af6b7c1aac15675",
-          "number": "2027AUS_016",
-          "title": "Grundkurs Hochtouren (Tierberglihütte)",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Bergsteigen"
-          ],
-          "date_from": "2027-07-18",
-          "date_to": "2027-07-22",
-          "locations": [
-            "Tierberglihütte SAC"
-          ],
-          "description": "Ausbildungsziel: Vermittlung von Kenntnissen und Fähigkeiten, die eine selbständige Planung und Durchführung von leichten Hochtouren im vergletscherten Gelände ermöglichen. Hierfür bietet das Gebiet rund um die Tierberglihütte (2.795m) am Sustenpass ideale Möglichkeiten. Wenn es Wetter und Verhältnisse zulassen, werden wir das Gelernte auf Ausbildungstouren anwenden. Sustenhorn, Gwächtenhorn,  Vorderer Tierberg, ... \n\nOrt: Tierberglihütte (Susten/Schweiz)\n\nInhalte: Seil-, Knoten- und Sicherungstechnik, Gehen in Seilschaft und am Fixseil / Geländerseil, Abbremsen von Stürzen im Firn, Steigeisen- und Pickeltechniken, Legen von Fixpunkten in Eis und Firn, Spaltenbergung, Orientierung mit Karte und Kompass, Tourenplanung, Ausrüstungs- und Materialkunde, Wetterkunde, alpine Gefahren und Erste Hilfe.\n  \nAnforderungen: \nGrundkurs Bergsteigen oder entsprechende selbst erworbene Kenntnisse und Fähigkeiten, Seil- und Sicherungstechnik, \nBegehen von Wanderwegen (T3-T4). \ngute Kondition, uns erwarten Aufstiege mit Gepäck bis 1.000 Hm, Gesamttourendauer bis 8 h.\nMitgliedschaft im Alpenverein.\nab 18 Jahre\n\nAusbildungsstandort: Tierberglihütte (2.795), 4 Nächte\n\nAusrüstung: Bergsteigerschutzhelm, bed. steigeisenfeste Bergschuhe, Hüftgurt, AlpinTuber (Reverso, ATC Guide, etc.), 3x HMS-Karabiner, Prusikschlingen, Bandschlingen, Pickel, Steigeisen,  2 Expresschlingen, optional Klemmgeräte (Friends, Camalots, etc.), Klemmkeilentferner, weiteres bei der Vorbesprechung.\n\nVorbesprechung: Mittwoch, 02.06.2027 um 18:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). Die Teilnahme an der Vorbesprechung ist verpflichtend.\nWir werden schauen, ob Schuhe und Steigeisen zusammen passen, den richtigen Pickel raussuchen und eine Demo der Spaltenbergung zeigen, damit ihr seht, wie das Material auf der Materialliste zum Einsatz kommt.\n\nAusbildungsleitung: Jürgen Stroh, Georg Bauer\nLiteratur: DAV Alpenvereinskarte  1 : 25 000\nAlpin-Lehrplan Band 2a: Klettern; Sicherung, Ausrüstung\nAlpin-Lehrplan Band 3: Hochtouren, Eisklettern\nAlpin-Lehrplan Band 5: Sicherheit am Berg, Ausrüstung und Sicherung \nAlpin-Lehrplan Band 6: Wetter und Orientierung\n\nAnreise: gemeinsame Anreise mit dem DAV Bus  \nmax. Teilnehmerzahl: 8 (2 Teams à 4+1)\nKursgebühr (ermäßigt) (Fremdsektion): 200.00 EUR (150.00 EUR)(250.00)\nDie Kosten für die Unterkunft mit HP sind in der Kursgebühr nicht enthalten und müssen vor Ort selbst gezahlt werden\nAnmeldeschluss: 31.05.2027",
-          "bookable_id": "6b17f55d2af6b7c1aac15679",
-          "bookable_start": "2027-07-18",
-          "bookable_end": "2027-07-22",
-          "free_places": 6,
-          "max_places": 10,
-          "bookable_places": 6,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6b1bdf652e5a345023583ce7",
-        "changed_fields": [
-          "free_places",
-          "bookable_places"
-        ],
-        "changes": {
-          "free_places": {
-            "from": 6,
-            "to": 5
-          },
-          "bookable_places": {
-            "from": 6,
-            "to": 5
-          }
-        },
-        "current": {
-          "id": "6b1bdf652e5a345023583ce7",
-          "number": "270124_B_007",
-          "title": "ECO: 24.01.2027 Sportwanderung im Odenwald",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Bergsteigen",
-            "Sportwandern"
-          ],
-          "date_from": "2027-01-24",
-          "date_to": "2027-01-24",
-          "locations": [
-            "Odenwald"
-          ],
-          "description": "ECO: 24.01.2027 Sportwanderung im Odenwald\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nAnforderung: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 9\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug oder Vereinsbus. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 15.01.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": "6b1bdf652e5a345023583ce9",
-          "bookable_start": "2027-01-24",
-          "bookable_end": "2027-01-24",
-          "free_places": 5,
-          "max_places": 9,
-          "bookable_places": 5,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6b1bdf652e5a345023583ce7",
-          "number": "270124_B_007",
-          "title": "ECO: 24.01.2027 Sportwanderung im Odenwald",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Bergsteigen",
-            "Sportwandern"
-          ],
-          "date_from": "2027-01-24",
-          "date_to": "2027-01-24",
-          "locations": [
-            "Odenwald"
-          ],
-          "description": "ECO: 24.01.2027 Sportwanderung im Odenwald\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nAnforderung: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 9\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug oder Vereinsbus. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 15.01.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": "6b1bdf652e5a345023583ce9",
-          "bookable_start": "2027-01-24",
-          "bookable_end": "2027-01-24",
-          "free_places": 6,
-          "max_places": 9,
-          "bookable_places": 6,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6b1be45db6244196c4ce980e",
-        "changed_fields": [
-          "free_places",
-          "bookable_places"
-        ],
-        "changes": {
-          "free_places": {
-            "from": 2,
-            "to": 1
-          },
-          "bookable_places": {
-            "from": 2,
-            "to": 1
-          }
-        },
-        "current": {
-          "id": "6b1be45db6244196c4ce980e",
-          "number": "270214_B_008",
-          "title": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Bergsteigen",
-            "Sportwandern"
-          ],
-          "date_from": "2027-02-14",
-          "date_to": "2027-02-14",
-          "locations": [
-            "Nordpfalz"
-          ],
-          "description": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\n\nAnforderung: \nFitness für eine etwa 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 4\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 05.02.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": "6b1be45db6244196c4ce9810",
-          "bookable_start": "2027-02-14",
-          "bookable_end": "2027-02-14",
-          "free_places": 1,
-          "max_places": 4,
-          "bookable_places": 1,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6b1be45db6244196c4ce980e",
-          "number": "270214_B_008",
-          "title": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Bergsteigen",
-            "Sportwandern"
-          ],
-          "date_from": "2027-02-14",
-          "date_to": "2027-02-14",
-          "locations": [
-            "Nordpfalz"
-          ],
-          "description": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\n\nAnforderung: \nFitness für eine etwa 34 km lange Wanderung mit ca. 1.200 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 4\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 05.02.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": "6b1be45db6244196c4ce9810",
-          "bookable_start": "2027-02-14",
-          "bookable_end": "2027-02-14",
-          "free_places": 2,
-          "max_places": 4,
-          "bookable_places": 2,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6b1bf2b304834a65d91bc679",
-        "changed_fields": [
-          "free_places",
-          "bookable_places"
-        ],
-        "changes": {
-          "free_places": {
-            "from": 4,
-            "to": 3
-          },
-          "bookable_places": {
-            "from": 4,
-            "to": 3
-          }
-        },
-        "current": {
-          "id": "6b1bf2b304834a65d91bc679",
-          "number": "270314_B_010",
-          "title": "ECO: 14.03.2027 Sportwanderung in der Pfalz",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Bergsteigen",
-            "Sportwandern"
-          ],
-          "date_from": "2027-03-14",
-          "date_to": "2027-03-14",
-          "locations": [
-            "Pfalz"
-          ],
-          "description": "ECO: 14.03.2027 Sportwanderung in der Pfalz\n\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\nAnforderung: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm im Aufstiegmit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 9\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 05.03.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": "6b1bf2b304834a65d91bc67b",
-          "bookable_start": "2027-03-14",
-          "bookable_end": "2027-03-14",
-          "free_places": 3,
-          "max_places": 9,
-          "bookable_places": 3,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6b1bf2b304834a65d91bc679",
-          "number": "270314_B_010",
-          "title": "ECO: 14.03.2027 Sportwanderung in der Pfalz",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Bergsteigen",
-            "Sportwandern"
-          ],
-          "date_from": "2027-03-14",
-          "date_to": "2027-03-14",
-          "locations": [
-            "Pfalz"
-          ],
-          "description": "ECO: 14.03.2027 Sportwanderung in der Pfalz\n\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nEs ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\nAnforderung: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm im Aufstiegmit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 9\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnmeldeschluss: Fr, 05.03.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": "6b1bf2b304834a65d91bc67b",
-          "bookable_start": "2027-03-14",
-          "bookable_end": "2027-03-14",
           "free_places": 4,
-          "max_places": 9,
+          "max_places": 10,
           "bookable_places": 4,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6b17f55d2af6b7c1aac15675",
+          "number": "2027AUS_016",
+          "title": "Grundkurs Hochtouren (Tierberglihütte)",
+          "type": "COURSE",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Ausbildungskurse",
+            "Bergsteigen"
+          ],
+          "date_from": "2027-07-18",
+          "date_to": "2027-07-22",
+          "locations": [
+            "Tierberglihütte SAC"
+          ],
+          "description": "Ausbildungsziel: Vermittlung von Kenntnissen und Fähigkeiten, die eine selbständige Planung und Durchführung von leichten Hochtouren im vergletscherten Gelände ermöglichen. Hierfür bietet das Gebiet rund um die Tierberglihütte (2.795m) am Sustenpass ideale Möglichkeiten. Wenn es Wetter und Verhältnisse zulassen, werden wir das Gelernte auf Ausbildungstouren anwenden. Sustenhorn, Gwächtenhorn,  Vorderer Tierberg, ... \n\nOrt: Tierberglihütte (Susten/Schweiz)\n\nInhalte: Seil-, Knoten- und Sicherungstechnik, Gehen in Seilschaft und am Fixseil / Geländerseil, Abbremsen von Stürzen im Firn, Steigeisen- und Pickeltechniken, Legen von Fixpunkten in Eis und Firn, Spaltenbergung, Orientierung mit Karte und Kompass, Tourenplanung, Ausrüstungs- und Materialkunde, Wetterkunde, alpine Gefahren und Erste Hilfe.\n  \nAnforderungen: \nGrundkurs Bergsteigen oder entsprechende selbst erworbene Kenntnisse und Fähigkeiten, Seil- und Sicherungstechnik, \nBegehen von Wanderwegen (T3-T4). \ngute Kondition, uns erwarten Aufstiege mit Gepäck bis 1.000 Hm, Gesamttourendauer bis 8 h.\nMitgliedschaft im Alpenverein.\nab 18 Jahre\n\nAusbildungsstandort: Tierberglihütte (2.795), 4 Nächte\n\nAusrüstung: Bergsteigerschutzhelm, bed. steigeisenfeste Bergschuhe, Hüftgurt, AlpinTuber (Reverso, ATC Guide, etc.), 3x HMS-Karabiner, Prusikschlingen, Bandschlingen, Pickel, Steigeisen,  2 Expresschlingen, optional Klemmgeräte (Friends, Camalots, etc.), Klemmkeilentferner, weiteres bei der Vorbesprechung.\n\nVorbesprechung: Mittwoch, 02.06.2027 um 18:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). Die Teilnahme an der Vorbesprechung ist verpflichtend.\nWir werden schauen, ob Schuhe und Steigeisen zusammen passen, den richtigen Pickel raussuchen und eine Demo der Spaltenbergung zeigen, damit ihr seht, wie das Material auf der Materialliste zum Einsatz kommt.\n\nAusbildungsleitung: Jürgen Stroh, Georg Bauer\nLiteratur: DAV Alpenvereinskarte  1 : 25 000\nAlpin-Lehrplan Band 2a: Klettern; Sicherung, Ausrüstung\nAlpin-Lehrplan Band 3: Hochtouren, Eisklettern\nAlpin-Lehrplan Band 5: Sicherheit am Berg, Ausrüstung und Sicherung \nAlpin-Lehrplan Band 6: Wetter und Orientierung\n\nAnreise: gemeinsame Anreise mit dem DAV Bus  \nmax. Teilnehmerzahl: 8 (2 Teams à 4+1)\nKursgebühr (ermäßigt) (Fremdsektion): 200.00 EUR (150.00 EUR)(250.00)\nDie Kosten für die Unterkunft mit HP sind in der Kursgebühr nicht enthalten und müssen vor Ort selbst gezahlt werden\nAnmeldeschluss: 31.05.2027",
+          "bookable_id": "6b17f55d2af6b7c1aac15679",
+          "bookable_start": "2027-07-18",
+          "bookable_end": "2027-07-22",
+          "free_places": 5,
+          "max_places": 10,
+          "bookable_places": 5,
           "waitlist_active": true,
           "bookable_canceled": false
         }

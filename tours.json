@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T23:45:07.812662+00:00",
+  "timestamp": "2026-12-16T01:41:24.606630+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
   "tour_count": 142,
   "tours": [
@@ -1329,9 +1329,9 @@
       "bookable_id": "6acc66ed67344b53bb164e14",
       "bookable_start": "2027-01-07",
       "bookable_end": "2027-01-13",
-      "free_places": 0,
-      "max_places": 12,
-      "bookable_places": 0,
+      "free_places": 3,
+      "max_places": 16,
+      "bookable_places": 3,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1355,9 +1355,9 @@
       "bookable_id": "6acc683b59257517ccaf669f",
       "bookable_start": "2027-02-10",
       "bookable_end": "2027-02-17",
-      "free_places": 9,
+      "free_places": 8,
       "max_places": 12,
-      "bookable_places": 9,
+      "bookable_places": 8,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1511,9 +1511,9 @@
       "bookable_id": "6ad1d2da108f1685efc3b8e0",
       "bookable_start": "2027-01-12",
       "bookable_end": "2027-01-19",
-      "free_places": 4,
+      "free_places": 5,
       "max_places": 10,
-      "bookable_places": 4,
+      "bookable_places": 5,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -2390,9 +2390,9 @@
       "bookable_id": "6b17f55d2af6b7c1aac15679",
       "bookable_start": "2027-07-18",
       "bookable_end": "2027-07-22",
-      "free_places": 5,
+      "free_places": 4,
       "max_places": 10,
-      "bookable_places": 5,
+      "bookable_places": 4,
       "waitlist_active": true,
       "bookable_canceled": false
     },
