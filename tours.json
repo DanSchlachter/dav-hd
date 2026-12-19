@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T11:42:43.808918+00:00",
+  "timestamp": "2026-12-19T11:10:24.512222+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
   "tour_count": 142,
   "tours": [
@@ -945,13 +945,13 @@
         "Heidelberg Hbf RB 68"
       ],
       "description": "Grasellenbach, Gassbachtal, Windräder, Walpurskapelle, Unterostern, Reichelsheim, Gumpen (Schlusseinkehr)\n15 Km; 200 Hm; Gehzeit ca. 4  Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
-      "bookable_id": "6a918f913c8ac3a04abf87da",
-      "bookable_start": "2026-12-18",
-      "bookable_end": "2026-12-18",
+      "bookable_id": null,
+      "bookable_start": "",
+      "bookable_end": "",
       "free_places": null,
       "max_places": null,
       "bookable_places": null,
-      "waitlist_active": true,
+      "waitlist_active": null,
       "bookable_canceled": false
     },
     {
@@ -1048,9 +1048,9 @@
       "bookable_id": "6a9193ffc28f2b6de7df0637",
       "bookable_start": "2026-12-20",
       "bookable_end": "2026-12-20",
-      "free_places": 4,
+      "free_places": 3,
       "max_places": 10,
-      "bookable_places": 4,
+      "bookable_places": 3,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1277,9 +1277,9 @@
       "bookable_id": "6acbed1459257517ccaed3fc",
       "bookable_start": "2027-02-19",
       "bookable_end": "2027-02-22",
-      "free_places": 2,
+      "free_places": 1,
       "max_places": 6,
-      "bookable_places": 2,
+      "bookable_places": 1,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1564,7 +1564,7 @@
       "free_places": 0,
       "max_places": 0,
       "bookable_places": 0,
-      "waitlist_active": true,
+      "waitlist_active": false,
       "bookable_canceled": false
     },
     {
@@ -1983,9 +1983,9 @@
       "date_from": "2027-01-08",
       "date_to": "2027-01-08",
       "locations": [
-        "N.N"
+        "Heidelberg Hbf, Bus 34"
       ],
-      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "description": "Wilhelmsfeld, Eichelberg, Weinheim (Schlusseinkehr).\n16 km, 250 Hm, 5 Std. Gehzeit.\nAbfahrt HD Hbf , 08:46 - Bus 34 Richtung Heiligkreuzsteinach.\n-Anmeldung nicht erforderlich-",
       "bookable_id": "6b0d29e0fe00510b31b41c51",
       "bookable_start": "2027-01-08",
       "bookable_end": "2027-01-08",
