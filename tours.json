@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T11:10:24.512222+00:00",
+  "timestamp": "2026-12-20T11:18:37.497424+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
   "tour_count": 142,
   "tours": [
@@ -1020,13 +1020,13 @@
         "Heidelberg Hbf S 3"
       ],
       "description": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr keine Kartenzahlung!)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08: 13 Uhr S3 nach Mannheim, weiter 08: 39 mit RE 1 nach KL.\n-Anmeldung nicht erforderlich-",
-      "bookable_id": "6a9193633c8ac3a04abfb5f3",
-      "bookable_start": "2026-12-19",
-      "bookable_end": "2026-12-19",
+      "bookable_id": null,
+      "bookable_start": "",
+      "bookable_end": "",
       "free_places": null,
       "max_places": null,
       "bookable_places": null,
-      "waitlist_active": true,
+      "waitlist_active": null,
       "bookable_canceled": false
     },
     {
@@ -1329,9 +1329,9 @@
       "bookable_id": "6acc66ed67344b53bb164e14",
       "bookable_start": "2027-01-07",
       "bookable_end": "2027-01-13",
-      "free_places": 2,
+      "free_places": 1,
       "max_places": 16,
-      "bookable_places": 2,
+      "bookable_places": 1,
       "waitlist_active": true,
       "bookable_canceled": false
     },
