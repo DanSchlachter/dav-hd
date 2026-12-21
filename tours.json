@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T11:18:37.497424+00:00",
+  "timestamp": "2026-12-21T13:43:02.164503+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
   "tour_count": 142,
   "tours": [
@@ -1045,13 +1045,13 @@
         "Heidelberg Hbf. S 3"
       ],
       "description": "Wanderung im Pfälzerwald rund um Neustadt\nAbfahrt Heidelberg Hauptbahnhof 08:13 Uhr S 3 nach Mannheim.\nRucksackverpflegung",
-      "bookable_id": "6a9193ffc28f2b6de7df0637",
-      "bookable_start": "2026-12-20",
-      "bookable_end": "2026-12-20",
-      "free_places": 3,
-      "max_places": 10,
-      "bookable_places": 3,
-      "waitlist_active": true,
+      "bookable_id": null,
+      "bookable_start": "",
+      "bookable_end": "",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": null,
       "bookable_canceled": false
     },
     {
@@ -1251,9 +1251,9 @@
       "bookable_id": "6acbeba267344b53bb15ba40",
       "bookable_start": "2027-01-15",
       "bookable_end": "2027-01-18",
-      "free_places": 1,
+      "free_places": 2,
       "max_places": 6,
-      "bookable_places": 1,
+      "bookable_places": 2,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -2164,9 +2164,9 @@
       "bookable_id": "6b0d2edccc3cf5740067d240",
       "bookable_start": "2027-01-24",
       "bookable_end": "2027-01-24",
-      "free_places": 10,
+      "free_places": 9,
       "max_places": 10,
-      "bookable_places": 10,
+      "bookable_places": 9,
       "waitlist_active": true,
       "bookable_canceled": false
     },
