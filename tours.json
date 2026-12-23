@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-22T13:05:50.040064+00:00",
+  "timestamp": "2026-12-23T12:49:17.383533+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
-  "tour_count": 142,
+  "tour_count": 145,
   "tours": [
     {
       "id": "69a854c02d4becde2f9ba537",
@@ -2033,9 +2033,9 @@
       "date_from": "2027-01-15",
       "date_to": "2027-01-15",
       "locations": [
-        "N.N."
+        "Heidelberg Hbf. S 1"
       ],
-      "description": "N.N.\n-Anmeldung nicht erforderlich-",
+      "description": "Weidenthal, Schwarzsohl, Hochspeyer (Schlusseinkehr)\n15,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:04 Uhr S 1 Richtung Homburg\n-Anmeldung nicht erforderlich-",
       "bookable_id": "6b0d2b0bfe00510b31b42386",
       "bookable_start": "2027-01-15",
       "bookable_end": "2027-01-15",
@@ -3554,6 +3554,82 @@
       "free_places": null,
       "max_places": null,
       "bookable_places": null,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b29405f8173d5363b166706",
+      "number": "270310_B_011",
+      "title": "ECO- Skiwandern in der weiten Fjelllandschaft rund um Venabu (Norwegen) 10.3-21.3.2027",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Bergsteigen",
+        "Skibergsteigen"
+      ],
+      "date_from": "2027-03-10",
+      "date_to": "2027-03-21",
+      "locations": [
+        "Ringebu, Norwegen"
+      ],
+      "description": "ECO- Skiwandern in der weiten Fjelllandschaft rund um Venabu (Norwegen) 10.3-21.3.2027\nWir reisen gemeinsam umweltfreundlich mit öffentlichen Verkehrsmitteln nach Ringebu, nördlich von Lillehammer in Norwegen. Unser Ausgangspunkt ist Venabu: Dort können wir bei Bedarf Fjell-Skiausrüstung ausleihen und unsere Lebensmittel für die Tour einkaufen.\nVon hier aus unternehmen wir abwechslungsreiche Skiwanderungen – darunter auch Mehrtagestouren zu zwei Selbstversorgerhütten (mit Lebensmittelverkauf), auf denen wir jeweils zwei Nächte verbringen. Unterwegs folgen wir sowohl gespurten Loipen als auch eigenen Spuren durch das unberührte Gelände und auf aussichtsreiche Gipfel. Wir wollen keine Höhenmeterrekorde aufstellen, sondern uns bewusst Zeit nehmen, die Stille und Weite der offenen Fjelllandschaft zu genießen. Zum Abschluss werden wir einen Tag wir in Oslo verbringen.\nAnforderungen & Hinweise:\nTechnik: Erfahrung im Langlauf und sicheres Bewegen auf Ski auch außerhalb gespurter Loipen (im unverspurten Schnee und bei leichten Abfahrten). Hinweis: Dies ist eine Skiwandertour mit Backcountry-/Fjellski, keine alpine Skitour.\nKondition: Ausdauer für Tagesetappen von 15–20 km und 300–500 Höhenmetern (teilweise mit Gepäck für die Hüttenübernachtungen).\nTeilnehmerzahl: Aufgrund der begrenzten Hüttenkapazitäten ist die Zahl der Teilnehmenden auf maximal 4 Personen begrenzt.\nHinweis zur Anmeldung:\nDiese Tour wird grundsätzlich als Warteliste geführt, auch wenn noch Plätze verfügbar sind!\nDie Teilnahme wird vom Tourenleiter individuell bestätigt, wobei die für die Tour erforderliche Erfahrung und Eignung berücksichtigt werden. Bitte nehmt nach der Anmeldung selbstständig Kontakt mit dem Tourenleiter auf.",
+      "bookable_id": "6b29405f8173d5363b166708",
+      "bookable_start": "2027-03-10",
+      "bookable_end": "2027-03-21",
+      "free_places": 3,
+      "max_places": 4,
+      "bookable_places": 3,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b2af3a4d4fe792dd74dd2cd",
+      "number": "270124SKI_Free2",
+      "title": "Skifahren im freien Gelände für Fortgeschrittene Freeride / Führungstour",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Skibergsteigen"
+      ],
+      "date_from": "2027-01-24",
+      "date_to": "2027-01-28",
+      "locations": [
+        "Ulmer Hütte"
+      ],
+      "description": "Hinweis zur Anmeldung:\nDiese Tour wird grundsätzlich als Warteliste geführt, auch wenn noch Plätze verfügbar sind!\n\nDie Teilnahme wird vom Tourenleiter individuell bestätigt, wobei die für die Tour erforderliche Erfahrung und Eignung berücksichtigt werden. Bitte nehmt nach der Anmeldung selbstständig Kontakt mit dem Tourenleiter auf.\n\nOrt: Arlberg, Ulmer Hütte, https://www.ulmerhuette.at/\nDie Hütte liegt mitten im Skigebiet Arlberg.\nDas Gepäck kann man entweder selber über den Skilift mitnehmen, oder es gibt einen\nGepäcklift, den wir am ersten Tag nutzen können.\nDer Preis beträgt 112 € (plus 4 € Ortstaxe) pro Tag und Person im 4-Bett Zimmer mit HP,\nin Summe 464 €.\n\nTechnische Fähigkeiten:\nFlüssiges Kurvenfahren in paralleler Skistellung in unpräpariertem und mittelsteilem Gelände\nerfolgte Teilnahme an einem \"LVS-Training Einführung\" bzw. gute Kenntnisse im Umgang mit der\nLVS-Ausrüstung.\nKonditionelle Fähigkeiten:\nDurchschnittliche Sportlichkeit und Ausdauer.\nKursziel:\nKurvenfahren in paralleler Skistellung bei unterschiedlichen Schneearten und in steilerem\nGelände. Wir werden möglichst viel Zeit außerhalb der Pisten im freien Gelände verbringen. Je\nnach Schneelage und Verhältnissen ist fast alles über Lifte zu erreichen, aber wir können auch\nkurze Aufstiege mit Fellen einbauen.\nKursinhalt:\nAnpassung an unterschiedliche Situationen\nFür alle, die ihr Können abseits gesicherter Pisten perfektionieren wollen - auch bei\nunterschiedlichen Schneeverhältnissen und in steilerem Gelände.\n- Befahren von steilerem Gelände\n- Tempo- und Spurwahl selbst treffen\n- sportlich-dynamische und rhythmisch-fließende Fahrweise im steileren Gelände und bei\nunterschiedlichen Schneearten anwenden und trainieren\n- Geländebeurteilung, auch im Hinblick auf die Lawinensituation\nmax. Teilnehmerzahl: 5\nVorbesprechung: per Telefon obligatorisch.\nAusrüstung: Tourenski, Steigfelle, Harscheisen. Teleskopstöcke, Skihelm, LVS Gerät, Sonde,\nevtl. Lawinenairbag.\nKosten: bei Anmeldung ist die volle Gebühr zu bezahlen.\nDie Hütte gewährt keine Rückzahlung bei Stornierung. Sollte ein Teilnehmer\nausfallen, muss er sich selbst um einen Ersatz bemühen.\nArlberg Skipässe werden von den Teilnehmern vor Ort gekauft.\n\nLeitung: Herbert Lederer; 0171 3085395",
+      "bookable_id": "6b2af3a5d4fe792dd74dd2cf",
+      "bookable_start": "2027-01-24",
+      "bookable_end": "2027-01-28",
+      "free_places": 0,
+      "max_places": 0,
+      "bookable_places": 0,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b2af59dee564d89475d49fd",
+      "number": "270120SKI_Free1",
+      "title": "Skifahren im freien Gelände für Fortgeschrittene Freeride / Führungstour",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Skibergsteigen"
+      ],
+      "date_from": "2027-02-20",
+      "date_to": "2027-02-24",
+      "locations": [
+        "Zug, Hotel Almrösle"
+      ],
+      "description": "Hinweis zur Anmeldung:\nDiese Tour wird grundsätzlich als Warteliste geführt, auch wenn noch Plätze verfügbar sind!\n\nDie Teilnahme wird vom Tourenleiter individuell bestätigt, wobei die für die Tour erforderliche Erfahrung und Eignung berücksichtigt werden. Bitte nehmt nach der Anmeldung selbstständig Kontakt mit dem Tourenleiter auf.\n\nOrt: Arlberg, Zug, Hotel Almrösle\nDas Hotel liegt in einem Seitental von Lech mit direktem Einstieg in den Arlberger Ski-\nZirkus und verfügt über sehr schöne 2-Bett-Zimmer mit Frühstück und einem\nWellnessbereich.\nDer Preis beträgt 124 € (plus 5,30 € Ortstaxe) pro Tag und Person, in Summe 517,20 €.\nDer Lift ist vom Hotel aus bequem erreichbar.\nAbendessen können wir nach gemeinsamer Absprache in Zug oder Lech.\n\nTechnische Fähigkeiten:\nFlüssiges Kurvenfahren in paralleler Skistellung in unpräpariertem und mittelsteilem Gelände\nerfolgte Teilnahme an einem \"LVS-Training Einführung\" bzw. gute Kenntnisse im Umgang mit der\nLVS-Ausrüstung.\nKonditionelle Fähigkeiten:\nDurchschnittliche Sportlichkeit und Ausdauer.\nKursziel:\nKurvenfahren in paralleler Skistellung bei unterschiedlichen Schneearten und in steilerem\nGelände\nKursinhalt:\nAnpassung an unterschiedliche Situationen\nFür alle, die ihr Können abseits gesicherter Pisten perfektionieren wollen - auch bei\nunterschiedlichen Schneeverhältnissen und in steilerem Gelände.\n- Befahren von steilerem Gelände\n- Tempo- und Spurwahl selbst treffen\n- sportlich-dynamische und rhythmisch-fließende Fahrweise im steileren Gelände und bei\nunterschiedlichen Schneearten anwenden und trainieren\n- Geländebeurteilung, auch im Hinblick auf die Lawinensituation\nmax. Teilnehmerzahl: 5\nVorbesprechung: per Telefon, obligatorisch\nAusrüstung: Tourenski, Steigfelle, Harscheisen. Teleskopstöcke, Skihelm, LVS Gerät, Sonde,\nevtl. Lawinenairbag.\nKosten: bei Anmeldung ist die volle Hotelgebühr zu bezahlen.\nDas Hotel gewährt keine Rückzahlung bei Stornierung. Sollte ein Teilnehmer\nausfallen, muss er sich selbst um einen Ersatz bemühen.\nArlberg Skipässe werden von den Teilnehmern vor Ort gekauft.\n\nAnmeldeschluss: ca. 2 Wochen nach Ausschreibung, weil ich zügig die Zahlung an das Hotel\nleisten muss, damit die Zimmer nicht anderweitig vergeben werden.\n\nLeitung: Herbert Lederer; 0171 3085395",
+      "bookable_id": "6b2af59dee564d89475d49ff",
+      "bookable_start": "2027-02-20",
+      "bookable_end": "2027-02-24",
+      "free_places": 0,
+      "max_places": 0,
+      "bookable_places": 0,
       "waitlist_active": true,
       "bookable_canceled": false
     }
