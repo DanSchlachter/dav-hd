@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T12:49:17.383533+00:00",
+  "timestamp": "2026-12-24T12:54:27.640639+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
   "tour_count": 145,
   "tours": [
@@ -2416,9 +2416,9 @@
       "bookable_id": "6b1bdf652e5a345023583ce9",
       "bookable_start": "2027-01-24",
       "bookable_end": "2027-01-24",
-      "free_places": 2,
+      "free_places": 0,
       "max_places": 9,
-      "bookable_places": 2,
+      "bookable_places": 0,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -3610,7 +3610,7 @@
     },
     {
       "id": "6b2af59dee564d89475d49fd",
-      "number": "270120SKI_Free1",
+      "number": "2701220SKI_Free2",
       "title": "Skifahren im freien Gelände für Fortgeschrittene Freeride / Führungstour",
       "type": "TOUR",
       "canceled": false,
