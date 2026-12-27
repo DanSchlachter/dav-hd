@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-26T12:02:39.015370+00:00",
+  "timestamp": "2026-12-27T12:16:20.547142+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
-  "tour_count": 145,
+  "tour_count": 141,
   "tours": [
     {
       "id": "69a854c02d4becde2f9ba537",
@@ -930,56 +930,6 @@
       "bookable_canceled": false
     },
     {
-      "id": "6a918f913c8ac3a04abf87d8",
-      "number": null,
-      "title": "Freitagswanderung",
-      "type": "TOUR",
-      "canceled": false,
-      "cancel_reason": null,
-      "categories": [
-        "Wandern"
-      ],
-      "date_from": "2026-12-18",
-      "date_to": "2026-12-18",
-      "locations": [
-        "Heidelberg Hbf RB 68"
-      ],
-      "description": "Grasellenbach, Gassbachtal, Windräder, Walpurskapelle, Unterostern, Reichelsheim, Gumpen (Schlusseinkehr)\n15 Km; 200 Hm; Gehzeit ca. 4  Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
-      "bookable_id": null,
-      "bookable_start": "",
-      "bookable_end": "",
-      "free_places": null,
-      "max_places": null,
-      "bookable_places": null,
-      "waitlist_active": null,
-      "bookable_canceled": false
-    },
-    {
-      "id": "6a91919b3c8ac3a04abf9ffa",
-      "number": null,
-      "title": "Mittwochswanderung",
-      "type": "TOUR",
-      "canceled": false,
-      "cancel_reason": null,
-      "categories": [
-        "Wandern"
-      ],
-      "date_from": "2026-12-16",
-      "date_to": "2026-12-16",
-      "locations": [
-        "Heidelberg Hbf. RB 68"
-      ],
-      "description": "Bensheim Auerbach, Schloss Auerbach, Waldgasthaus \"Am Borstein\" (Einkehr), Fürstenlager, Bahnhof Auerbach.\n16 Km; 590 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:21 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
-      "bookable_id": null,
-      "bookable_start": "",
-      "bookable_end": "",
-      "free_places": null,
-      "max_places": null,
-      "bookable_places": null,
-      "waitlist_active": null,
-      "bookable_canceled": false
-    },
-    {
       "id": "6a91922dc28f2b6de7deff49",
       "number": null,
       "title": "Mittwochswanderung",
@@ -1005,21 +955,21 @@
       "bookable_canceled": false
     },
     {
-      "id": "6a9193623c8ac3a04abfb5f1",
-      "number": null,
-      "title": "Samstagswanderung",
+      "id": "6aa90738cfc93993cbc62e95",
+      "number": "261213-1B_004",
+      "title": "ECO: 13.12.2026-1 Sportwanderung im Odenwald",
       "type": "TOUR",
       "canceled": false,
       "cancel_reason": null,
       "categories": [
-        "Wandern"
+        "Sportwandern"
       ],
-      "date_from": "2026-12-19",
-      "date_to": "2026-12-19",
+      "date_from": "2026-12-13",
+      "date_to": "2026-12-13",
       "locations": [
-        "Heidelberg Hbf S 3"
+        "Odenwald"
       ],
-      "description": "KL-Rote Hohl, Mölschbach, Humberg, Betzenberg, Kaiserslautern (Schlusseinkehr keine Kartenzahlung!)\n18,5 Km; 400 Hm; Gehzeit ca. 4,5 Std.\nAbfahrt Heidelberg Hbf. 08: 13 Uhr S3 nach Mannheim, weiter 08: 39 mit RE 1 nach KL.\n-Anmeldung nicht erforderlich-",
+      "description": "Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 4\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
       "bookable_id": null,
       "bookable_start": "",
       "bookable_end": "",
@@ -1030,21 +980,21 @@
       "bookable_canceled": false
     },
     {
-      "id": "6a9193ffc28f2b6de7df0635",
-      "number": null,
-      "title": "In-Between-Gruppe Sonntagswanderung",
+      "id": "6aa907f60364f6427737aae7",
+      "number": "261213-2B_005",
+      "title": "ECO: 13.12.2026-2 Sportwanderung im Odenwald für Frühaussteiger",
       "type": "TOUR",
       "canceled": false,
       "cancel_reason": null,
       "categories": [
-        "Wandern"
+        "Sportwandern"
       ],
-      "date_from": "2026-12-20",
-      "date_to": "2026-12-20",
+      "date_from": "2026-12-13",
+      "date_to": "2026-12-13",
       "locations": [
-        "Heidelberg Hbf. S 3"
+        "Odenwald"
       ],
-      "description": "Wanderung im Pfälzerwald rund um Neustadt\nAbfahrt Heidelberg Hauptbahnhof 08:13 Uhr S 3 nach Mannheim.\nRucksackverpflegung",
+      "description": "Diese Tour eignet sich als Einstiegstour. Sie endet nach ca. 20 - 23 km. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden). Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine mindestens 20 - 23km lange Wanderung mit ca. 500 - 900 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
       "bookable_id": null,
       "bookable_start": "",
       "bookable_end": "",
@@ -1120,56 +1070,6 @@
         "Odenwald"
       ],
       "description": "Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 9\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 13.11.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-      "bookable_id": null,
-      "bookable_start": "",
-      "bookable_end": "",
-      "free_places": null,
-      "max_places": null,
-      "bookable_places": null,
-      "waitlist_active": null,
-      "bookable_canceled": false
-    },
-    {
-      "id": "6aa90738cfc93993cbc62e95",
-      "number": "261213-1B_004",
-      "title": "ECO: 13.12.2026-1 Sportwanderung im Odenwald",
-      "type": "TOUR",
-      "canceled": false,
-      "cancel_reason": null,
-      "categories": [
-        "Sportwandern"
-      ],
-      "date_from": "2026-12-13",
-      "date_to": "2026-12-13",
-      "locations": [
-        "Odenwald"
-      ],
-      "description": "Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 4\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-      "bookable_id": null,
-      "bookable_start": "",
-      "bookable_end": "",
-      "free_places": null,
-      "max_places": null,
-      "bookable_places": null,
-      "waitlist_active": null,
-      "bookable_canceled": false
-    },
-    {
-      "id": "6aa907f60364f6427737aae7",
-      "number": "261213-2B_005",
-      "title": "ECO: 13.12.2026-2 Sportwanderung im Odenwald für Frühaussteiger",
-      "type": "TOUR",
-      "canceled": false,
-      "cancel_reason": null,
-      "categories": [
-        "Sportwandern"
-      ],
-      "date_from": "2026-12-13",
-      "date_to": "2026-12-13",
-      "locations": [
-        "Odenwald"
-      ],
-      "description": "Diese Tour eignet sich als Einstiegstour. Sie endet nach ca. 20 - 23 km. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden). Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine mindestens 20 - 23km lange Wanderung mit ca. 500 - 900 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 04.12.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
       "bookable_id": null,
       "bookable_start": "",
       "bookable_end": "",
@@ -1784,13 +1684,13 @@
         "Heidelberg Hbf RB 68"
       ],
       "description": "Brombach, Wallpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n13 Km; 435 Hm; Gehzeit ca. 4Std.\nAbfahrt Heidelberg Hauptbahnhof 09:26 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
-      "bookable_id": "6af88024f3f2ec8874254305",
-      "bookable_start": "2026-12-26",
-      "bookable_end": "2026-12-26",
+      "bookable_id": null,
+      "bookable_start": "",
+      "bookable_end": "",
       "free_places": null,
       "max_places": null,
       "bookable_places": null,
-      "waitlist_active": true,
+      "waitlist_active": null,
       "bookable_canceled": false
     },
     {
