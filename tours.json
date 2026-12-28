@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-27T12:16:20.547142+00:00",
+  "timestamp": "2026-12-28T14:59:36.220180+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
-  "tour_count": 141,
+  "tour_count": 142,
   "tours": [
     {
       "id": "69a854c02d4becde2f9ba537",
@@ -1229,9 +1229,9 @@
       "bookable_id": "6acc66ed67344b53bb164e14",
       "bookable_start": "2027-01-07",
       "bookable_end": "2027-01-13",
-      "free_places": 3,
+      "free_places": 5,
       "max_places": 16,
-      "bookable_places": 3,
+      "bookable_places": 5,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1255,9 +1255,9 @@
       "bookable_id": "6acc683b59257517ccaf669f",
       "bookable_start": "2027-02-10",
       "bookable_end": "2027-02-17",
-      "free_places": 7,
+      "free_places": 5,
       "max_places": 12,
-      "bookable_places": 7,
+      "bookable_places": 5,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -2368,9 +2368,9 @@
       "bookable_id": "6b1bf170e4a461e2bb885aa0",
       "bookable_start": "2027-02-14",
       "bookable_end": "2027-02-14",
-      "free_places": 3,
+      "free_places": 2,
       "max_places": 5,
-      "bookable_places": 3,
+      "bookable_places": 2,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -3502,9 +3502,9 @@
       "bookable_id": "6b2af3a5d4fe792dd74dd2cf",
       "bookable_start": "2027-01-24",
       "bookable_end": "2027-01-28",
-      "free_places": 0,
-      "max_places": 0,
-      "bookable_places": 0,
+      "free_places": 4,
+      "max_places": 6,
+      "bookable_places": 6,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -3530,6 +3530,32 @@
       "free_places": 0,
       "max_places": 0,
       "bookable_places": 0,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b2b8565d4fe792dd7517f15",
+      "number": "2027AUS_017",
+      "title": "Grundkurs Hochtouren (Glocknergruppe )",
+      "type": "COURSE",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Ausbildungskurse",
+        "Bergsteigen"
+      ],
+      "date_from": "2027-07-11",
+      "date_to": "2027-07-15",
+      "locations": [
+        "Großglockner"
+      ],
+      "description": "Ausbildungsziel: Vermittlung von Kenntnissen und Fähigkeiten, die eine selbständige Planung und Durchführung von leichten Hochtouren im vergletscherten Gelände ermöglichen. Hierfür bietet das Gebiet rund um die Oberwalderhütte (2.973 m) ideale Möglichkeiten. Wenn es Wetter und Verhältnisse zulassen, werden wir das Gelernte auf Ausbildungstouren anwenden.\n\nInhalte: Seil-, Knoten- und Sicherungstechnik, Gehen in Seilschaft und am Fixseil / Geländerseil, Abbremsen von Stürzen im Firn, Steigeisen und Pickeltechniken, Legen von Fixpunkten in Eis und Firn, Spaltenbergung, Orientierung mit Karte und Kompass, alpine Gefahren, Tourenplanung, Wetterkunde, Ausrüstungs- und Materialkunde.\n\nAusbildungsstandort: Oberwalderhütte (2.973 m)(Glocknergruppe), 4 Nächte\n\nAusrüstung: Bergsteigerschutzhelm, bed. steigeisenfeste Bergschuhe, Hüftgurt, AlpinTuber (Reverso, ATC Guide, etc.), 3x HMS-Karabiner, Prusikschlingen, Bandschlingen, Pickel, Steigeisen,  2 Expresschlingen, optional Klemmgeräte (Friends, Camalots, etc.), Klemmkeilentferner, Klettersteigset weiteres bei der Vorbesprechung. (Steigeisen, Pickel, Eisschrauben, Klettersteigset kann über die Sektion geliehen werden) \n\nVorbesprechung: Mittwoch, 26.05.2027 um 18:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). Die Teilnahme an der Vorbesprechung ist verpflichtend.\nWir werden schauen, ob Schuhe und Steigeisen zusammen passen, den richtigen Pickel raussuchen und eine Demo der Spaltenbergung zeigen, damit ihr seht, wie das Material auf der Materialliste zum Einsatz kommt.\n\nVoraussetzungen:\nGrundkurs Bergsteigen oder entsprechende selbst erworbene Kenntnisse und Fähigkeiten, Seil- und Sicherungstechnik, \nSicheres Alpinklettern im oberen 2. Grad UIAA und \nAusdauer für 5- bis 7-stündige Aufstiege mit bis zu 1500 Hm sowie damit verbundene sehr lange Abstiege (Gesamtgehzeit bis 10 h). Oberwalderhütte (2.973 m) Donnerstag 11.06.2026 um 19:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). \nDie Teilnahme an der Vorbesprechung (Mi. 26.05.2027 ab 18 Uhr) ist verpflichtend. \nab 18 Jahre\n\nLiteratur: DAV Alpenvereinskarte 40 - Glocknergruppe / 1 : 25 000 \nAlpin-Lehrplan Band 2a: Klettern; Sicherung, Ausrüstung \nAlpin-Lehrplan Band 3: Hochtouren, Eisklettern \nAlpin-Lehrplan Band 5: Sicherheit am Berg, Ausrüstung und Sicherung \nAlpin-Lehrplan Band 6: Wetter und Orientierung\n\nAnreise: gemeinsame Anreise mit dem DAV Bus  \nmax. Teilnehmerzahl: 8 (2 Teams à 4+1)\nKursgebühr (ermäßigt) (Fremdsektion): 200.00 EUR (150.00 EUR)(250.00)\nDie Kosten für die Unterkunft mit HP sind in der Kursgebühr nicht enthalten und müssen vor Ort selbst gezahlt werden\nAnmeldeschluss: 25.05.2027\n\nAusbildungsleitung: Jürgen Stroh, Fabian Hess",
+      "bookable_id": "6b2b8565d4fe792dd7517f17",
+      "bookable_start": "2027-07-11",
+      "bookable_end": "2027-07-15",
+      "free_places": 7,
+      "max_places": 10,
+      "bookable_places": 7,
       "waitlist_active": true,
       "bookable_canceled": false
     }
