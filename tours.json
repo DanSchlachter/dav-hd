@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-28T14:59:36.220180+00:00",
+  "timestamp": "2026-12-29T14:07:53.044621+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
-  "tour_count": 142,
+  "tour_count": 141,
   "tours": [
     {
       "id": "69a854c02d4becde2f9ba537",
@@ -120,31 +120,6 @@
         "Alpenverein Heidelberg, Harbigweg 20, 69124 Heidelberg"
       ],
       "description": "Fünf abwechslungsreiche Tage im Berner Oberland erwarten uns rund um Adelboden. Je nach Lust, Erfahrung und Können ist die Teilnahme sowohl für Familien mit Klettersteig-Erfahrung als auch für Familien möglich, die lieber auf Wanderwegen in den Bergen unterwegs sind. So verbinden wir gemeinsame alpine Erlebnisse mit der Möglichkeit, die Umgebung mit oder ohne Klettersteig zu genießen.\n\nUns erwarten eindrucksvolle Berglandschaften, abwechslungsreiche Touren und schöne gemeinsame Tage in der DAV-Familiengruppe. Für geübte Teilnehmende bieten sich Klettersteige mit luftigen Passagen und alpinem Charakter an, während alle anderen die Region auf Wanderungen und leichteren Bergtouren erleben können.\n\nOrt: Adelboden, Berner Oberland, Schweiz\n\nAnforderungen: Für Klettersteige: Grundkenntnisse im Klettersteiggehen und gute Kondition.  Für Wanderungen: Trittsicherheit und normale Bergwandererfahrung. Teilnahme für Kinder ab 8 Jahren\n\nAnreise: im eigenen Pkw, gern in Fahrgemeinschaften\n\nTourenlänge: je nach Tour bis zu ca. 8 Std. / typischerweise bis zu 10 km\n\nUnterkunft: Selbstversorgerhaus, gemeinsame Verpflegung\n\nKosten (ca.): 200,00 € für Erwachsene / 150,00 € für Kinder bis 15 Jahren\n\nDie Verantwortung liegt bei den teilnehmenden Familien. Eltern sichern und beaufsichtigen ihre Kinder im Klettersteig.\n\nDetailplanung und Info: per e-mail",
-      "bookable_id": null,
-      "bookable_start": "",
-      "bookable_end": "",
-      "free_places": null,
-      "max_places": null,
-      "bookable_places": null,
-      "waitlist_active": null,
-      "bookable_canceled": false
-    },
-    {
-      "id": "69bc38bb9daefa4fefc19ab1",
-      "number": "261018FAM_F001",
-      "title": "Tagestour",
-      "type": "TOUR",
-      "canceled": false,
-      "cancel_reason": null,
-      "categories": [
-        "Familienbergsteigen"
-      ],
-      "date_from": "2026-10-18",
-      "date_to": "2026-10-18",
-      "locations": [
-        "Alpenverein Heidelberg, Harbigweg 20, 69124 Heidelberg"
-      ],
-      "description": "Kinder ab 7 Jahren; Tourenlängen 6-14 km; Tourenzeiten 4-6 St.\n\nDer genaue Veranstaltungsort wird noch bekannt gegeben.",
       "bookable_id": null,
       "bookable_start": "",
       "bookable_end": "",
@@ -955,6 +930,31 @@
       "bookable_canceled": false
     },
     {
+      "id": "6aa9056d2a789853eea2c13e",
+      "number": "261122B_003",
+      "title": "ECO: 22.11.2026 Sportwanderung im Odenwald",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Sportwandern"
+      ],
+      "date_from": "2026-11-22",
+      "date_to": "2026-11-22",
+      "locations": [
+        "Odenwald"
+      ],
+      "description": "Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 9\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 13.11.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
+      "bookable_id": null,
+      "bookable_start": "",
+      "bookable_end": "",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
+      "waitlist_active": null,
+      "bookable_canceled": false
+    },
+    {
       "id": "6aa90738cfc93993cbc62e95",
       "number": "261213-1B_004",
       "title": "ECO: 13.12.2026-1 Sportwanderung im Odenwald",
@@ -1045,31 +1045,6 @@
         "Pfalz"
       ],
       "description": "Diese Tour eignet sich als Einstiegstour. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden. Es ist eine ca. einstündige Mittagseinkehr (voraussichtlich PHV-Hütte) geplant.\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug oder Fahrgemeinschaft (1 PKW). Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine mindestens 20 – 23km mit ca. 500 - 900 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 2.10.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-      "bookable_id": null,
-      "bookable_start": "",
-      "bookable_end": "",
-      "free_places": null,
-      "max_places": null,
-      "bookable_places": null,
-      "waitlist_active": null,
-      "bookable_canceled": false
-    },
-    {
-      "id": "6aa9056d2a789853eea2c13e",
-      "number": "261122B_003",
-      "title": "ECO: 22.11.2026 Sportwanderung im Odenwald",
-      "type": "TOUR",
-      "canceled": false,
-      "cancel_reason": null,
-      "categories": [
-        "Sportwandern"
-      ],
-      "date_from": "2026-11-22",
-      "date_to": "2026-11-22",
-      "locations": [
-        "Odenwald"
-      ],
-      "description": "Es ist eine ca. einstündige Mittagseinkehr geplant (die Möglichkeiten dafür im Odenwald sind allerdings begrenzt).\n\nmax. Teilnehmerzahl: 9\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\n\nAnforderungen: \nFitness für eine ca. 34 km lange Wanderung mit ca. 1.200 hm mit einer Durchschnittgeschwindigkeit von ca. 5 km/h\nMitgliedschaft im Alpenverein\n\nAnmeldeschluss: Fr, 13.11.26 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
       "bookable_id": null,
       "bookable_start": "",
       "bookable_end": "",
@@ -2021,31 +1996,6 @@
       "bookable_canceled": false
     },
     {
-      "id": "6b0d2da6fe00510b31b4521e",
-      "number": null,
-      "title": "Freitagswanderung",
-      "type": "TOUR",
-      "canceled": false,
-      "cancel_reason": null,
-      "categories": [
-        "Wandern"
-      ],
-      "date_from": "2027-01-29",
-      "date_to": "2027-01-29",
-      "locations": [
-        "N.N."
-      ],
-      "description": "-Anmeldung nicht erforderlich-",
-      "bookable_id": "6b0d2da7fe00510b31b45220",
-      "bookable_start": "2027-01-29",
-      "bookable_end": "2027-01-29",
-      "free_places": null,
-      "max_places": null,
-      "bookable_places": null,
-      "waitlist_active": true,
-      "bookable_canceled": false
-    },
-    {
       "id": "6b0d2edccc3cf5740067d23e",
       "number": null,
       "title": "In-Between-Gruppe Sonntagswanderung",
@@ -2067,6 +2017,31 @@
       "free_places": 9,
       "max_places": 10,
       "bookable_places": 9,
+      "waitlist_active": true,
+      "bookable_canceled": false
+    },
+    {
+      "id": "6b0d2da6fe00510b31b4521e",
+      "number": null,
+      "title": "Freitagswanderung",
+      "type": "TOUR",
+      "canceled": false,
+      "cancel_reason": null,
+      "categories": [
+        "Wandern"
+      ],
+      "date_from": "2027-01-29",
+      "date_to": "2027-01-29",
+      "locations": [
+        "N.N."
+      ],
+      "description": "-Anmeldung nicht erforderlich-",
+      "bookable_id": "6b0d2da7fe00510b31b45220",
+      "bookable_start": "2027-01-29",
+      "bookable_end": "2027-01-29",
+      "free_places": null,
+      "max_places": null,
+      "bookable_places": null,
       "waitlist_active": true,
       "bookable_canceled": false
     },

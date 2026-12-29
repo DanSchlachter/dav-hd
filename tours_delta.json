@@ -1,321 +1,40 @@
 {
-  "timestamp": "2026-12-28T14:59:36.230171+00:00",
-  "previous_timestamp": "2026-12-27T12:16:20.547142+00:00",
+  "timestamp": "2026-12-29T14:07:53.060094+00:00",
+  "previous_timestamp": "2026-12-28T14:59:36.220180+00:00",
   "summary": {
-    "added": 1,
-    "removed": 0,
-    "modified": 4
+    "added": 0,
+    "removed": 1,
+    "modified": 0
   },
   "changes": {
-    "added": [
+    "added": [],
+    "removed": [
       {
-        "id": "6b2b8565d4fe792dd7517f15",
-        "number": "2027AUS_017",
-        "title": "Grundkurs Hochtouren (Glocknergruppe )",
-        "type": "COURSE",
+        "id": "69bc38bb9daefa4fefc19ab1",
+        "number": "261018FAM_F001",
+        "title": "Tagestour",
+        "type": "TOUR",
         "canceled": false,
         "cancel_reason": null,
         "categories": [
-          "Ausbildungskurse",
-          "Bergsteigen"
+          "Familienbergsteigen"
         ],
-        "date_from": "2027-07-11",
-        "date_to": "2027-07-15",
+        "date_from": "2026-10-18",
+        "date_to": "2026-10-18",
         "locations": [
-          "Großglockner"
+          "Alpenverein Heidelberg, Harbigweg 20, 69124 Heidelberg"
         ],
-        "description": "Ausbildungsziel: Vermittlung von Kenntnissen und Fähigkeiten, die eine selbständige Planung und Durchführung von leichten Hochtouren im vergletscherten Gelände ermöglichen. Hierfür bietet das Gebiet rund um die Oberwalderhütte (2.973 m) ideale Möglichkeiten. Wenn es Wetter und Verhältnisse zulassen, werden wir das Gelernte auf Ausbildungstouren anwenden.\n\nInhalte: Seil-, Knoten- und Sicherungstechnik, Gehen in Seilschaft und am Fixseil / Geländerseil, Abbremsen von Stürzen im Firn, Steigeisen und Pickeltechniken, Legen von Fixpunkten in Eis und Firn, Spaltenbergung, Orientierung mit Karte und Kompass, alpine Gefahren, Tourenplanung, Wetterkunde, Ausrüstungs- und Materialkunde.\n\nAusbildungsstandort: Oberwalderhütte (2.973 m)(Glocknergruppe), 4 Nächte\n\nAusrüstung: Bergsteigerschutzhelm, bed. steigeisenfeste Bergschuhe, Hüftgurt, AlpinTuber (Reverso, ATC Guide, etc.), 3x HMS-Karabiner, Prusikschlingen, Bandschlingen, Pickel, Steigeisen,  2 Expresschlingen, optional Klemmgeräte (Friends, Camalots, etc.), Klemmkeilentferner, Klettersteigset weiteres bei der Vorbesprechung. (Steigeisen, Pickel, Eisschrauben, Klettersteigset kann über die Sektion geliehen werden) \n\nVorbesprechung: Mittwoch, 26.05.2027 um 18:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). Die Teilnahme an der Vorbesprechung ist verpflichtend.\nWir werden schauen, ob Schuhe und Steigeisen zusammen passen, den richtigen Pickel raussuchen und eine Demo der Spaltenbergung zeigen, damit ihr seht, wie das Material auf der Materialliste zum Einsatz kommt.\n\nVoraussetzungen:\nGrundkurs Bergsteigen oder entsprechende selbst erworbene Kenntnisse und Fähigkeiten, Seil- und Sicherungstechnik, \nSicheres Alpinklettern im oberen 2. Grad UIAA und \nAusdauer für 5- bis 7-stündige Aufstiege mit bis zu 1500 Hm sowie damit verbundene sehr lange Abstiege (Gesamtgehzeit bis 10 h). Oberwalderhütte (2.973 m) Donnerstag 11.06.2026 um 19:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). \nDie Teilnahme an der Vorbesprechung (Mi. 26.05.2027 ab 18 Uhr) ist verpflichtend. \nab 18 Jahre\n\nLiteratur: DAV Alpenvereinskarte 40 - Glocknergruppe / 1 : 25 000 \nAlpin-Lehrplan Band 2a: Klettern; Sicherung, Ausrüstung \nAlpin-Lehrplan Band 3: Hochtouren, Eisklettern \nAlpin-Lehrplan Band 5: Sicherheit am Berg, Ausrüstung und Sicherung \nAlpin-Lehrplan Band 6: Wetter und Orientierung\n\nAnreise: gemeinsame Anreise mit dem DAV Bus  \nmax. Teilnehmerzahl: 8 (2 Teams à 4+1)\nKursgebühr (ermäßigt) (Fremdsektion): 200.00 EUR (150.00 EUR)(250.00)\nDie Kosten für die Unterkunft mit HP sind in der Kursgebühr nicht enthalten und müssen vor Ort selbst gezahlt werden\nAnmeldeschluss: 25.05.2027\n\nAusbildungsleitung: Jürgen Stroh, Fabian Hess",
-        "bookable_id": "6b2b8565d4fe792dd7517f17",
-        "bookable_start": "2027-07-11",
-        "bookable_end": "2027-07-15",
-        "free_places": 7,
-        "max_places": 10,
-        "bookable_places": 7,
-        "waitlist_active": true,
+        "description": "Kinder ab 7 Jahren; Tourenlängen 6-14 km; Tourenzeiten 4-6 St.\n\nDer genaue Veranstaltungsort wird noch bekannt gegeben.",
+        "bookable_id": null,
+        "bookable_start": "",
+        "bookable_end": "",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": null,
         "bookable_canceled": false
       }
     ],
-    "removed": [],
-    "modified": [
-      {
-        "id": "6acc66ed67344b53bb164e12",
-        "changed_fields": [
-          "bookable_places",
-          "free_places"
-        ],
-        "changes": {
-          "bookable_places": {
-            "from": 3,
-            "to": 5
-          },
-          "free_places": {
-            "from": 3,
-            "to": 5
-          }
-        },
-        "current": {
-          "id": "6acc66ed67344b53bb164e12",
-          "number": "2027AUS_005",
-          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Skibergsteigen"
-          ],
-          "date_from": "2027-01-07",
-          "date_to": "2027-01-13",
-          "locations": [
-            "Deutscher Alpenverein Sektion Heidelberg"
-          ],
-          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
-          "bookable_id": "6acc66ed67344b53bb164e14",
-          "bookable_start": "2027-01-07",
-          "bookable_end": "2027-01-13",
-          "free_places": 5,
-          "max_places": 16,
-          "bookable_places": 5,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6acc66ed67344b53bb164e12",
-          "number": "2027AUS_005",
-          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Skibergsteigen"
-          ],
-          "date_from": "2027-01-07",
-          "date_to": "2027-01-13",
-          "locations": [
-            "Deutscher Alpenverein Sektion Heidelberg"
-          ],
-          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
-          "bookable_id": "6acc66ed67344b53bb164e14",
-          "bookable_start": "2027-01-07",
-          "bookable_end": "2027-01-13",
-          "free_places": 3,
-          "max_places": 16,
-          "bookable_places": 3,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6acc683b59257517ccaf6699",
-        "changed_fields": [
-          "bookable_places",
-          "free_places"
-        ],
-        "changes": {
-          "bookable_places": {
-            "from": 7,
-            "to": 5
-          },
-          "free_places": {
-            "from": 7,
-            "to": 5
-          }
-        },
-        "current": {
-          "id": "6acc683b59257517ccaf6699",
-          "number": "2027AUS_006",
-          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Skibergsteigen"
-          ],
-          "date_from": "2027-02-10",
-          "date_to": "2027-02-17",
-          "locations": [
-            "Deutscher Alpenverein Sektion Heidelberg"
-          ],
-          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
-          "bookable_id": "6acc683b59257517ccaf669f",
-          "bookable_start": "2027-02-10",
-          "bookable_end": "2027-02-17",
-          "free_places": 5,
-          "max_places": 12,
-          "bookable_places": 5,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6acc683b59257517ccaf6699",
-          "number": "2027AUS_006",
-          "title": "LVS-Ausbildung - Theorie: Lawinenkunde - Risiko und Tourenplanung (2 Abende)",
-          "type": "COURSE",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Ausbildungskurse",
-            "Skibergsteigen"
-          ],
-          "date_from": "2027-02-10",
-          "date_to": "2027-02-17",
-          "locations": [
-            "Deutscher Alpenverein Sektion Heidelberg"
-          ],
-          "description": "Sicherheit im winterlichen Gebirge – LVS Theorie Block\nLawinen gehören zu den größten Gefahren im winterlichen Gebirge, aber sie lassen sich mit Wissen, Erfahrung und Übung besser einschätzen.\nIn unseren Kursen zur Lawinenkunde und Lawinenverschütteten-Suche (LVS) lernst du, wie du Risiken erkennst, Touren sicher planst und im Notfall schnell und richtig reagierst. Dabei erfährst du, wie stark Wetterfaktoren wie zum Beispiel Neuschnee, Wind oder Temperaturschwankungen die Stabilität der Schneedecke beeinflussen. Zudem lernst du die Unterschiede zwischen Schneebrett-, Lockerschnee- und Gleitschneelawinen kennen und somit mögliche Gefahrenstellen im Gelände besser zu meiden.\nDieser Theorie Block ist Voraussetzung für die Teilnahme am LVS-Training Praxis.\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Lawinenkunde und Tourenplanung\nDauer: 2 Abende ab 18:45 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, großer Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 12\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
-          "bookable_id": "6acc683b59257517ccaf669f",
-          "bookable_start": "2027-02-10",
-          "bookable_end": "2027-02-17",
-          "free_places": 7,
-          "max_places": 12,
-          "bookable_places": 7,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6b1bf170e4a461e2bb885a9e",
-        "changed_fields": [
-          "bookable_places",
-          "free_places"
-        ],
-        "changes": {
-          "bookable_places": {
-            "from": 3,
-            "to": 2
-          },
-          "free_places": {
-            "from": 3,
-            "to": 2
-          }
-        },
-        "current": {
-          "id": "6b1bf170e4a461e2bb885a9e",
-          "number": "270214_B_009",
-          "title": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz für Frühaussteiger",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Bergsteigen",
-            "Sportwandern"
-          ],
-          "date_from": "2027-02-14",
-          "date_to": "2027-02-14",
-          "locations": [
-            "Nordpfalz"
-          ],
-          "description": "ECO: 14.02.2027-2 Sportwanderung in der Nordpfalz für Frühaussteiger\n\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nDiese Tour eignet sich als Einstiegstour. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden. Es ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\n\nAnforderung: \nFitness für eine mindestens 20 – 23km lange Wanderung mit ca. 600 - 900 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\nAnmeldeschluss: Fr, 5.02.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": "6b1bf170e4a461e2bb885aa0",
-          "bookable_start": "2027-02-14",
-          "bookable_end": "2027-02-14",
-          "free_places": 2,
-          "max_places": 5,
-          "bookable_places": 2,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6b1bf170e4a461e2bb885a9e",
-          "number": "270214_B_009",
-          "title": "ECO: 14.02.2027 Sportwanderung in der Nordpfalz für Frühaussteiger",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Bergsteigen",
-            "Sportwandern"
-          ],
-          "date_from": "2027-02-14",
-          "date_to": "2027-02-14",
-          "locations": [
-            "Nordpfalz"
-          ],
-          "description": "ECO: 14.02.2027-2 Sportwanderung in der Nordpfalz für Frühaussteiger\n\nLeitung: Heike.Lorenzen-Schmidt@alpenverein-heidelberg.de\nDiese Tour eignet sich als Einstiegstour. Der Weg zur nächsten Haltestelle muss auf eigene Verantwortung zurückgelegt werden. Es ist eine ca. einstündige Mittagseinkehr geplant (voraussichtlich PHV-Hütte).\n\nAnforderung: \nFitness für eine mindestens 20 – 23km lange Wanderung mit ca. 600 - 900 hm im Aufstieg mit einer Durchschnittgeschwindigkeit von ca. 5 kmh\nMitgliedschaft im Alpenverein\n\nmax. Teilnehmerzahl: 5\nVorbesprechung: per E-Mail\nTreffpunkt: Anfahrt per Zug. Details werden den Angemeldeten ca. 1 Woche vor der Wanderung bekannt gegeben.\nAnmeldeschluss: Fr, 5.02.27 unter Angabe des Zustiegsbahnhofs und ob die Beteiligung an einem Gruppenticket erwünscht ist.",
-          "bookable_id": "6b1bf170e4a461e2bb885aa0",
-          "bookable_start": "2027-02-14",
-          "bookable_end": "2027-02-14",
-          "free_places": 3,
-          "max_places": 5,
-          "bookable_places": 3,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6b2af3a4d4fe792dd74dd2cd",
-        "changed_fields": [
-          "bookable_places",
-          "max_places",
-          "free_places"
-        ],
-        "changes": {
-          "bookable_places": {
-            "from": 0,
-            "to": 6
-          },
-          "max_places": {
-            "from": 0,
-            "to": 6
-          },
-          "free_places": {
-            "from": 0,
-            "to": 4
-          }
-        },
-        "current": {
-          "id": "6b2af3a4d4fe792dd74dd2cd",
-          "number": "270124SKI_Free2",
-          "title": "Skifahren im freien Gelände für Fortgeschrittene Freeride / Führungstour",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Skibergsteigen"
-          ],
-          "date_from": "2027-01-24",
-          "date_to": "2027-01-28",
-          "locations": [
-            "Ulmer Hütte"
-          ],
-          "description": "Hinweis zur Anmeldung:\nDiese Tour wird grundsätzlich als Warteliste geführt, auch wenn noch Plätze verfügbar sind!\n\nDie Teilnahme wird vom Tourenleiter individuell bestätigt, wobei die für die Tour erforderliche Erfahrung und Eignung berücksichtigt werden. Bitte nehmt nach der Anmeldung selbstständig Kontakt mit dem Tourenleiter auf.\n\nOrt: Arlberg, Ulmer Hütte, https://www.ulmerhuette.at/\nDie Hütte liegt mitten im Skigebiet Arlberg.\nDas Gepäck kann man entweder selber über den Skilift mitnehmen, oder es gibt einen\nGepäcklift, den wir am ersten Tag nutzen können.\nDer Preis beträgt 112 € (plus 4 € Ortstaxe) pro Tag und Person im 4-Bett Zimmer mit HP,\nin Summe 464 €.\n\nTechnische Fähigkeiten:\nFlüssiges Kurvenfahren in paralleler Skistellung in unpräpariertem und mittelsteilem Gelände\nerfolgte Teilnahme an einem \"LVS-Training Einführung\" bzw. gute Kenntnisse im Umgang mit der\nLVS-Ausrüstung.\nKonditionelle Fähigkeiten:\nDurchschnittliche Sportlichkeit und Ausdauer.\nKursziel:\nKurvenfahren in paralleler Skistellung bei unterschiedlichen Schneearten und in steilerem\nGelände. Wir werden möglichst viel Zeit außerhalb der Pisten im freien Gelände verbringen. Je\nnach Schneelage und Verhältnissen ist fast alles über Lifte zu erreichen, aber wir können auch\nkurze Aufstiege mit Fellen einbauen.\nKursinhalt:\nAnpassung an unterschiedliche Situationen\nFür alle, die ihr Können abseits gesicherter Pisten perfektionieren wollen - auch bei\nunterschiedlichen Schneeverhältnissen und in steilerem Gelände.\n- Befahren von steilerem Gelände\n- Tempo- und Spurwahl selbst treffen\n- sportlich-dynamische und rhythmisch-fließende Fahrweise im steileren Gelände und bei\nunterschiedlichen Schneearten anwenden und trainieren\n- Geländebeurteilung, auch im Hinblick auf die Lawinensituation\nmax. Teilnehmerzahl: 5\nVorbesprechung: per Telefon obligatorisch.\nAusrüstung: Tourenski, Steigfelle, Harscheisen. Teleskopstöcke, Skihelm, LVS Gerät, Sonde,\nevtl. Lawinenairbag.\nKosten: bei Anmeldung ist die volle Gebühr zu bezahlen.\nDie Hütte gewährt keine Rückzahlung bei Stornierung. Sollte ein Teilnehmer\nausfallen, muss er sich selbst um einen Ersatz bemühen.\nArlberg Skipässe werden von den Teilnehmern vor Ort gekauft.\n\nLeitung: Herbert Lederer; 0171 3085395",
-          "bookable_id": "6b2af3a5d4fe792dd74dd2cf",
-          "bookable_start": "2027-01-24",
-          "bookable_end": "2027-01-28",
-          "free_places": 4,
-          "max_places": 6,
-          "bookable_places": 6,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6b2af3a4d4fe792dd74dd2cd",
-          "number": "270124SKI_Free2",
-          "title": "Skifahren im freien Gelände für Fortgeschrittene Freeride / Führungstour",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Skibergsteigen"
-          ],
-          "date_from": "2027-01-24",
-          "date_to": "2027-01-28",
-          "locations": [
-            "Ulmer Hütte"
-          ],
-          "description": "Hinweis zur Anmeldung:\nDiese Tour wird grundsätzlich als Warteliste geführt, auch wenn noch Plätze verfügbar sind!\n\nDie Teilnahme wird vom Tourenleiter individuell bestätigt, wobei die für die Tour erforderliche Erfahrung und Eignung berücksichtigt werden. Bitte nehmt nach der Anmeldung selbstständig Kontakt mit dem Tourenleiter auf.\n\nOrt: Arlberg, Ulmer Hütte, https://www.ulmerhuette.at/\nDie Hütte liegt mitten im Skigebiet Arlberg.\nDas Gepäck kann man entweder selber über den Skilift mitnehmen, oder es gibt einen\nGepäcklift, den wir am ersten Tag nutzen können.\nDer Preis beträgt 112 € (plus 4 € Ortstaxe) pro Tag und Person im 4-Bett Zimmer mit HP,\nin Summe 464 €.\n\nTechnische Fähigkeiten:\nFlüssiges Kurvenfahren in paralleler Skistellung in unpräpariertem und mittelsteilem Gelände\nerfolgte Teilnahme an einem \"LVS-Training Einführung\" bzw. gute Kenntnisse im Umgang mit der\nLVS-Ausrüstung.\nKonditionelle Fähigkeiten:\nDurchschnittliche Sportlichkeit und Ausdauer.\nKursziel:\nKurvenfahren in paralleler Skistellung bei unterschiedlichen Schneearten und in steilerem\nGelände. Wir werden möglichst viel Zeit außerhalb der Pisten im freien Gelände verbringen. Je\nnach Schneelage und Verhältnissen ist fast alles über Lifte zu erreichen, aber wir können auch\nkurze Aufstiege mit Fellen einbauen.\nKursinhalt:\nAnpassung an unterschiedliche Situationen\nFür alle, die ihr Können abseits gesicherter Pisten perfektionieren wollen - auch bei\nunterschiedlichen Schneeverhältnissen und in steilerem Gelände.\n- Befahren von steilerem Gelände\n- Tempo- und Spurwahl selbst treffen\n- sportlich-dynamische und rhythmisch-fließende Fahrweise im steileren Gelände und bei\nunterschiedlichen Schneearten anwenden und trainieren\n- Geländebeurteilung, auch im Hinblick auf die Lawinensituation\nmax. Teilnehmerzahl: 5\nVorbesprechung: per Telefon obligatorisch.\nAusrüstung: Tourenski, Steigfelle, Harscheisen. Teleskopstöcke, Skihelm, LVS Gerät, Sonde,\nevtl. Lawinenairbag.\nKosten: bei Anmeldung ist die volle Gebühr zu bezahlen.\nDie Hütte gewährt keine Rückzahlung bei Stornierung. Sollte ein Teilnehmer\nausfallen, muss er sich selbst um einen Ersatz bemühen.\nArlberg Skipässe werden von den Teilnehmern vor Ort gekauft.\n\nLeitung: Herbert Lederer; 0171 3085395",
-          "bookable_id": "6b2af3a5d4fe792dd74dd2cf",
-          "bookable_start": "2027-01-24",
-          "bookable_end": "2027-01-28",
-          "free_places": 0,
-          "max_places": 0,
-          "bookable_places": 0,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      }
-    ]
+    "modified": []
   }
 }
