@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T13:18:16.233734+00:00",
+  "timestamp": "2026-12-31T13:36:39.209258+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
   "tour_count": 140,
   "tours": [
@@ -920,13 +920,13 @@
         "Heidelberg Hbf. Bus Linie 34"
       ],
       "description": "Heiligkreuzsteinach, Stiefelhöhe, Oberabsteinach, Reisen (Schlusseinkehr)\n18,5 Km; 520 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Bus Linie 34 Hbf. 08:46 Uhr; Bismarkpl. 08:54 Uhr\n-Anmeldung nicht erforderlich-",
-      "bookable_id": "6a91922dc28f2b6de7deff4b",
-      "bookable_start": "2026-12-30",
-      "bookable_end": "2026-12-30",
+      "bookable_id": null,
+      "bookable_start": "",
+      "bookable_end": "",
       "free_places": null,
       "max_places": null,
       "bookable_places": null,
-      "waitlist_active": true,
+      "waitlist_active": null,
       "bookable_canceled": false
     },
     {
@@ -2621,7 +2621,7 @@
       "locations": [
         "Arco"
       ],
-      "description": "Offener Klettertreff in Arco, keine organisierte Tour. Standort ist der Campingplatz Arco Prabi. Dieser muss selbst reserviert werden.",
+      "description": "Offener Klettertreff in Arco, keine organisierte Tour. Standort ist der Campingplatz Arco Prabi. Dieser muss selbst reserviert werden.\nWeitere Infos unter 07156-29867 oder eichhorn.juergen@web.de",
       "bookable_id": "6b1ecfad4d29782e06c50fd6",
       "bookable_start": "2027-05-22",
       "bookable_end": "2027-06-05",

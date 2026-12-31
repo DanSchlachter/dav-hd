@@ -1,250 +1,150 @@
 {
-  "timestamp": "2026-12-30T13:18:16.244170+00:00",
-  "previous_timestamp": "2026-12-29T14:07:53.044621+00:00",
+  "timestamp": "2026-12-31T13:36:39.222766+00:00",
+  "previous_timestamp": "2026-12-30T13:18:16.233734+00:00",
   "summary": {
     "added": 0,
-    "removed": 1,
-    "modified": 3
+    "removed": 0,
+    "modified": 2
   },
   "changes": {
     "added": [],
-    "removed": [
-      {
-        "id": "6ad1d0d224a1fb6d96bb3405",
-        "number": "2026AUS_044",
-        "title": "Theorie Kurs Skitouren Planung (2 Abende)",
-        "type": "COURSE",
-        "canceled": false,
-        "cancel_reason": null,
-        "categories": [
-          "Ausbildungskurse",
-          "Skibergsteigen"
-        ],
-        "date_from": "2026-11-10",
-        "date_to": "2026-11-17",
-        "locations": [
-          "Deutscher Alpenverein Sektion Heidelberg"
-        ],
-        "description": "Touren-Planung: Sicher und strukturiert in den Winter\nWer im Winter abseits der präparierten Pisten unterwegs sein möchte, trägt ein hohes Maß an Eigenverantwortung. Die Tourenplanung ist kein starres Konzept, sondern ein dynamischer Prozess, der zu Hause am Schreibtisch beginnt und erst mit der sicheren Rückkehr im Tal endet.\nDas Ziel dieses Theorie-Kurses ist es, euch die 10 Basics der klassischen Tourenplanung näherzubringen und euch praxisnah zu zeigen, wie ihr Gefahrenzonen bereits im Vorfeld strukturiert entschärft.\nVoraussetzungen für die Teilnahme:\nInterpretation des Lawinenlageberichts (LLB)\nErste Erfahrung im Umgang mit analogem und/oder digitalem Kartenmaterial\nVerwandle Risiken in planbare Herausforderungen – melde dich an und werde fit für den Winter abseits der Piste!\n  \nAnforderungen: Mitglied im DAV\nAusrüstung: Schreibunterlagen\nMindestalter: ab 16 Jahre \nZiele: theoretische Grundlagen zur Tourenplanung\nDauer: 2 Abende ab 18:00 bis ca. 22:00 Uhr \nOrt: Alpenverein Heidelberg, kleiner Seminarraum\nVorbesprechung: keine\nGebühr (ermässigt): EUR 15,- (EUR 10,-) \nTeilnehmerzahl: max. 10\n\n\nHinweis: der Besuch dieses Theorieblockes alleine ermöglicht keine Teilnahme an Schnee- oder Skitouren der Sektion.",
-        "bookable_id": null,
-        "bookable_start": "",
-        "bookable_end": "",
-        "free_places": null,
-        "max_places": null,
-        "bookable_places": null,
-        "waitlist_active": null,
-        "bookable_canceled": false
-      }
-    ],
+    "removed": [],
     "modified": [
       {
-        "id": "6afc57092b2f912ac1cfb168",
+        "id": "6a91922dc28f2b6de7deff49",
         "changed_fields": [
-          "bookable_places",
-          "free_places"
+          "waitlist_active",
+          "bookable_id",
+          "bookable_end",
+          "bookable_start"
         ],
         "changes": {
-          "bookable_places": {
-            "from": 5,
-            "to": 4
+          "waitlist_active": {
+            "from": true,
+            "to": null
           },
-          "free_places": {
-            "from": 5,
-            "to": 4
+          "bookable_id": {
+            "from": "6a91922dc28f2b6de7deff4b",
+            "to": null
+          },
+          "bookable_end": {
+            "from": "2026-12-30",
+            "to": ""
+          },
+          "bookable_start": {
+            "from": "2026-12-30",
+            "to": ""
           }
         },
         "current": {
-          "id": "6afc57092b2f912ac1cfb168",
-          "number": "202700506_B_003",
-          "title": "Trekking auf dem Skye Trail – Schottland (Zeitraum 06.-30.05.2027)",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Bergsteigen"
-          ],
-          "date_from": "2027-05-06",
-          "date_to": "2027-05-06",
-          "locations": [
-            "Isle of Skye"
-          ],
-          "description": "Führungstour: 8–9 Tage im Zeitraum 06.–30.05.2027 \nTrekking auf dem Skye Trail – Schottland \nDie Isle of Skye gehört zu den landschaftlich spektakulärsten Regionen Schottlands. Der rund 130 km lange Skye Trail führt vom nördlichsten Zipfel der Insel bis nach Broadford im Süden. Unterwegs erwarten uns schroffe Bergketten, bizarre Felsformationen, einsame Küstenlandschaften, weite Moorgebiete und beeindruckende Ausblicke auf den Atlantik. \nZu den landschaftlichen Höhepunkten gehören der spektakuläre Trotternish Ridge mit dem Old Man of Storr und dem Quiraing, die wilde Küstenlandschaft der Insel sowie die beeindruckende Bergkulisse der Cuillin Mountains. \nAnders als der bekannte West Highland Way ist der Skye Trail kein ausgebauter Fernwanderweg. Die Route ist nicht markiert und führt über längere Abschnitte durch wegloses, unwegsames Gelände. Wir wandern über steile Grashänge, felsige Bergpfade, ausgesetzte Küstenwege und durch teilweise sumpfige Moorlandschaften. Besonders die lange Überschreitung des Trotternish Ridge mit ihren steilen Auf- und Abstiegen und wenigen Ausweichmöglichkeiten ist anspruchsvoll. \nWir sind bewusst früh in der Wandersaison unterwegs. Der Mai gehört zu den vergleichsweise trockenen Monaten auf Skye, und das Risiko, von den berüchtigten schottischen Stechmücken (Midges) geplagt zu werden, ist noch gering. Dafür müssen wir in höheren Lagen mit einzelnen Altschneefeldern und möglicherweise winterlichen Bedingungen rechnen. \nWir sind mit dem Zelt unterwegs, was uns eine große Flexibilität bei der Reiseroute und der wetterabhängigen Planung unserer Tagesetappen gibt. Je nach Etappenziel übernachten wir auf Campingplätzen oder an geeigneten Plätzen in der Natur. Zwischendurch werden wir auch einige Nächte in einfachen Herbergen oder Hostels verbringen. \nAnforderungen: \nDie Tour richtet sich an erfahrene, konditionsstarke Bergwanderer und ist deutlich anspruchsvoller als klassische Fernwanderwege wie der West Highland Way. \nWir sind durchschnittlich 7–9 Stunden täglich unterwegs, auf einzelnen Etappen auch länger. Du solltest Kondition für Tagesetappen von 15–25 km mit voller Trekkingausrüstung (Zelt, Schlafsack und Verpflegung) mitbringen. Auf der Überschreitung des Trotternish Ridge sind zudem zahlreiche Auf- und Abstiege mit insgesamt erheblichen Höhenmetern zu bewältigen. \nVorausgesetzt werden sehr gute Trittsicherheit auch in weglosem, steilem und rutschigem Gelände, Schwindelfreiheit auf ausgesetzten Passagen sowie Erfahrung mit anspruchsvollen Bergwanderungen. Du solltest außerdem mit rauem Wetter, starkem Wind, Regen und schlechter Sicht zurechtkommen. Einzelne Bachquerungen können bei starkem Regen schwierig oder unpassierbar werden. Verbleibende Altschneefelder können gegebenenfalls Anpassungen der Route erforderlich machen. \nAblauf & Kosten: \nUm die Flugkosten möglichst gering zu halten (Ziel unter 300 Euro), buchen wir nach der Vorbesprechung gemeinsam innerhalb des angegebenen Zeitfensters. Geplant sind insgesamt 9–10 Reisetage einschließlich An- und Abreise. \nIch rechne mit 2–3 Übernachtungen in einfachen Herbergen oder Hostels (ca. 50–70 Euro pro Nacht). Ansonsten fallen Transferkosten sowie Kosten für Verpflegung und Campingplätze an. Die genaue Tourenplanung erfolgt in Abhängigkeit von den Flugverbindungen, den verfügbaren Unterkünften und den Wetterverhältnissen. \nFür die Einreise nach Großbritannien sind ein gültiger Reisepass und eine elektronische Einreisegenehmigung (ETA) erforderlich. \nAnmeldeschluss: 04.01.2027 \nVorbesprechung (virtuell): 13.01.2027, 19:30 Uhr \nTeilnehmer: 6 \n \nMitglieder von Fremdsektionen zahlen EUR 10,- je Tourentag",
-          "bookable_id": "6afc57092b2f912ac1cfb16b",
-          "bookable_start": "2027-05-06",
-          "bookable_end": "2027-05-06",
-          "free_places": 4,
-          "max_places": 7,
-          "bookable_places": 4,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        },
-        "previous": {
-          "id": "6afc57092b2f912ac1cfb168",
-          "number": "202700506_B_003",
-          "title": "Trekking auf dem Skye Trail – Schottland (Zeitraum 06.-30.05.2027)",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Bergsteigen"
-          ],
-          "date_from": "2027-05-06",
-          "date_to": "2027-05-06",
-          "locations": [
-            "Isle of Skye"
-          ],
-          "description": "Führungstour: 8–9 Tage im Zeitraum 06.–30.05.2027 \nTrekking auf dem Skye Trail – Schottland \nDie Isle of Skye gehört zu den landschaftlich spektakulärsten Regionen Schottlands. Der rund 130 km lange Skye Trail führt vom nördlichsten Zipfel der Insel bis nach Broadford im Süden. Unterwegs erwarten uns schroffe Bergketten, bizarre Felsformationen, einsame Küstenlandschaften, weite Moorgebiete und beeindruckende Ausblicke auf den Atlantik. \nZu den landschaftlichen Höhepunkten gehören der spektakuläre Trotternish Ridge mit dem Old Man of Storr und dem Quiraing, die wilde Küstenlandschaft der Insel sowie die beeindruckende Bergkulisse der Cuillin Mountains. \nAnders als der bekannte West Highland Way ist der Skye Trail kein ausgebauter Fernwanderweg. Die Route ist nicht markiert und führt über längere Abschnitte durch wegloses, unwegsames Gelände. Wir wandern über steile Grashänge, felsige Bergpfade, ausgesetzte Küstenwege und durch teilweise sumpfige Moorlandschaften. Besonders die lange Überschreitung des Trotternish Ridge mit ihren steilen Auf- und Abstiegen und wenigen Ausweichmöglichkeiten ist anspruchsvoll. \nWir sind bewusst früh in der Wandersaison unterwegs. Der Mai gehört zu den vergleichsweise trockenen Monaten auf Skye, und das Risiko, von den berüchtigten schottischen Stechmücken (Midges) geplagt zu werden, ist noch gering. Dafür müssen wir in höheren Lagen mit einzelnen Altschneefeldern und möglicherweise winterlichen Bedingungen rechnen. \nWir sind mit dem Zelt unterwegs, was uns eine große Flexibilität bei der Reiseroute und der wetterabhängigen Planung unserer Tagesetappen gibt. Je nach Etappenziel übernachten wir auf Campingplätzen oder an geeigneten Plätzen in der Natur. Zwischendurch werden wir auch einige Nächte in einfachen Herbergen oder Hostels verbringen. \nAnforderungen: \nDie Tour richtet sich an erfahrene, konditionsstarke Bergwanderer und ist deutlich anspruchsvoller als klassische Fernwanderwege wie der West Highland Way. \nWir sind durchschnittlich 7–9 Stunden täglich unterwegs, auf einzelnen Etappen auch länger. Du solltest Kondition für Tagesetappen von 15–25 km mit voller Trekkingausrüstung (Zelt, Schlafsack und Verpflegung) mitbringen. Auf der Überschreitung des Trotternish Ridge sind zudem zahlreiche Auf- und Abstiege mit insgesamt erheblichen Höhenmetern zu bewältigen. \nVorausgesetzt werden sehr gute Trittsicherheit auch in weglosem, steilem und rutschigem Gelände, Schwindelfreiheit auf ausgesetzten Passagen sowie Erfahrung mit anspruchsvollen Bergwanderungen. Du solltest außerdem mit rauem Wetter, starkem Wind, Regen und schlechter Sicht zurechtkommen. Einzelne Bachquerungen können bei starkem Regen schwierig oder unpassierbar werden. Verbleibende Altschneefelder können gegebenenfalls Anpassungen der Route erforderlich machen. \nAblauf & Kosten: \nUm die Flugkosten möglichst gering zu halten (Ziel unter 300 Euro), buchen wir nach der Vorbesprechung gemeinsam innerhalb des angegebenen Zeitfensters. Geplant sind insgesamt 9–10 Reisetage einschließlich An- und Abreise. \nIch rechne mit 2–3 Übernachtungen in einfachen Herbergen oder Hostels (ca. 50–70 Euro pro Nacht). Ansonsten fallen Transferkosten sowie Kosten für Verpflegung und Campingplätze an. Die genaue Tourenplanung erfolgt in Abhängigkeit von den Flugverbindungen, den verfügbaren Unterkünften und den Wetterverhältnissen. \nFür die Einreise nach Großbritannien sind ein gültiger Reisepass und eine elektronische Einreisegenehmigung (ETA) erforderlich. \nAnmeldeschluss: 04.01.2027 \nVorbesprechung (virtuell): 13.01.2027, 19:30 Uhr \nTeilnehmer: 6 \n \nMitglieder von Fremdsektionen zahlen EUR 10,- je Tourentag",
-          "bookable_id": "6afc57092b2f912ac1cfb16b",
-          "bookable_start": "2027-05-06",
-          "bookable_end": "2027-05-06",
-          "free_places": 5,
-          "max_places": 7,
-          "bookable_places": 5,
-          "waitlist_active": true,
-          "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6b0d2edccc3cf5740067d23e",
-        "changed_fields": [
-          "bookable_places",
-          "free_places"
-        ],
-        "changes": {
-          "bookable_places": {
-            "from": 9,
-            "to": 8
-          },
-          "free_places": {
-            "from": 9,
-            "to": 8
-          }
-        },
-        "current": {
-          "id": "6b0d2edccc3cf5740067d23e",
+          "id": "6a91922dc28f2b6de7deff49",
           "number": null,
-          "title": "In-Between-Gruppe Sonntagswanderung",
+          "title": "Mittwochswanderung",
           "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
             "Wandern"
           ],
-          "date_from": "2027-01-24",
-          "date_to": "2027-01-24",
+          "date_from": "2026-12-30",
+          "date_to": "2026-12-30",
           "locations": [
-            "N.N."
+            "Heidelberg Hbf. Bus Linie 34"
           ],
-          "description": "ND\n\n-Anmeldung erorderlich-",
-          "bookable_id": "6b0d2edccc3cf5740067d240",
-          "bookable_start": "2027-01-24",
-          "bookable_end": "2027-01-24",
-          "free_places": 8,
-          "max_places": 10,
-          "bookable_places": 8,
-          "waitlist_active": true,
+          "description": "Heiligkreuzsteinach, Stiefelhöhe, Oberabsteinach, Reisen (Schlusseinkehr)\n18,5 Km; 520 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Bus Linie 34 Hbf. 08:46 Uhr; Bismarkpl. 08:54 Uhr\n-Anmeldung nicht erforderlich-",
+          "bookable_id": null,
+          "bookable_start": "",
+          "bookable_end": "",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": null,
           "bookable_canceled": false
         },
         "previous": {
-          "id": "6b0d2edccc3cf5740067d23e",
+          "id": "6a91922dc28f2b6de7deff49",
           "number": null,
-          "title": "In-Between-Gruppe Sonntagswanderung",
+          "title": "Mittwochswanderung",
           "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
             "Wandern"
           ],
-          "date_from": "2027-01-24",
-          "date_to": "2027-01-24",
+          "date_from": "2026-12-30",
+          "date_to": "2026-12-30",
           "locations": [
-            "N.N."
+            "Heidelberg Hbf. Bus Linie 34"
           ],
-          "description": "ND\n\n-Anmeldung erorderlich-",
-          "bookable_id": "6b0d2edccc3cf5740067d240",
-          "bookable_start": "2027-01-24",
-          "bookable_end": "2027-01-24",
-          "free_places": 9,
-          "max_places": 10,
-          "bookable_places": 9,
+          "description": "Heiligkreuzsteinach, Stiefelhöhe, Oberabsteinach, Reisen (Schlusseinkehr)\n18,5 Km; 520 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Bus Linie 34 Hbf. 08:46 Uhr; Bismarkpl. 08:54 Uhr\n-Anmeldung nicht erforderlich-",
+          "bookable_id": "6a91922dc28f2b6de7deff4b",
+          "bookable_start": "2026-12-30",
+          "bookable_end": "2026-12-30",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
           "waitlist_active": true,
           "bookable_canceled": false
         }
       },
       {
-        "id": "6b2b8565d4fe792dd7517f15",
+        "id": "6b1ecfad4d29782e06c50fd4",
         "changed_fields": [
-          "bookable_places",
-          "locations",
-          "free_places"
+          "description"
         ],
         "changes": {
-          "bookable_places": {
-            "from": 7,
-            "to": 2
-          },
-          "locations": {
-            "from": [
-              "Großglockner"
-            ],
-            "to": [
-              "Oberwalderhütte"
-            ]
-          },
-          "free_places": {
-            "from": 7,
-            "to": 2
+          "description": {
+            "from": "Offener Klettertreff in Arco, keine organisierte Tour. Standort ist der Campingplatz Arco Prabi. Dieser muss selbst reserviert werden.",
+            "to": "Offener Klettertreff in Arco, keine organisierte Tour. Standort ist der Campingplatz Arco Prabi. Dieser muss selbst reserviert werden.\nWeitere Infos unter 07156-29867 oder eichhorn.juergen@web.de"
           }
         },
         "current": {
-          "id": "6b2b8565d4fe792dd7517f15",
-          "number": "2027AUS_017",
-          "title": "Grundkurs Hochtouren (Glocknergruppe )",
-          "type": "COURSE",
+          "id": "6b1ecfad4d29782e06c50fd4",
+          "number": null,
+          "title": "Klettertreff Arco",
+          "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
-            "Ausbildungskurse",
-            "Bergsteigen"
+            "Klettern"
           ],
-          "date_from": "2027-07-11",
-          "date_to": "2027-07-15",
+          "date_from": "2027-05-22",
+          "date_to": "2027-06-05",
           "locations": [
-            "Oberwalderhütte"
+            "Arco"
           ],
-          "description": "Ausbildungsziel: Vermittlung von Kenntnissen und Fähigkeiten, die eine selbständige Planung und Durchführung von leichten Hochtouren im vergletscherten Gelände ermöglichen. Hierfür bietet das Gebiet rund um die Oberwalderhütte (2.973 m) ideale Möglichkeiten. Wenn es Wetter und Verhältnisse zulassen, werden wir das Gelernte auf Ausbildungstouren anwenden.\n\nInhalte: Seil-, Knoten- und Sicherungstechnik, Gehen in Seilschaft und am Fixseil / Geländerseil, Abbremsen von Stürzen im Firn, Steigeisen und Pickeltechniken, Legen von Fixpunkten in Eis und Firn, Spaltenbergung, Orientierung mit Karte und Kompass, alpine Gefahren, Tourenplanung, Wetterkunde, Ausrüstungs- und Materialkunde.\n\nAusbildungsstandort: Oberwalderhütte (2.973 m)(Glocknergruppe), 4 Nächte\n\nAusrüstung: Bergsteigerschutzhelm, bed. steigeisenfeste Bergschuhe, Hüftgurt, AlpinTuber (Reverso, ATC Guide, etc.), 3x HMS-Karabiner, Prusikschlingen, Bandschlingen, Pickel, Steigeisen,  2 Expresschlingen, optional Klemmgeräte (Friends, Camalots, etc.), Klemmkeilentferner, Klettersteigset weiteres bei der Vorbesprechung. (Steigeisen, Pickel, Eisschrauben, Klettersteigset kann über die Sektion geliehen werden) \n\nVorbesprechung: Mittwoch, 26.05.2027 um 18:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). Die Teilnahme an der Vorbesprechung ist verpflichtend.\nWir werden schauen, ob Schuhe und Steigeisen zusammen passen, den richtigen Pickel raussuchen und eine Demo der Spaltenbergung zeigen, damit ihr seht, wie das Material auf der Materialliste zum Einsatz kommt.\n\nVoraussetzungen:\nGrundkurs Bergsteigen oder entsprechende selbst erworbene Kenntnisse und Fähigkeiten, Seil- und Sicherungstechnik, \nSicheres Alpinklettern im oberen 2. Grad UIAA und \nAusdauer für 5- bis 7-stündige Aufstiege mit bis zu 1500 Hm sowie damit verbundene sehr lange Abstiege (Gesamtgehzeit bis 10 h). Oberwalderhütte (2.973 m) Donnerstag 11.06.2026 um 19:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). \nDie Teilnahme an der Vorbesprechung (Mi. 26.05.2027 ab 18 Uhr) ist verpflichtend. \nab 18 Jahre\n\nLiteratur: DAV Alpenvereinskarte 40 - Glocknergruppe / 1 : 25 000 \nAlpin-Lehrplan Band 2a: Klettern; Sicherung, Ausrüstung \nAlpin-Lehrplan Band 3: Hochtouren, Eisklettern \nAlpin-Lehrplan Band 5: Sicherheit am Berg, Ausrüstung und Sicherung \nAlpin-Lehrplan Band 6: Wetter und Orientierung\n\nAnreise: gemeinsame Anreise mit dem DAV Bus  \nmax. Teilnehmerzahl: 8 (2 Teams à 4+1)\nKursgebühr (ermäßigt) (Fremdsektion): 200.00 EUR (150.00 EUR)(250.00)\nDie Kosten für die Unterkunft mit HP sind in der Kursgebühr nicht enthalten und müssen vor Ort selbst gezahlt werden\nAnmeldeschluss: 25.05.2027\n\nAusbildungsleitung: Jürgen Stroh, Fabian Hess",
-          "bookable_id": "6b2b8565d4fe792dd7517f17",
-          "bookable_start": "2027-07-11",
-          "bookable_end": "2027-07-15",
-          "free_places": 2,
-          "max_places": 10,
-          "bookable_places": 2,
+          "description": "Offener Klettertreff in Arco, keine organisierte Tour. Standort ist der Campingplatz Arco Prabi. Dieser muss selbst reserviert werden.\nWeitere Infos unter 07156-29867 oder eichhorn.juergen@web.de",
+          "bookable_id": "6b1ecfad4d29782e06c50fd6",
+          "bookable_start": "2027-05-22",
+          "bookable_end": "2027-06-05",
+          "free_places": 20,
+          "max_places": 20,
+          "bookable_places": 20,
           "waitlist_active": true,
           "bookable_canceled": false
         },
         "previous": {
-          "id": "6b2b8565d4fe792dd7517f15",
-          "number": "2027AUS_017",
-          "title": "Grundkurs Hochtouren (Glocknergruppe )",
-          "type": "COURSE",
+          "id": "6b1ecfad4d29782e06c50fd4",
+          "number": null,
+          "title": "Klettertreff Arco",
+          "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
-            "Ausbildungskurse",
-            "Bergsteigen"
+            "Klettern"
           ],
-          "date_from": "2027-07-11",
-          "date_to": "2027-07-15",
+          "date_from": "2027-05-22",
+          "date_to": "2027-06-05",
           "locations": [
-            "Großglockner"
+            "Arco"
           ],
-          "description": "Ausbildungsziel: Vermittlung von Kenntnissen und Fähigkeiten, die eine selbständige Planung und Durchführung von leichten Hochtouren im vergletscherten Gelände ermöglichen. Hierfür bietet das Gebiet rund um die Oberwalderhütte (2.973 m) ideale Möglichkeiten. Wenn es Wetter und Verhältnisse zulassen, werden wir das Gelernte auf Ausbildungstouren anwenden.\n\nInhalte: Seil-, Knoten- und Sicherungstechnik, Gehen in Seilschaft und am Fixseil / Geländerseil, Abbremsen von Stürzen im Firn, Steigeisen und Pickeltechniken, Legen von Fixpunkten in Eis und Firn, Spaltenbergung, Orientierung mit Karte und Kompass, alpine Gefahren, Tourenplanung, Wetterkunde, Ausrüstungs- und Materialkunde.\n\nAusbildungsstandort: Oberwalderhütte (2.973 m)(Glocknergruppe), 4 Nächte\n\nAusrüstung: Bergsteigerschutzhelm, bed. steigeisenfeste Bergschuhe, Hüftgurt, AlpinTuber (Reverso, ATC Guide, etc.), 3x HMS-Karabiner, Prusikschlingen, Bandschlingen, Pickel, Steigeisen,  2 Expresschlingen, optional Klemmgeräte (Friends, Camalots, etc.), Klemmkeilentferner, Klettersteigset weiteres bei der Vorbesprechung. (Steigeisen, Pickel, Eisschrauben, Klettersteigset kann über die Sektion geliehen werden) \n\nVorbesprechung: Mittwoch, 26.05.2027 um 18:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). Die Teilnahme an der Vorbesprechung ist verpflichtend.\nWir werden schauen, ob Schuhe und Steigeisen zusammen passen, den richtigen Pickel raussuchen und eine Demo der Spaltenbergung zeigen, damit ihr seht, wie das Material auf der Materialliste zum Einsatz kommt.\n\nVoraussetzungen:\nGrundkurs Bergsteigen oder entsprechende selbst erworbene Kenntnisse und Fähigkeiten, Seil- und Sicherungstechnik, \nSicheres Alpinklettern im oberen 2. Grad UIAA und \nAusdauer für 5- bis 7-stündige Aufstiege mit bis zu 1500 Hm sowie damit verbundene sehr lange Abstiege (Gesamtgehzeit bis 10 h). Oberwalderhütte (2.973 m) Donnerstag 11.06.2026 um 19:00 Uhr im DAV Kletterzentrum HD (Voraussetzungen, Ausrüstung, Logistik, Fahrgemeinschaften). \nDie Teilnahme an der Vorbesprechung (Mi. 26.05.2027 ab 18 Uhr) ist verpflichtend. \nab 18 Jahre\n\nLiteratur: DAV Alpenvereinskarte 40 - Glocknergruppe / 1 : 25 000 \nAlpin-Lehrplan Band 2a: Klettern; Sicherung, Ausrüstung \nAlpin-Lehrplan Band 3: Hochtouren, Eisklettern \nAlpin-Lehrplan Band 5: Sicherheit am Berg, Ausrüstung und Sicherung \nAlpin-Lehrplan Band 6: Wetter und Orientierung\n\nAnreise: gemeinsame Anreise mit dem DAV Bus  \nmax. Teilnehmerzahl: 8 (2 Teams à 4+1)\nKursgebühr (ermäßigt) (Fremdsektion): 200.00 EUR (150.00 EUR)(250.00)\nDie Kosten für die Unterkunft mit HP sind in der Kursgebühr nicht enthalten und müssen vor Ort selbst gezahlt werden\nAnmeldeschluss: 25.05.2027\n\nAusbildungsleitung: Jürgen Stroh, Fabian Hess",
-          "bookable_id": "6b2b8565d4fe792dd7517f17",
-          "bookable_start": "2027-07-11",
-          "bookable_end": "2027-07-15",
-          "free_places": 7,
-          "max_places": 10,
-          "bookable_places": 7,
+          "description": "Offener Klettertreff in Arco, keine organisierte Tour. Standort ist der Campingplatz Arco Prabi. Dieser muss selbst reserviert werden.",
+          "bookable_id": "6b1ecfad4d29782e06c50fd6",
+          "bookable_start": "2027-05-22",
+          "bookable_end": "2027-06-05",
+          "free_places": 20,
+          "max_places": 20,
+          "bookable_places": 20,
           "waitlist_active": true,
           "bookable_canceled": false
         }
