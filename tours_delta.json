@@ -1,57 +1,123 @@
 {
-  "timestamp": "2026-12-31T13:36:39.222766+00:00",
-  "previous_timestamp": "2026-12-30T13:18:16.233734+00:00",
+  "timestamp": "2027-01-01T14:04:26.821374+00:00",
+  "previous_timestamp": "2026-12-31T13:36:39.209258+00:00",
   "summary": {
     "added": 0,
-    "removed": 0,
-    "modified": 2
+    "removed": 2,
+    "modified": 3
   },
   "changes": {
     "added": [],
-    "removed": [],
-    "modified": [
+    "removed": [
       {
         "id": "6a91922dc28f2b6de7deff49",
+        "number": null,
+        "title": "Mittwochswanderung",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2026-12-30",
+        "date_to": "2026-12-30",
+        "locations": [
+          "Heidelberg Hbf. Bus Linie 34"
+        ],
+        "description": "Heiligkreuzsteinach, Stiefelhöhe, Oberabsteinach, Reisen (Schlusseinkehr)\n18,5 Km; 520 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Bus Linie 34 Hbf. 08:46 Uhr; Bismarkpl. 08:54 Uhr\n-Anmeldung nicht erforderlich-",
+        "bookable_id": null,
+        "bookable_start": "",
+        "bookable_end": "",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": null,
+        "bookable_canceled": false
+      },
+      {
+        "id": "6af88024f3f2ec8874254303",
+        "number": null,
+        "title": "Samstagswanderung, 2. Weihnachtsfeiertag",
+        "type": "TOUR",
+        "canceled": false,
+        "cancel_reason": null,
+        "categories": [
+          "Wandern"
+        ],
+        "date_from": "2026-12-26",
+        "date_to": "2026-12-26",
+        "locations": [
+          "Heidelberg Hbf RB 68"
+        ],
+        "description": "Brombach, Wallpurgiskapelle, Waldgaststätte Alt-Lechtern (Einkehr, keine Kartenzahlung), Fürth\n13 Km; 435 Hm; Gehzeit ca. 4Std.\nAbfahrt Heidelberg Hauptbahnhof 09:26 Uhr RB 68 Richtung Frankfurt\n-Anmeldung nicht erforderlich-",
+        "bookable_id": null,
+        "bookable_start": "",
+        "bookable_end": "",
+        "free_places": null,
+        "max_places": null,
+        "bookable_places": null,
+        "waitlist_active": null,
+        "bookable_canceled": false
+      }
+    ],
+    "modified": [
+      {
+        "id": "69c544329d9925bcb140a457",
         "changed_fields": [
           "waitlist_active",
-          "bookable_id",
+          "free_places",
+          "max_places",
+          "bookable_places",
+          "bookable_start",
           "bookable_end",
-          "bookable_start"
+          "bookable_id"
         ],
         "changes": {
           "waitlist_active": {
             "from": true,
             "to": null
           },
-          "bookable_id": {
-            "from": "6a91922dc28f2b6de7deff4b",
+          "free_places": {
+            "from": 5,
             "to": null
           },
-          "bookable_end": {
-            "from": "2026-12-30",
-            "to": ""
+          "max_places": {
+            "from": 6,
+            "to": null
+          },
+          "bookable_places": {
+            "from": 5,
+            "to": null
           },
           "bookable_start": {
-            "from": "2026-12-30",
+            "from": "2026-03-26",
             "to": ""
+          },
+          "bookable_end": {
+            "from": "2026-12-31",
+            "to": ""
+          },
+          "bookable_id": {
+            "from": "69c544329d9925bcb140a45c",
+            "to": null
           }
         },
         "current": {
-          "id": "6a91922dc28f2b6de7deff49",
+          "id": "69c544329d9925bcb140a457",
           "number": null,
-          "title": "Mittwochswanderung",
-          "type": "TOUR",
+          "title": "Trailpflege im Heidelberger Stadtwald",
+          "type": "CUSTOM",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
-            "Wandern"
+            "Mountainbike"
           ],
-          "date_from": "2026-12-30",
-          "date_to": "2026-12-30",
+          "date_from": "2026-03-26",
+          "date_to": "2026-12-31",
           "locations": [
-            "Heidelberg Hbf. Bus Linie 34"
+            "Kletterhalle DAV Heidelberg, Harbigweg 20, Kirchheim, Deutschland"
           ],
-          "description": "Heiligkreuzsteinach, Stiefelhöhe, Oberabsteinach, Reisen (Schlusseinkehr)\n18,5 Km; 520 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Bus Linie 34 Hbf. 08:46 Uhr; Bismarkpl. 08:54 Uhr\n-Anmeldung nicht erforderlich-",
+          "description": "Hast Du Lust dich ehrenamtlich bei der Pflege von legalen Trails zu engagieren? Dann melde Dich hier an. Weitere Infos folgen.",
           "bookable_id": null,
           "bookable_start": "",
           "bookable_end": "",
@@ -62,89 +128,192 @@
           "bookable_canceled": false
         },
         "previous": {
-          "id": "6a91922dc28f2b6de7deff49",
+          "id": "69c544329d9925bcb140a457",
           "number": null,
-          "title": "Mittwochswanderung",
+          "title": "Trailpflege im Heidelberger Stadtwald",
+          "type": "CUSTOM",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Mountainbike"
+          ],
+          "date_from": "2026-03-26",
+          "date_to": "2026-12-31",
+          "locations": [
+            "Kletterhalle DAV Heidelberg, Harbigweg 20, Kirchheim, Deutschland"
+          ],
+          "description": "Hast Du Lust dich ehrenamtlich bei der Pflege von legalen Trails zu engagieren? Dann melde Dich hier an. Weitere Infos folgen.",
+          "bookable_id": "69c544329d9925bcb140a45c",
+          "bookable_start": "2026-03-26",
+          "bookable_end": "2026-12-31",
+          "free_places": 5,
+          "max_places": 6,
+          "bookable_places": 5,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6acbeba267344b53bb15ba3e",
+        "changed_fields": [
+          "waitlist_active",
+          "free_places",
+          "max_places",
+          "bookable_places",
+          "bookable_start",
+          "bookable_end",
+          "bookable_id"
+        ],
+        "changes": {
+          "waitlist_active": {
+            "from": true,
+            "to": null
+          },
+          "free_places": {
+            "from": 2,
+            "to": null
+          },
+          "max_places": {
+            "from": 6,
+            "to": null
+          },
+          "bookable_places": {
+            "from": 2,
+            "to": null
+          },
+          "bookable_start": {
+            "from": "2027-01-15",
+            "to": ""
+          },
+          "bookable_end": {
+            "from": "2027-01-18",
+            "to": ""
+          },
+          "bookable_id": {
+            "from": "6acbeba267344b53bb15ba40",
+            "to": null
+          }
+        },
+        "current": {
+          "id": "6acbeba267344b53bb15ba3e",
+          "number": "2027AUS_002",
+          "title": "LVS-Ausbildung - Einführung in die Handhabung des LVS-Gerätes, der Lawinensonde und -schaufel",
+          "type": "COURSE",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Ausbildungskurse",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-01-15",
+          "date_to": "2027-01-18",
+          "locations": [
+            "Sattelbergalm, 6156 Neder, Gries am Brenner, Österreich"
+          ],
+          "description": "Auch im heutigen High-Tech-Zeitalter kommt bei etwa 50 % von Lawinenverschütteten jegliche Hilfe zu spät: \nDas Lawinenopfer kann nicht rechtzeitig, das heißt binnen der ersten 15 Minuten der Verschüttung, lokalisiert und geborgen werden. Die Ursachen hierfür liegen zu oft in einer mangelnden Kenntnis der Suchtechniken und einer unzureichenden Vertrautheit mit dem LVS-Gerät. \nLernt mit aktuellen Lawinenverschüttetensuchgeräten umzugehen, übt erfolgreiche Suchstrategien ein und erlebt einen ‘Ernstfall‘ unter realistischen Bedingungen. \nFür Teilnehmer an Touren, die bisher an keinem Lawinen- oder Skitourenkurs teilgenommen haben, sehen wir das LVS-Training als verbindliche Voraussetzung an. \nVermittlung von Grundkenntnissen und -fähigkeiten in Suche und Bergung von Lawinenverschütteten mit LVS-Gerät, Lawinensonde und -schaufel. \nKursinhalte:\nInhalte: Funktionsweise des LVS-Gerätes, LVS-Geräte-Check (Empfangs- und Sendekontrolle)\nHandhabung der Lawinensonde, Signalsuche, Grobsuche, Feinsuche, Punktortung\nFreischaufeln des Verschütteten \nAusrüstungs- und Materialkunde\nGrundwissen in Schnee- und Lawinenkunde. \nAnforderungen: Mitglied im DAV, Teilnahme an der Theorie- und Seminarreihe Lawinenkunde, allgemeine Sportlichkeit. Ausrüstung \nAusrüstung: LVS-Gerät incl. Batterien (min. digitales 3-Antennen-Gerät), Lawinenschaufel und -sonde, Ski-/Teleskopstöcke, weiteres bei der Vorbesprechung. Skitourenski/Splitboard mit passenden Fellen und Harscheisen. Schneeschuhgänger sind ebenfalls willkommen. Tourenmaterial (Ski, Felle, Schuhe, Harscheisen oder Schneeschuhe) kann geliehen werden. \nMindestalter: ab 18 Jahre \nZiele: Finden und Ausgraben von Verschütteten durch sicheren Umgang mit dem LVS-Gerät, Einsatz von Sonde und Schaufel, Beurteilung von Gefahren im Vorfeld einer Skitour\nDauer: 4 Tage \nOrt: Obernberg (Wipptal) am Brenner \nVorbesprechung: wird noch mitgeteilt\nGebühr (ermässigt): EUR 160,- (EUR 120,-) \nTeilnehmerzahl: 4-6 \n \nUnterkunft und Verpflegung:\nWir wohnen in der Sattelbergalm in Gries am Brenner, Österreich\nDie Kosten für die Halbpension sind nicht in der Kursgebühr enthalten und müssen vor Ort selbst bezahlt werden (EUR  85,-/Nacht ) \n\nAnreise:\nDamit alle ihre Reise optimal planen können, hier die wichtigsten Eckdaten zu den gemeinsamen Fahrtzeiten sowie den flexiblen Alternativen:\nSektionsbus Hinfahrt: Wir starten am Freitagmorgen gegen 06:00 Uhr.\nSektionsbus Rückfahrt: Die Rückkehr ist für Montagabend gegen 20:00 Uhr geplant.\nFlexible Optionen für deine Planung:\nFalls du nicht die gesamte Zeit dabei sein kannst oder eine andere Verbindung bevorzugst, ist das kein Problem! Folgende Möglichkeiten stehen dir offen:\nSpätere Hinfahrt: Du kannst auch erst am Freitagnachmittag oder -abend individuell anreisen.\nFrühzeitige Abreise: Wenn du früher zurück musst, kannst du die Heimreise am Sonntagnachmittag gegen 16 Uhr antreten – hier bietet sich beispielsweise für eine Verbindung mit der Bahn an.\n\nFür ALLE Fragen steht dir die Kursleitung gerne zur Verfügung\n\nBitte nehmt vor der Anmeldung Kontakt mit dem Kursleiter auf\nmichael.pfisterer@alpenverein-heidelberg.de",
+          "bookable_id": null,
+          "bookable_start": "",
+          "bookable_end": "",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
+          "waitlist_active": null,
+          "bookable_canceled": false
+        },
+        "previous": {
+          "id": "6acbeba267344b53bb15ba3e",
+          "number": "2027AUS_002",
+          "title": "LVS-Ausbildung - Einführung in die Handhabung des LVS-Gerätes, der Lawinensonde und -schaufel",
+          "type": "COURSE",
+          "canceled": false,
+          "cancel_reason": null,
+          "categories": [
+            "Ausbildungskurse",
+            "Skibergsteigen"
+          ],
+          "date_from": "2027-01-15",
+          "date_to": "2027-01-18",
+          "locations": [
+            "Sattelbergalm, 6156 Neder, Gries am Brenner, Österreich"
+          ],
+          "description": "Auch im heutigen High-Tech-Zeitalter kommt bei etwa 50 % von Lawinenverschütteten jegliche Hilfe zu spät: \nDas Lawinenopfer kann nicht rechtzeitig, das heißt binnen der ersten 15 Minuten der Verschüttung, lokalisiert und geborgen werden. Die Ursachen hierfür liegen zu oft in einer mangelnden Kenntnis der Suchtechniken und einer unzureichenden Vertrautheit mit dem LVS-Gerät. \nLernt mit aktuellen Lawinenverschüttetensuchgeräten umzugehen, übt erfolgreiche Suchstrategien ein und erlebt einen ‘Ernstfall‘ unter realistischen Bedingungen. \nFür Teilnehmer an Touren, die bisher an keinem Lawinen- oder Skitourenkurs teilgenommen haben, sehen wir das LVS-Training als verbindliche Voraussetzung an. \nVermittlung von Grundkenntnissen und -fähigkeiten in Suche und Bergung von Lawinenverschütteten mit LVS-Gerät, Lawinensonde und -schaufel. \nKursinhalte:\nInhalte: Funktionsweise des LVS-Gerätes, LVS-Geräte-Check (Empfangs- und Sendekontrolle)\nHandhabung der Lawinensonde, Signalsuche, Grobsuche, Feinsuche, Punktortung\nFreischaufeln des Verschütteten \nAusrüstungs- und Materialkunde\nGrundwissen in Schnee- und Lawinenkunde. \nAnforderungen: Mitglied im DAV, Teilnahme an der Theorie- und Seminarreihe Lawinenkunde, allgemeine Sportlichkeit. Ausrüstung \nAusrüstung: LVS-Gerät incl. Batterien (min. digitales 3-Antennen-Gerät), Lawinenschaufel und -sonde, Ski-/Teleskopstöcke, weiteres bei der Vorbesprechung. Skitourenski/Splitboard mit passenden Fellen und Harscheisen. Schneeschuhgänger sind ebenfalls willkommen. Tourenmaterial (Ski, Felle, Schuhe, Harscheisen oder Schneeschuhe) kann geliehen werden. \nMindestalter: ab 18 Jahre \nZiele: Finden und Ausgraben von Verschütteten durch sicheren Umgang mit dem LVS-Gerät, Einsatz von Sonde und Schaufel, Beurteilung von Gefahren im Vorfeld einer Skitour\nDauer: 4 Tage \nOrt: Obernberg (Wipptal) am Brenner \nVorbesprechung: wird noch mitgeteilt\nGebühr (ermässigt): EUR 160,- (EUR 120,-) \nTeilnehmerzahl: 4-6 \n \nUnterkunft und Verpflegung:\nWir wohnen in der Sattelbergalm in Gries am Brenner, Österreich\nDie Kosten für die Halbpension sind nicht in der Kursgebühr enthalten und müssen vor Ort selbst bezahlt werden (EUR  85,-/Nacht ) \n\nAnreise:\nDamit alle ihre Reise optimal planen können, hier die wichtigsten Eckdaten zu den gemeinsamen Fahrtzeiten sowie den flexiblen Alternativen:\nSektionsbus Hinfahrt: Wir starten am Freitagmorgen gegen 06:00 Uhr.\nSektionsbus Rückfahrt: Die Rückkehr ist für Montagabend gegen 20:00 Uhr geplant.\nFlexible Optionen für deine Planung:\nFalls du nicht die gesamte Zeit dabei sein kannst oder eine andere Verbindung bevorzugst, ist das kein Problem! Folgende Möglichkeiten stehen dir offen:\nSpätere Hinfahrt: Du kannst auch erst am Freitagnachmittag oder -abend individuell anreisen.\nFrühzeitige Abreise: Wenn du früher zurück musst, kannst du die Heimreise am Sonntagnachmittag gegen 16 Uhr antreten – hier bietet sich beispielsweise für eine Verbindung mit der Bahn an.\n\nFür ALLE Fragen steht dir die Kursleitung gerne zur Verfügung\n\nBitte nehmt vor der Anmeldung Kontakt mit dem Kursleiter auf\nmichael.pfisterer@alpenverein-heidelberg.de",
+          "bookable_id": "6acbeba267344b53bb15ba40",
+          "bookable_start": "2027-01-15",
+          "bookable_end": "2027-01-18",
+          "free_places": 2,
+          "max_places": 6,
+          "bookable_places": 2,
+          "waitlist_active": true,
+          "bookable_canceled": false
+        }
+      },
+      {
+        "id": "6b0d2a38fe00510b31b41dcc",
+        "changed_fields": [
+          "locations",
+          "description"
+        ],
+        "changes": {
+          "locations": {
+            "from": [
+              "N.N"
+            ],
+            "to": [
+              "Heidelberg Bismarckplatz Linie 36"
+            ]
+          },
+          "description": {
+            "from": "N.N.\n-Anmeldung nicht erforderlich-",
+            "to": "Köpfel, Philosophenweg, Bergheim (Schlusseinkehr)\n8 Km; 90 Hm; Gehzeit ca. 3 Std.\nTreffpunkt Heidelberg Bismarckplatz Bus Linie 36 \n-Anmeldung nicht erforderlich-"
+          }
+        },
+        "current": {
+          "id": "6b0d2a38fe00510b31b41dcc",
+          "number": null,
+          "title": "Mittwochswanderung, Senioren",
           "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
             "Wandern"
           ],
-          "date_from": "2026-12-30",
-          "date_to": "2026-12-30",
+          "date_from": "2027-01-13",
+          "date_to": "2027-01-13",
           "locations": [
-            "Heidelberg Hbf. Bus Linie 34"
+            "Heidelberg Bismarckplatz Linie 36"
           ],
-          "description": "Heiligkreuzsteinach, Stiefelhöhe, Oberabsteinach, Reisen (Schlusseinkehr)\n18,5 Km; 520 Hm; Gehzeit ca. 5 Std.\nAbfahrt Heidelberg Bus Linie 34 Hbf. 08:46 Uhr; Bismarkpl. 08:54 Uhr\n-Anmeldung nicht erforderlich-",
-          "bookable_id": "6a91922dc28f2b6de7deff4b",
-          "bookable_start": "2026-12-30",
-          "bookable_end": "2026-12-30",
+          "description": "Köpfel, Philosophenweg, Bergheim (Schlusseinkehr)\n8 Km; 90 Hm; Gehzeit ca. 3 Std.\nTreffpunkt Heidelberg Bismarckplatz Bus Linie 36 \n-Anmeldung nicht erforderlich-",
+          "bookable_id": "6b0d2a38fe00510b31b41dce",
+          "bookable_start": "2027-01-13",
+          "bookable_end": "2027-01-13",
           "free_places": null,
           "max_places": null,
           "bookable_places": null,
           "waitlist_active": true,
           "bookable_canceled": false
-        }
-      },
-      {
-        "id": "6b1ecfad4d29782e06c50fd4",
-        "changed_fields": [
-          "description"
-        ],
-        "changes": {
-          "description": {
-            "from": "Offener Klettertreff in Arco, keine organisierte Tour. Standort ist der Campingplatz Arco Prabi. Dieser muss selbst reserviert werden.",
-            "to": "Offener Klettertreff in Arco, keine organisierte Tour. Standort ist der Campingplatz Arco Prabi. Dieser muss selbst reserviert werden.\nWeitere Infos unter 07156-29867 oder eichhorn.juergen@web.de"
-          }
-        },
-        "current": {
-          "id": "6b1ecfad4d29782e06c50fd4",
-          "number": null,
-          "title": "Klettertreff Arco",
-          "type": "TOUR",
-          "canceled": false,
-          "cancel_reason": null,
-          "categories": [
-            "Klettern"
-          ],
-          "date_from": "2027-05-22",
-          "date_to": "2027-06-05",
-          "locations": [
-            "Arco"
-          ],
-          "description": "Offener Klettertreff in Arco, keine organisierte Tour. Standort ist der Campingplatz Arco Prabi. Dieser muss selbst reserviert werden.\nWeitere Infos unter 07156-29867 oder eichhorn.juergen@web.de",
-          "bookable_id": "6b1ecfad4d29782e06c50fd6",
-          "bookable_start": "2027-05-22",
-          "bookable_end": "2027-06-05",
-          "free_places": 20,
-          "max_places": 20,
-          "bookable_places": 20,
-          "waitlist_active": true,
-          "bookable_canceled": false
         },
         "previous": {
-          "id": "6b1ecfad4d29782e06c50fd4",
+          "id": "6b0d2a38fe00510b31b41dcc",
           "number": null,
-          "title": "Klettertreff Arco",
+          "title": "Mittwochswanderung, Senioren",
           "type": "TOUR",
           "canceled": false,
           "cancel_reason": null,
           "categories": [
-            "Klettern"
+            "Wandern"
           ],
-          "date_from": "2027-05-22",
-          "date_to": "2027-06-05",
+          "date_from": "2027-01-13",
+          "date_to": "2027-01-13",
           "locations": [
-            "Arco"
+            "N.N"
           ],
-          "description": "Offener Klettertreff in Arco, keine organisierte Tour. Standort ist der Campingplatz Arco Prabi. Dieser muss selbst reserviert werden.",
-          "bookable_id": "6b1ecfad4d29782e06c50fd6",
-          "bookable_start": "2027-05-22",
-          "bookable_end": "2027-06-05",
-          "free_places": 20,
-          "max_places": 20,
-          "bookable_places": 20,
+          "description": "N.N.\n-Anmeldung nicht erforderlich-",
+          "bookable_id": "6b0d2a38fe00510b31b41dce",
+          "bookable_start": "2027-01-13",
+          "bookable_end": "2027-01-13",
+          "free_places": null,
+          "max_places": null,
+          "bookable_places": null,
           "waitlist_active": true,
           "bookable_canceled": false
         }
