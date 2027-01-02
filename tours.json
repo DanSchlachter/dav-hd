@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T14:04:26.812523+00:00",
+  "timestamp": "2027-01-02T12:44:48.675835+00:00",
   "source": "https://api.yolawo.de/widgets/698376bd0d53ced0ad924a59/offers",
   "tour_count": 138,
   "tours": [
@@ -1713,9 +1713,9 @@
       "bookable_id": "6b0b2a94fe00510b31ab53c4",
       "bookable_start": "2027-08-21",
       "bookable_end": "2027-08-28",
-      "free_places": 3,
+      "free_places": 2,
       "max_places": 7,
-      "bookable_places": 3,
+      "bookable_places": 2,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -1809,7 +1809,7 @@
       "locations": [
         "Heidelberg Bismarckplatz Linie 36"
       ],
-      "description": "Köpfel, Philosophenweg, Bergheim (Schlusseinkehr)\n8 Km; 90 Hm; Gehzeit ca. 3 Std.\nTreffpunkt Heidelberg Bismarckplatz Bus Linie 36 \n-Anmeldung nicht erforderlich-",
+      "description": "Köpfel, Philosophenweg, Bergheim (Schlusseinkehr)\n8 Km; 90 Hm; Gehzeit ca. 3 Std.\nTreffpunkt 09:30 Uhr Heidelberg Bismarckplatz Bus Linie 36 \n-Anmeldung nicht erforderlich-",
       "bookable_id": "6b0d2a38fe00510b31b41dce",
       "bookable_start": "2027-01-13",
       "bookable_end": "2027-01-13",
@@ -1857,9 +1857,9 @@
       "date_from": "2027-01-16",
       "date_to": "2027-01-16",
       "locations": [
-        "N.N."
+        "Heidelberg Hbf. S 1"
       ],
-      "description": "N.D.\n\n-Anmeldung nicht erforderlich-",
+      "description": "St. Martin, Fronbaum, Schafkopf, Hellerplatz, Lambrecht (Schlusseinkehr)\n19,5 Km; 630 Hm; Gehzeit ca. 5,5 Std.\nAbfahrt Heidelberg Hauptbahnhof 08:04 Uhr S1 nach Neustadt\n\n-Anmeldung nicht erforderlich-",
       "bookable_id": "6b0d2b9fcc3cf57400678c77",
       "bookable_start": "2027-01-16",
       "bookable_end": "2027-01-16",
@@ -1963,9 +1963,9 @@
       "bookable_id": "6b0d2edccc3cf5740067d240",
       "bookable_start": "2027-01-24",
       "bookable_end": "2027-01-24",
-      "free_places": 8,
+      "free_places": 7,
       "max_places": 10,
-      "bookable_places": 8,
+      "bookable_places": 7,
       "waitlist_active": true,
       "bookable_canceled": false
     },
@@ -2267,9 +2267,9 @@
       "bookable_id": "6b1bf170e4a461e2bb885aa0",
       "bookable_start": "2027-02-14",
       "bookable_end": "2027-02-14",
-      "free_places": 2,
+      "free_places": 1,
       "max_places": 5,
-      "bookable_places": 2,
+      "bookable_places": 1,
       "waitlist_active": true,
       "bookable_canceled": false
     },
